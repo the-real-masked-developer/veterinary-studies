@@ -1330,6 +1330,13 @@
       "scope": "B01–B17",
       "format": "51-page panoramic PDF; 40 text panoramas, 10 selected visual panoramas, 1 index",
       "note": "Reference support only. No assessment performed; no topic status or current block changed. Linked audio/video and complete image review remain separate."
+    },
+    {
+      "date": "2026-12-06",
+      "event": "searchable_course_compilation_prepared",
+      "scope": "All five course PDFs",
+      "format": "56-page searchable text PDF, 153 source-page references, chapter and section bookmarks",
+      "note": "Native course text preserved apart from repeated headers; photographed slides transcribed from legible text; images and linked media remain separate. No learner assessment or topic status change."
     }
   ],
   "source_review": {

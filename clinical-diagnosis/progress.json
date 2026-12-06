@@ -1323,6 +1323,13 @@
         "B04.05"
       ],
       "next_action": "Proceed immediately to B05 in exam_cram mode without an additional remedial session. Prioritize B04.02–B04.05 and persistent B02/B03 gaps in B18 cumulative examination; retain earlier pending topics and independently verify provisional acquisitions. Coverage first."
+    },
+    {
+      "date": "2026-12-06",
+      "event": "comprehensive_revision_support_prepared",
+      "scope": "B01–B17",
+      "format": "51-page panoramic PDF; 40 text panoramas, 10 selected visual panoramas, 1 index",
+      "note": "Reference support only. No assessment performed; no topic status or current block changed. Linked audio/video and complete image review remain separate."
     }
   ],
   "source_review": {

@@ -132,3 +132,66 @@ Canine palpable intestinal neoplastic lesions; feline palpable lymphadenopathy i
 </details>
 
 Source note: L9–14 contains comparison tables, no clinical photographs or anatomical drawings within B08. Summary is original and source-linked; see PDF for complete wording. Supplementary mechanism: intussusception may compromise blood supply, causing ischemia/necrosis; not explicitly stated in the B08 course.
+
+## B09 — Large intestine, constipation & prolapse (L14–16,22–23)
+
+### Anatomie et palpation (L14–15)
+Six structures: cecum, ascending colon, transverse colon, descending colon, rectum, anal canal. Le descending colon est facilement palpable dans les deux espèces, surtout rempli de selles. Paroi colique plus rigide que celle du grêle; selles normales compressibles. Une masse colique est généralement non compressible, mais une impaction sévère peut avoir la même consistance. Chez le chat, le cecum en virgule peut imiter une masse.
+Complément anatomique: colon ascendant à droite, transverse cranial, descendant à gauche vers le pelvis; rectum pelvien, canal anal terminal.
+
+### Constipation, obstipation, megacolon (L15–16)
+- Constipation: défécation difficile ou peu fréquente.
+- Obstipation: rétention sévère, impossibilité d'évacuer les selles impactées.
+- Megacolon: dilatation persistante du côlon associée à une motilité déficiente; particulièrement important chez le chat.
+- Six facteurs (D-D-O-P-S-O): dietary factors, dehydration, obesity, pelvic fractures, spinal abnormalities, orthopedic disease affecting defecation.
+- Critère radiographique **proposé par le cours**: diamètre colique supérieur à la longueur du corps vertébral L7; ne pas en faire un seuil universel.
+- Sept signes (4+3): persistent straining, dyschezia, constipation ou obstipation, occasional overflow diarrhea; anorexia, vomiting, abdominal discomfort.
+- Compléments explicatifs: rétention et distension peuvent aggraver l'hypomotilité (cercle vicieux); du contenu liquide peut contourner une impaction (overflow diarrhea). Rétrécissement pelvien post-fracture ou posture douloureuse lors d'une affection orthopédique peuvent gêner la défécation.
+
+### Rectal prolapse (L16)
+Extériorisation de tissus rectaux, favorisée par des efforts prolongés, associée à chronic diarrhea ou megacolon. Forme légère: muqueuse rectale; forme sévère: tissus plus profonds. Différentiel essentiel: ileocolic intussusception, notamment chez le chat (télescopage intestinal pouvant imiter un prolapsus).
+
+### Tableau de palpation normale (L22)
+| Structure | Chat | Chien |
+|---|---|---|
+| Liver | Généralement non palpable | Généralement non palpable, selon conformation thoracique |
+| Stomach, spleen, pancreas | Non palpables | Non palpables |
+| Small intestine | Anses lisses, légèrement plus fermes | Anses lisses, légèrement plus souples |
+| Mesenteric lymph nodes | Non palpables | Non palpables |
+| Descending colon | Facilement palpable | Facilement palpable |
+| Anal sacs | Non palpables extérieurement | Non palpables extérieurement |
+
+### Sept contrastes d'espèce (L23)
+| Chat | Chien |
+|---|---|
+| Hepatic lipidosis | Steroid-associated hepatomegaly |
+| Linear GI foreign bodies | Non-linear GI foreign bodies |
+| Douleur craniale moins fréquente lors de pancreatitis | Plus fréquente |
+| Small-cell intestinal lymphoma, différentiel IBD | Breed-associated inflammatory enteropathies |
+| Megacolon | GDV |
+| Pelvic narrowing après trauma | Perineal hernia |
+| Anal sac disease moins fréquente | Plus fréquente |
+
+### Quick recall (English)
+<details><summary>Explain the vicious cycle of megacolon and overflow diarrhea.</summary>
+
+Impaired motility promotes fecal retention and dilation, which can further impair motility. Liquid feces may pass around impacted feces.
+
+</details>
+<details><summary>Define rectal prolapse, list its three associations and differentiate its severity levels and its main mimic.</summary>
+
+Rectal tissue exteriorization: prolonged straining, chronic diarrhea, megacolon. Mild: mucosa; severe: deeper tissues. Main mimic: ileocolic intussusception.
+
+</details>
+<details><summary>Recall the six contributing factors, seven signs and the proposed radiographic criterion for feline megacolon.</summary>
+
+D-D-O-P-S-O; four defecation abnormalities plus anorexia, vomiting, abdominal discomfort; diameter greater than L7 body length according to the lecture.
+
+</details>
+<details><summary>Reconstruct both summary tables from memory.</summary>
+
+Use the L22–23 tables above to check each organ and all seven paired species differences.
+
+</details>
+
+Source note: L14–16 (before Anal Sacs), L22–23 summary tables; no clinical photographs or anatomical drawings in B09. Explanatory mechanisms and detailed topography are supplementary, not quotations from the PDF.

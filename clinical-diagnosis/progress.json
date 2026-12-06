@@ -926,11 +926,24 @@
         "B01.05"
       ],
       "next_action": "Retrieve pending B01 topics during B02 without assuming mastery."
+    },
+    {
+      "date": "2026-12-06",
+      "event": "switch_to_exam_cram",
+      "current_block": "B02",
+      "reason": "Imminent exam; retain all previous evidence and unresolved topics."
     }
   ],
   "source_review": {
     "pdf_pages": 153,
     "external_media": "linked videos and audio not watched/listened; some photo captions low resolution",
     "note": "Page ranges use PDF page numbers. No assessment results yet."
+  },
+  "study_mode": {
+    "mode": "exam_cram",
+    "effective_date": "2026-12-06",
+    "exam_window": "next day",
+    "strategy": "Cover all remaining blocks B02–B17 today with concise source-grounded teaching, original visual recognition and short English retrieval checks; correct once, record gaps, advance without requiring perfect scores; interleave pending topics and finish with B18 cumulative examination and targeted recall before exam. No change to durable mastery criteria.",
+    "schedule": "Use flexible timeboxes and preserve sleep; prioritize full coverage over repeated immediate retests."
   }
 }

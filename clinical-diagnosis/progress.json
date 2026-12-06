@@ -1,0 +1,870 @@
+{
+  "schema_version": 1,
+  "subject": "Clinical Diagnosis",
+  "sources": {
+    "U": {
+      "file": "Upper digestive system .pdf",
+      "pages": 9
+    },
+    "P": {
+      "file": "Upper digestive system avec support photo.pdf",
+      "pages": 48
+    },
+    "L": {
+      "file": "lower digestive tract .pdf",
+      "pages": 23
+    },
+    "C": {
+      "file": "Cardiovascular system .pdf",
+      "pages": 31
+    },
+    "R": {
+      "file": "Respiratory system .pdf",
+      "pages": 42
+    }
+  },
+  "status_definitions": {
+    "unstudied": "No assessment yet",
+    "fragile": "Partial/incorrect or prompted recall",
+    "acquired": "Independent correct immediate recall/application",
+    "durable": "Independent correct delayed retrieval on at least two occasions including D+7 or later"
+  },
+  "current_block": "B01",
+  "blocks": [
+    {
+      "id": "B01",
+      "chapter": "oral",
+      "title": "Oral screening, mucous membranes & CRT",
+      "sources": [
+        "U 1",
+        "P 1–8,33–35"
+      ],
+      "topics": [
+        {
+          "id": "B01.01",
+          "objective": "Screening sequence; appetite, salivation, pain; safe lip lifting; restraint; sedation/anaesthesia and dental radiographs; record site, side, severity, distribution",
+          "status": "unstudied",
+          "evidence": [],
+          "next_review": null
+        },
+        {
+          "id": "B01.02",
+          "objective": "Normal pink moist smooth mucosa; physiological pigmentation; non-pigmented region, lighting, surface integrity",
+          "status": "unstudied",
+          "evidence": [],
+          "next_review": null
+        },
+        {
+          "id": "B01.03",
+          "objective": "Pale/white: anaemia or hypoperfusion; blue-grey: cyanosis; yellow: icterus/hyperbilirubinaemia; cherry-red: possible CO",
+          "status": "unstudied",
+          "evidence": [],
+          "next_review": null
+        },
+        {
+          "id": "B01.04",
+          "objective": "CRT technique and 1–2 s; hypoperfusion, dehydration, hypovolaemia, shock; interpret pulse, HR, temperature; normal CRT not exclusion",
+          "status": "unstudied",
+          "evidence": [],
+          "next_review": null
+        },
+        {
+          "id": "B01.05",
+          "objective": "Photo recognition P3,4,6,34: handling, pigmentation, abnormal colour; no definitive diagnosis from colour",
+          "status": "unstudied",
+          "evidence": [],
+          "next_review": null
+        }
+      ]
+    },
+    {
+      "id": "B02",
+      "chapter": "oral",
+      "title": "Oral mucosa, tongue, gingiva",
+      "sources": [
+        "U 2–3,6",
+        "P 9–14,24–27,36–39"
+      ],
+      "topics": [
+        {
+          "id": "B02.01",
+          "objective": "Buccal, alveolar, lingual, sublingual, palatal anatomy; bilateral inspection; erythema, erosion, ulcer, nodules, mass, bleeding, necrosis, discharge, asymmetry; documentation and biopsy",
+          "status": "unstudied",
+          "evidence": [],
+          "next_review": null
+        },
+        {
+          "id": "B02.02",
+          "objective": "Feline opening: lips, zygomatic arches, muzzle, mandibular incisors, stop on pain; tongue depressor",
+          "status": "unstudied",
+          "evidence": [],
+          "next_review": null
+        },
+        {
+          "id": "B02.03",
+          "objective": "Dorsal/ventral tongue, physiological feline filiform papillae, trauma/burns, colour; FCV/uraemia; frenulum, floor, anchored string never pull; sublingual technique",
+          "status": "unstudied",
+          "evidence": [],
+          "next_review": null
+        },
+        {
+          "id": "B02.04",
+          "objective": "Hard palate cleft/asymmetry/ulcer/mass; caudal oral cavity and oropharynx; halitosis vs fruity/ketotic breath",
+          "status": "unstudied",
+          "evidence": [],
+          "next_review": null
+        },
+        {
+          "id": "B02.05",
+          "objective": "Gingivitis focal/generalised, recession, bleeding spontaneous/probing, beyond margin; GI 0–3; GI not attachment loss",
+          "status": "unstudied",
+          "evidence": [],
+          "next_review": null
+        },
+        {
+          "id": "B02.06",
+          "objective": "Gingival enlargement focal/diffuse, chronic inflammation, Boxer, ciclosporin, amlodipine, biopsy vs neoplasia",
+          "status": "unstudied",
+          "evidence": [],
+          "next_review": null
+        },
+        {
+          "id": "B02.07",
+          "objective": "Visuals P9–11,14,25–26,36–37: handling, red lesions, distribution, masses; describe before diagnosis",
+          "status": "unstudied",
+          "evidence": [],
+          "next_review": null
+        }
+      ]
+    },
+    {
+      "id": "B03",
+      "chapter": "oral",
+      "title": "Dentition & Modified Triadan",
+      "sources": [
+        "U 4–5,8",
+        "P 15–19,40–44"
+      ],
+      "topics": [
+        {
+          "id": "B03.01",
+          "objective": "Diphyodont, I/C/P/M, no deciduous molars; four formulas and totals 28/42 dog, 26/30 cat",
+          "status": "unstudied",
+          "evidence": [],
+          "next_review": null
+        },
+        {
+          "id": "B03.02",
+          "objective": "Eruption timeline for both species, mixed dentition, missing/supernumerary teeth, fracture, wear, discoloration, abnormal position/mobility",
+          "status": "unstudied",
+          "evidence": [],
+          "next_review": null
+        },
+        {
+          "id": "B03.03",
+          "objective": "Retained deciduous canines, crowding/plaque/malocclusion, assess permanent successor",
+          "status": "unstudied",
+          "evidence": [],
+          "next_review": null
+        },
+        {
+          "id": "B03.04",
+          "objective": "Triadan quadrants patient right/left, positions 01–11, natural gaps, examples, tooth charting by surface",
+          "status": "unstudied",
+          "evidence": [],
+          "next_review": null
+        },
+        {
+          "id": "B03.05",
+          "objective": "Visuals P18–19,43–44: dental arches, models, numbering, retained left mandibular canine",
+          "status": "unstudied",
+          "evidence": [],
+          "next_review": null
+        }
+      ]
+    },
+    {
+      "id": "B04",
+      "chapter": "oral",
+      "title": "Plaque, calculus, periodontium & feline diseases",
+      "sources": [
+        "U 5–7",
+        "P 22–23,28–32"
+      ],
+      "topics": [
+        {
+          "id": "B04.01",
+          "objective": "Plaque biofilm, mineralised calculus focal/generalised; CI 0–3 by buccal crown thirds and subgingival extension",
+          "status": "unstudied",
+          "evidence": [],
+          "next_review": null
+        },
+        {
+          "id": "B04.02",
+          "objective": "Periodontium four components; gingivitis vs periodontitis; recession, pocket depth, mobility, furcation; radiographs",
+          "status": "unstudied",
+          "evidence": [],
+          "next_review": null
+        },
+        {
+          "id": "B04.03",
+          "objective": "PD 0–4 attachment loss thresholds; GI, CI, PD distinct",
+          "status": "unstudied",
+          "evidence": [],
+          "next_review": null
+        },
+        {
+          "id": "B04.04",
+          "objective": "FCGS caudal mucosa, pain, dysphagia, drool, halitosis, reluctance to eat, weight loss; red/proliferative/ulcerated/friable; differential, anaesthesia/radiography, biopsy, extraction, analgesia, incomplete remission",
+          "status": "unstudied",
+          "evidence": [],
+          "next_review": null
+        },
+        {
+          "id": "B04.05",
+          "objective": "Feline tooth resorption painful, hidden, cervical red focus not diagnostic; radiographs for extent and pattern",
+          "status": "unstudied",
+          "evidence": [],
+          "next_review": null
+        },
+        {
+          "id": "B04.06",
+          "objective": "Visuals P22,28,32: deposits, periodontal inspection, arrow at cervical lesion",
+          "status": "unstudied",
+          "evidence": [],
+          "next_review": null
+        }
+      ]
+    },
+    {
+      "id": "B05",
+      "chapter": "oral",
+      "title": "Occlusion & dental cases",
+      "sources": [
+        "U 7–9",
+        "P 20–21,33,45–48"
+      ],
+      "topics": [
+        {
+          "id": "B05.01",
+          "objective": "Closed mouth, incisors/canine interdigitation/cheek teeth, symmetry, traumatic contact; scissor bite",
+          "status": "unstudied",
+          "evidence": [],
+          "next_review": null
+        },
+        {
+          "id": "B05.02",
+          "objective": "Classes I neutroclusion, II distocclusion, III mesiocclusion; dental vs skeletal, small/brachycephalic crowding; pain and function",
+          "status": "unstudied",
+          "evidence": [],
+          "next_review": null
+        },
+        {
+          "id": "B05.03",
+          "objective": "Clinical dental charting location, tooth, surface, size, severity/distribution, objective vs diagnosis, radiography",
+          "status": "unstudied",
+          "evidence": [],
+          "next_review": null
+        },
+        {
+          "id": "B05.04",
+          "objective": "Visuals P33,45–47; painful feline caudal inflammation and canine proliferative lesion: description, localization, differentials, next test",
+          "status": "unstudied",
+          "evidence": [],
+          "next_review": null
+        }
+      ]
+    },
+    {
+      "id": "B06",
+      "chapter": "abdomen",
+      "title": "Liver, stomach, foreign bodies & GDV",
+      "sources": [
+        "L 1–5"
+      ],
+      "topics": [
+        {
+          "id": "B06.01",
+          "objective": "Goals of palpation: identify organ, size, shape, consistency, mobility, pain, masses, contents and species",
+          "status": "unstudied",
+          "evidence": [],
+          "next_review": null
+        },
+        {
+          "id": "B06.02",
+          "objective": "Liver location/right caudate process, palpability by conformation, forequarter elevation, margins; feline and canine hepatomegaly causes, microhepatica/PSS",
+          "status": "unstudied",
+          "evidence": [],
+          "next_review": null
+        },
+        {
+          "id": "B06.03",
+          "objective": "Hepatic signs and functional reserve, species differences PU/PD, acholic feces, small intestinal diarrhea; limits PE",
+          "status": "unstudied",
+          "evidence": [],
+          "next_review": null
+        },
+        {
+          "id": "B06.04",
+          "objective": "Stomach anatomy and displacement, normal palpability; overeating doughy, gas/fluid tense, obstruction, foreign body, GDV; cat licking/gagging, young overeating, >=12 h undigested food",
+          "status": "unstudied",
+          "evidence": [],
+          "next_review": null
+        },
+        {
+          "id": "B06.05",
+          "objective": "Foreign body species/breed/age patterns, signs, plication, oral anchoring, imaging",
+          "status": "unstudied",
+          "evidence": [],
+          "next_review": null
+        },
+        {
+          "id": "B06.06",
+          "objective": "GDV rotation and left pylorus, obstruction, portal/caval compression, venous return/CO/BP; all eight risk factors and eight signs, emergency",
+          "status": "unstudied",
+          "evidence": [],
+          "next_review": null
+        }
+      ]
+    },
+    {
+      "id": "B07",
+      "chapter": "abdomen",
+      "title": "Spleen & pancreas",
+      "sources": [
+        "L 6–9 (before small intestine)"
+      ],
+      "topics": [
+        {
+          "id": "B07.01",
+          "objective": "Spleen location/body/tail, shapes cat/dog, normal smooth and not palpable, mobility and gastrosplenic ligament vs liver",
+          "status": "unstudied",
+          "evidence": [],
+          "next_review": null
+        },
+        {
+          "id": "B07.02",
+          "objective": "Generalized vs focal enlargement, nodular surface, mass differentials, gentle palpation; all common and species-specific splenomegaly causes, torsion breeds",
+          "status": "unstudied",
+          "evidence": [],
+          "next_review": null
+        },
+        {
+          "id": "B07.03",
+          "objective": "Pancreatic endocrine/exocrine anatomy, left/right lobes and relations; normal nonpalpable",
+          "status": "unstudied",
+          "evidence": [],
+          "next_review": null
+        },
+        {
+          "id": "B07.04",
+          "objective": "Pancreatitis nonspecific signs, pain dogs 58% cats <=19%, not pathognomonic",
+          "status": "unstudied",
+          "evidence": [],
+          "next_review": null
+        },
+        {
+          "id": "B07.05",
+          "objective": "Pancreatic neoplasia and nodular hyperplasia species differences, canine signs, ultrasound hypo/necrosis hyper/fibrosis fluid",
+          "status": "unstudied",
+          "evidence": [],
+          "next_review": null
+        }
+      ]
+    },
+    {
+      "id": "B08",
+      "chapter": "abdomen",
+      "title": "Small intestine & mesenteric nodes",
+      "sources": [
+        "L 9–14"
+      ],
+      "topics": [
+        {
+          "id": "B08.01",
+          "objective": "Duodenum/jejunum/ileum, location, accessible jejunum; normal texture and cat/dog firmness; palpation wall, content, distribution, pain",
+          "status": "unstudied",
+          "evidence": [],
+          "next_review": null
+        },
+        {
+          "id": "B08.02",
+          "objective": "Diffuse vs focal thickening causes; parasites pot-belly/doughy",
+          "status": "unstudied",
+          "evidence": [],
+          "next_review": null
+        },
+        {
+          "id": "B08.03",
+          "objective": "IBD signs, cat small-cell lymphoma overlap/biopsy; canine forms, melena and all breed predispositions; blood/feces/imaging/folate/cobalamin/biopsy",
+          "status": "unstudied",
+          "evidence": [],
+          "next_review": null
+        },
+        {
+          "id": "B08.04",
+          "objective": "Neoplasia types and breed/sex, palpable 20–50% dogs, signs",
+          "status": "unstudied",
+          "evidence": [],
+          "next_review": null
+        },
+        {
+          "id": "B08.05",
+          "objective": "Intussusception mechanism/sites, foreign bodies/enteritis/parvovirus, feline prolapse differential",
+          "status": "unstudied",
+          "evidence": [],
+          "next_review": null
+        },
+        {
+          "id": "B08.06",
+          "objective": "Ingesta/fluid sloshing/gas/foreign object; small intestinal diarrhea features and all listed causes; borborygmi interpretation",
+          "status": "unstudied",
+          "evidence": [],
+          "next_review": null
+        },
+        {
+          "id": "B08.07",
+          "objective": "Mesenteric node location, normal nonpalpable, inflammatory/neoplastic; cat 20–50% lymphoma and dog imaging",
+          "status": "unstudied",
+          "evidence": [],
+          "next_review": null
+        }
+      ]
+    },
+    {
+      "id": "B09",
+      "chapter": "abdomen",
+      "title": "Large intestine, constipation & prolapse",
+      "sources": [
+        "L 14–16,22–23"
+      ],
+      "topics": [
+        {
+          "id": "B09.01",
+          "objective": "Cecum/ascending/transverse/descending colon, rectum, anal canal; stiff wall, compressible feces vs mass or impaction; feline comma cecum pitfall",
+          "status": "unstudied",
+          "evidence": [],
+          "next_review": null
+        },
+        {
+          "id": "B09.02",
+          "objective": "Constipation vs obstipation vs megacolon; all contributing factors; course proposed L7 criterion; all signs including overflow diarrhea",
+          "status": "unstudied",
+          "evidence": [],
+          "next_review": null
+        },
+        {
+          "id": "B09.03",
+          "objective": "Rectal prolapse superficial/deep, straining, chronic diarrhea/megacolon, ileocolic intussusception differential",
+          "status": "unstudied",
+          "evidence": [],
+          "next_review": null
+        },
+        {
+          "id": "B09.04",
+          "objective": "Normal organ palpation and species-specific summary tables",
+          "status": "unstudied",
+          "evidence": [],
+          "next_review": null
+        }
+      ]
+    },
+    {
+      "id": "B10",
+      "chapter": "abdomen",
+      "title": "Anal sacs & rectal/perineal examination",
+      "sources": [
+        "L 16–23"
+      ],
+      "topics": [
+        {
+          "id": "B10.01",
+          "objective": "Anal sacs anatomy, normal secretions and bacteria, nonpalpable externally; size/shape/symmetry/pain/expression/secretion",
+          "status": "unstudied",
+          "evidence": [],
+          "next_review": null
+        },
+        {
+          "id": "B10.02",
+          "objective": "Impaction, sacculitis, abscess, rupture/fistula; cat/dog prevalence, predispositions and signs; infection pain/blood/pus; intracellular bacteria in neutrophils, sedation",
+          "status": "unstudied",
+          "evidence": [],
+          "next_review": null
+        },
+        {
+          "id": "B10.03",
+          "objective": "Anal sac adenocarcinoma metastasis sublumbar nodes, even small primary, hypercalcemia and four signs",
+          "status": "unstudied",
+          "evidence": [],
+          "next_review": null
+        },
+        {
+          "id": "B10.04",
+          "objective": "Rectal exam indications by species, feline nonroutine; restraint, sedation, gloves/lubrication, external perineum findings",
+          "status": "unstudied",
+          "evidence": [],
+          "next_review": null
+        },
+        {
+          "id": "B10.05",
+          "objective": "Anal wink and reduced tone; pelvic/spinal/sacrocaudal/Manx/incontinence associations",
+          "status": "unstudied",
+          "evidence": [],
+          "next_review": null
+        },
+        {
+          "id": "B10.06",
+          "objective": "DRE structures, normal mucosa, abnormal findings, withdrawal inspection",
+          "status": "unstudied",
+          "evidence": [],
+          "next_review": null
+        },
+        {
+          "id": "B10.07",
+          "objective": "Perianal adenomas older intact males, breeds, ulceration/necrosis/bleeding/pruritus, SCC/melanoma DDx; perineal hernia pelvic diaphragm, contents, signs, urinary obstruction, confirmation",
+          "status": "unstudied",
+          "evidence": [],
+          "next_review": null
+        }
+      ]
+    },
+    {
+      "id": "B11",
+      "chapter": "cardio",
+      "title": "Cardiac patient, respiration & circulation",
+      "sources": [
+        "C 1–16"
+      ],
+      "topics": [
+        {
+          "id": "B11.01",
+          "objective": "Cat innocent murmur resolves ~5 months, congenital rare, dyspnea/open-mouth, rare primary cardiac cough, HCM; dog congenital more common, MMVD 75–80%, DCM, cough/exercise intolerance",
+          "status": "unstudied",
+          "evidence": [],
+          "next_review": null
+        },
+        {
+          "id": "B11.02",
+          "objective": "RR cats 20–40, dogs 10–30 and size/stress/posture; active inspiration/passive resting expiration; dyspnea; mucosa and CRT",
+          "status": "unstudied",
+          "evidence": [],
+          "next_review": null
+        },
+        {
+          "id": "B11.03",
+          "objective": "Arterial pulse systolic wave, bilateral femoral palpation, rate/perfusion/quality, synchronous auscultation, dropped beats, aortic thrombus",
+          "status": "unstudied",
+          "evidence": [],
+          "next_review": null
+        },
+        {
+          "id": "B11.04",
+          "objective": "Pulse pressure systolic minus diastolic, bounding/thready mechanisms, erratic AF",
+          "status": "unstudied",
+          "evidence": [],
+          "next_review": null
+        },
+        {
+          "id": "B11.05",
+          "objective": "Jugular vein anatomy, sampling, venous return/CVP, normally invisible/nonpalpable, right failure distension/pulsation; photos C3,9,11,13,16",
+          "status": "unstudied",
+          "evidence": [],
+          "next_review": null
+        }
+      ]
+    },
+    {
+      "id": "B12",
+      "chapter": "cardio",
+      "title": "Cardiac anatomy, cycle & physical examination",
+      "sources": [
+        "C 5–6,17–23,30"
+      ],
+      "topics": [
+        {
+          "id": "B12.01",
+          "objective": "Four chambers, AV valves, pulmonic/aortic valve positions, circulation and oxygenation; diagrams C6,17–18",
+          "status": "unstudied",
+          "evidence": [],
+          "next_review": null
+        },
+        {
+          "id": "B12.02",
+          "objective": "Systole/diastole, valve closure sequence, S1 lub and S2 dub",
+          "status": "unstudied",
+          "evidence": [],
+          "next_review": null
+        },
+        {
+          "id": "B12.03",
+          "objective": "Observation apical blows; palpation temperature/sensitivity/thrill/apical blows; percussion cardiac dullness L4–6 R4–5 intercostal spaces",
+          "status": "unstudied",
+          "evidence": [],
+          "next_review": null
+        },
+        {
+          "id": "B12.04",
+          "objective": "Photos C20–22 handling/exam, four exam methods; clinical examination video link C30 pending",
+          "status": "unstudied",
+          "evidence": [],
+          "next_review": null
+        }
+      ]
+    },
+    {
+      "id": "B13",
+      "chapter": "cardio",
+      "title": "Murmurs, PMI & extra sounds",
+      "sources": [
+        "C 23–31"
+      ],
+      "topics": [
+        {
+          "id": "B13.01",
+          "objective": "Turbulence whoosh, timing systolic vs diastolic; intensity grades 1–6 according to lecture",
+          "status": "unstudied",
+          "evidence": [],
+          "next_review": null
+        },
+        {
+          "id": "B13.02",
+          "objective": "PMI pulmonic L2–3 1/3 dorsal, aortic L3–4, mitral L5–6 near sternum, tricuspid 4–5 near sternum (right in clinical interpretation; text omits side); diagram C27",
+          "status": "unstudied",
+          "evidence": [],
+          "next_review": null
+        },
+        {
+          "id": "B13.03",
+          "objective": "S3 after S2 ventricular filling/DCM, feline taurine association in course; S4 before S1 atrial contraction/HCM",
+          "status": "unstudied",
+          "evidence": [],
+          "next_review": null
+        },
+        {
+          "id": "B13.04",
+          "objective": "Heart sound audio links C29 and clinical exam video C30 pending; visual recognition does not replace listening",
+          "status": "unstudied",
+          "evidence": [],
+          "next_review": null
+        }
+      ]
+    },
+    {
+      "id": "B14",
+      "chapter": "respiratory",
+      "title": "Respiratory anatomy & physiology",
+      "sources": [
+        "R 2–9,17–22,25–30"
+      ],
+      "topics": [
+        {
+          "id": "B14.01",
+          "objective": "Upper/lower/thoracic categories; upper tract anatomy, thoracic boundaries, mediastinum contents; lateral radiograph R5 landmarks",
+          "status": "unstudied",
+          "evidence": [],
+          "next_review": null
+        },
+        {
+          "id": "B14.02",
+          "objective": "Turbinates, three passages, dorsal/ventral; sinuses by bone, skull types, frontal/maxillary/sphenoidal labels R8; trachea C-rings, cilia/mucus, trachealis and layers R9",
+          "status": "unstudied",
+          "evidence": [],
+          "next_review": null
+        },
+        {
+          "id": "B14.03",
+          "objective": "Lower tract bronchi/bronchioles/alveolar ducts/alveoli, surfactant and gas exchange; pleural membranes/space, ribs, diaphragm, lung; bronchial tree labels and autonomic bronchodilation/constriction",
+          "status": "unstudied",
+          "evidence": [],
+          "next_review": null
+        },
+        {
+          "id": "B14.04",
+          "objective": "Lobes, hilus, species table and horse exception; R21 text calls left middle lobe while diagram shows cranial lobe divided in two; preserve discrepancy and explain",
+          "status": "unstudied",
+          "evidence": [],
+          "next_review": null
+        },
+        {
+          "id": "B14.05",
+          "objective": "Medulla/pons centers, pneumotaxic/apneustic, DRG/VRG, accessory muscles diagram; mechanical stretch feedback and chemical receptors carotid/aorta/brainstem CO2,pH,O2",
+          "status": "unstudied",
+          "evidence": [],
+          "next_review": null
+        },
+        {
+          "id": "B14.06",
+          "objective": "Inspiration diaphragm/external intercostals, expiration internal intercostals/abdominals for active expiration; resting passive vs course wording; anatomy videos R6 pending",
+          "status": "unstudied",
+          "evidence": [],
+          "next_review": null
+        }
+      ]
+    },
+    {
+      "id": "B15",
+      "chapter": "respiratory",
+      "title": "Upper airway diseases",
+      "sources": [
+        "R 10–16,32–34"
+      ],
+      "topics": [
+        {
+          "id": "B15.01",
+          "objective": "Tracheal collapse toy breeds, mechanism in course, normal/minor/major diagram, obesity/exertion, management, inspiratory vs intrathoracic pattern caveat",
+          "status": "unstudied",
+          "evidence": [],
+          "next_review": null
+        },
+        {
+          "id": "B15.02",
+          "objective": "All feline infectious agents and noninfectious causes; all canine viral/bacterial/fungal agents including secondary invaders",
+          "status": "unstudied",
+          "evidence": [],
+          "next_review": null
+        },
+        {
+          "id": "B15.03",
+          "objective": "Canine structural causes, all listed neoplasia, reverse sneezing reflex, grass awn",
+          "status": "unstudied",
+          "evidence": [],
+          "next_review": null
+        },
+        {
+          "id": "B15.04",
+          "objective": "Brachycephalic syndrome all 11 abnormalities from nares to bronchi; photo R15",
+          "status": "unstudied",
+          "evidence": [],
+          "next_review": null
+        },
+        {
+          "id": "B15.05",
+          "objective": "Laryngeal paralysis large breeds, congenital breeds list, progressive obstruction, stridor/exercise intolerance/distress/collapse; stridor vs stertor",
+          "status": "unstudied",
+          "evidence": [],
+          "next_review": null
+        },
+        {
+          "id": "B15.06",
+          "objective": "Nose discharge, airflow/noise; laryngeal symmetry, tracheal palpation and reproducible cough; R11 still image cannot establish sound",
+          "status": "unstudied",
+          "evidence": [],
+          "next_review": null
+        }
+      ]
+    },
+    {
+      "id": "B16",
+      "chapter": "respiratory",
+      "title": "Lower airway & thoracic cavity diseases",
+      "sources": [
+        "R 23–24"
+      ],
+      "topics": [
+        {
+          "id": "B16.01",
+          "objective": "Lower airway expiratory difficulty as course heuristic; all seven examples, tachypnea/dyspnea, radiography; cardiac differential",
+          "status": "unstudied",
+          "evidence": [],
+          "next_review": null
+        },
+        {
+          "id": "B16.02",
+          "objective": "Pleural air/fluid/solid tissue limits expansion; extended head/neck, rapid shallow breaths, open mouth possible",
+          "status": "unstudied",
+          "evidence": [],
+          "next_review": null
+        },
+        {
+          "id": "B16.03",
+          "objective": "Pleural effusion causes and fluid appearances CHF/FIP/pyothorax/chylothorax; appearance not definitive",
+          "status": "unstudied",
+          "evidence": [],
+          "next_review": null
+        }
+      ]
+    },
+    {
+      "id": "B17",
+      "chapter": "respiratory",
+      "title": "Physical exam & respiratory sounds",
+      "sources": [
+        "R 31–42"
+      ],
+      "topics": [
+        {
+          "id": "B17.01",
+          "objective": "Observation/palpation/percussion/auscultation; nose, larynx/trachea review; thoracic compliance technique",
+          "status": "unstudied",
+          "evidence": [],
+          "next_review": null
+        },
+        {
+          "id": "B17.02",
+          "objective": "Finger-on-finger percussion middle phalanx, both sides, pain and resonance, sonorous lung vs dull mass",
+          "status": "unstudied",
+          "evidence": [],
+          "next_review": null
+        },
+        {
+          "id": "B17.03",
+          "objective": "Sound generation vibration; normal bronchial harsh/central, vesicular soft/peripheral, bronchovesicular intermediate and decreased sounds",
+          "status": "unstudied",
+          "evidence": [],
+          "next_review": null
+        },
+        {
+          "id": "B17.04",
+          "objective": "Adventitious crackles popping/reopening, wheezes musical/narrowed lumen; causes as described, wording ambiguity 'airway section' flagged",
+          "status": "unstudied",
+          "evidence": [],
+          "next_review": null
+        },
+        {
+          "id": "B17.05",
+          "objective": "Purring obscures subtle sounds; R37/40 linked audio pending, not verified; case application",
+          "status": "unstudied",
+          "evidence": [],
+          "next_review": null
+        }
+      ]
+    },
+    {
+      "id": "B18",
+      "chapter": "integration",
+      "title": "Cumulative clinical examination",
+      "sources": [
+        "All five PDFs"
+      ],
+      "topics": [
+        {
+          "id": "B18.01",
+          "objective": "Interleaved source-based cases: oral lesion, abdominal mass/obstruction/GDV, cardiac murmur and perfusion, dyspnea localization",
+          "status": "unstudied",
+          "evidence": [],
+          "next_review": null
+        },
+        {
+          "id": "B18.02",
+          "objective": "All numerical values, species contrasts, breed predispositions, classifications, normal/abnormal findings and source images",
+          "status": "unstudied",
+          "evidence": [],
+          "next_review": null
+        },
+        {
+          "id": "B18.03",
+          "objective": "Delayed recall, practical image recognition and separate audio assessment; close remaining gaps",
+          "status": "unstudied",
+          "evidence": [],
+          "next_review": null
+        }
+      ]
+    }
+  ],
+  "history": [],
+  "source_review": {
+    "pdf_pages": 153,
+    "external_media": "linked videos and audio not watched/listened; some photo captions low resolution",
+    "note": "Page ranges use PDF page numbers. No assessment results yet."
+  }
+}

@@ -29,7 +29,7 @@
     "acquired": "Independent correct immediate recall/application",
     "durable": "Independent correct delayed retrieval on at least two occasions including D+7 or later"
   },
-  "current_block": "B02",
+  "current_block": "B03",
   "blocks": [
     {
       "id": "B01",
@@ -49,6 +49,11 @@
               "date": "2026-12-06",
               "assessment": "B01 initial and targeted retest",
               "summary": "Initial: sequence and pre-exam observations correct. Retest: stops painful manipulation and considers sedation; general anaesthesia/dental radiography and distribution not recalled. Recheck gentle lip lifting and complete documentation."
+            },
+            {
+              "date": "2026-12-06",
+              "assessment": "B02 self-reported recall",
+              "summary": "Q3/Q12 self-reported correct safe opening and anaesthesia/radiography; Q2 partial documentation/lesions, exact omissions unknown. Full screening sequence not reassessed."
             }
           ],
           "next_review": "2026-12-06"
@@ -75,6 +80,11 @@
               "date": "2026-12-06",
               "assessment": "B01 initial and targeted retest",
               "summary": "Initial: correct colour associations; retest: possible CO exposure, not diagnostic. Recheck exact term hyperbilirubinaemia and clinical context during delayed retrieval."
+            },
+            {
+              "date": "2026-12-06",
+              "assessment": "B02 self-reported recall",
+              "summary": "Q12 self-reported correct: cherry-red colour not diagnostic of CO exposure. Delayed recall of all colours still pending."
             }
           ],
           "next_review": "2026-12-07"
@@ -82,12 +92,17 @@
         {
           "id": "B01.04",
           "objective": "CRT technique and 1–2 s; hypoperfusion, dehydration, hypovolaemia, shock; interpret pulse, HR, temperature; normal CRT not exclusion",
-          "status": "fragile",
+          "status": "acquired",
           "evidence": [
             {
               "date": "2026-12-06",
               "assessment": "B01 initial and targeted retest",
               "summary": "Initial: causes of prolonged CRT and hypoperfusion recognized. Retest: blanching, 1–2 s interval and pulse quality/heart rate/temperature not recalled; knows normal CRT does not exclude serious disease."
+            },
+            {
+              "date": "2026-12-06",
+              "assessment": "B02 self-reported recall",
+              "summary": "Q11 self-reported correct CRT technique, normal interval and three contextual parameters; provisional acquisition from self-report combined with earlier recall of causes. Verify on cumulative examination."
             }
           ],
           "next_review": "2026-12-06"
@@ -101,6 +116,11 @@
               "date": "2026-12-06",
               "assessment": "B01 initial and targeted retest",
               "summary": "Initial: recognizes yellow/icteric appearance; overinterprets red colour. Retest: knows colour alone cannot confirm CO; independent image description and other source images still need testing."
+            },
+            {
+              "date": "2026-12-06",
+              "assessment": "B02 self-reported recall",
+              "summary": "Q12 verbal colour interpretation correct by self-report; original photo recognition not retested."
             }
           ],
           "next_review": "2026-12-06"
@@ -119,51 +139,93 @@
         {
           "id": "B02.01",
           "objective": "Buccal, alveolar, lingual, sublingual, palatal anatomy; bilateral inspection; erythema, erosion, ulcer, nodules, mass, bleeding, necrosis, discharge, asymmetry; documentation and biopsy",
-          "status": "unstudied",
-          "evidence": [],
-          "next_review": null
+          "status": "fragile",
+          "evidence": [
+            {
+              "date": "2026-12-06",
+              "assessment": "B02 self-reported recall",
+              "summary": "Q1 correct, Q2 partial by self-report. Anatomy recalled; lesion list/documentation/biopsy need targeted retrieval, exact omissions unknown."
+            }
+          ],
+          "next_review": "2026-12-06"
         },
         {
           "id": "B02.02",
           "objective": "Feline opening: lips, zygomatic arches, muzzle, mandibular incisors, stop on pain; tongue depressor",
-          "status": "unstudied",
-          "evidence": [],
-          "next_review": null
+          "status": "acquired",
+          "evidence": [
+            {
+              "date": "2026-12-06",
+              "assessment": "B02 self-reported recall",
+              "summary": "Q3 correct by self-report: feline mouth opening and both tongue depressor benefits. Provisional pending independent verification."
+            }
+          ],
+          "next_review": "2026-12-07"
         },
         {
           "id": "B02.03",
           "objective": "Dorsal/ventral tongue, physiological feline filiform papillae, trauma/burns, colour; FCV/uraemia; frenulum, floor, anchored string never pull; sublingual technique",
-          "status": "unstudied",
-          "evidence": [],
-          "next_review": null
+          "status": "acquired",
+          "evidence": [
+            {
+              "date": "2026-12-06",
+              "assessment": "B02 self-reported recall",
+              "summary": "Q4/Q5/Q6/Q13 correct by self-report: papillae, ulcer differentials, anchored string, structures and sublingual technique. Dorsal/ventral inspection and full tongue lesion list need cumulative check."
+            }
+          ],
+          "next_review": "2026-12-07"
         },
         {
           "id": "B02.04",
           "objective": "Hard palate cleft/asymmetry/ulcer/mass; caudal oral cavity and oropharynx; halitosis vs fruity/ketotic breath",
-          "status": "unstudied",
-          "evidence": [],
-          "next_review": null
+          "status": "acquired",
+          "evidence": [
+            {
+              "date": "2026-12-06",
+              "assessment": "B02 self-reported recall",
+              "summary": "Q6/Q7 correct by self-report: hard palate findings and breath odour. Caudal cavity/oropharynx not explicitly assessed; recheck."
+            }
+          ],
+          "next_review": "2026-12-07"
         },
         {
           "id": "B02.05",
           "objective": "Gingivitis focal/generalised, recession, bleeding spontaneous/probing, beyond margin; GI 0–3; GI not attachment loss",
-          "status": "unstudied",
-          "evidence": [],
-          "next_review": null
+          "status": "fragile",
+          "evidence": [
+            {
+              "date": "2026-12-06",
+              "assessment": "B02 self-reported recall",
+              "summary": "Q8/Q10 correct GI grading, distribution and distinction from attachment loss by self-report; Q14 incorrect on five gingival assessment parameters. Exact omissions unknown."
+            }
+          ],
+          "next_review": "2026-12-06"
         },
         {
           "id": "B02.06",
           "objective": "Gingival enlargement focal/diffuse, chronic inflammation, Boxer, ciclosporin, amlodipine, biopsy vs neoplasia",
-          "status": "unstudied",
-          "evidence": [],
-          "next_review": null
+          "status": "acquired",
+          "evidence": [
+            {
+              "date": "2026-12-06",
+              "assessment": "B02 self-reported recall",
+              "summary": "Q9 correct by self-report: Boxer, chronic inflammation, ciclosporin, amlodipine and biopsy. Focal/diffuse enlargement not separately tested."
+            }
+          ],
+          "next_review": "2026-12-07"
         },
         {
           "id": "B02.07",
           "objective": "Visuals P9–11,14,25–26,36–37: handling, red lesions, distribution, masses; describe before diagnosis",
           "status": "unstudied",
-          "evidence": [],
-          "next_review": null
+          "evidence": [
+            {
+              "date": "2026-12-06",
+              "assessment": "teaching_only",
+              "summary": "Source photographs discussed; no independent source-image recognition question administered. Not assessed."
+            }
+          ],
+          "next_review": "2026-12-06"
         }
       ]
     },
@@ -932,6 +994,56 @@
       "event": "switch_to_exam_cram",
       "current_block": "B02",
       "reason": "Imminent exam; retain all previous evidence and unresolved topics."
+    },
+    {
+      "date": "2026-12-06",
+      "block": "B02",
+      "assessment": "self_reported_reveal_on_demand",
+      "score": 19,
+      "max_score": 20,
+      "validated": false,
+      "question_results": {
+        "Q1": "correct",
+        "Q2": "partial",
+        "Q3": "correct",
+        "Q4": "correct",
+        "Q5": "correct",
+        "Q6": "correct",
+        "Q7": "correct",
+        "Q8": "correct",
+        "Q9": "correct",
+        "Q10": "correct",
+        "Q11": "correct",
+        "Q12": "correct",
+        "Q13": "correct",
+        "Q14": "incorrect"
+      },
+      "bonus_questions": [
+        "Q13",
+        "Q14"
+      ],
+      "topic_counts": {
+        "acquired": 4,
+        "fragile": 2,
+        "unstudied": 1,
+        "durable": 0
+      },
+      "note": "Learner self-reported performance after revealing model answers; acquisition labels provisional, not independently verified. Q2 partial, Q14 incorrect; original images not assessed."
+    },
+    {
+      "date": "2026-12-06",
+      "block": "B02",
+      "event": "advance_with_pending_review",
+      "validated": false,
+      "next_block": "B03",
+      "pending_topics": [
+        "B02.01",
+        "B02.05",
+        "B02.07",
+        "B01.01",
+        "B01.05"
+      ],
+      "next_action": "Proceed to B03 in exam_cram mode. Briefly retrieve Q2/Q14, assess original B02 photos later, verify CRT and other provisional acquisitions in B18."
     }
   ],
   "source_review": {

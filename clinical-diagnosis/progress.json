@@ -29,7 +29,7 @@
     "acquired": "Independent correct immediate recall/application",
     "durable": "Independent correct delayed retrieval on at least two occasions including D+7 or later"
   },
-  "current_block": "B06",
+  "current_block": "B07",
   "blocks": [
     {
       "id": "B01",
@@ -513,44 +513,80 @@
         {
           "id": "B06.01",
           "objective": "Goals of palpation: identify organ, size, shape, consistency, mobility, pain, masses, contents and species",
-          "status": "unstudied",
-          "evidence": [],
-          "next_review": null
+          "status": "fragile",
+          "evidence": [
+            {
+              "date": "2026-12-06",
+              "assessment": "B06 self-reported recall",
+              "summary": "Q1 partial by self-report: seven objectives of abdominal examination; exact omitted elements unknown. Reassess the complete list in B18."
+            }
+          ],
+          "next_review": "2026-12-06"
         },
         {
           "id": "B06.02",
           "objective": "Liver location/right caudate process, palpability by conformation, forequarter elevation, margins; feline and canine hepatomegaly causes, microhepatica/PSS",
-          "status": "unstudied",
-          "evidence": [],
-          "next_review": null
+          "status": "acquired",
+          "evidence": [
+            {
+              "date": "2026-12-06",
+              "assessment": "B06 self-reported recall",
+              "summary": "Q2–Q7 correct by self-report: liver location, right caudate process/right kidney, palpability by species and thoracic conformation, margins, forequarter elevation, enlarged right side, three feline and eight canine causes of hepatomegaly, microhepatica/PSS. Provisional, not independently verified."
+            }
+          ],
+          "next_review": "2026-12-06"
         },
         {
           "id": "B06.03",
           "objective": "Hepatic signs and functional reserve, species differences PU/PD, acholic feces, small intestinal diarrhea; limits PE",
-          "status": "unstudied",
-          "evidence": [],
-          "next_review": null
+          "status": "fragile",
+          "evidence": [
+            {
+              "date": "2026-12-06",
+              "assessment": "B06 self-reported recall",
+              "summary": "Q8–Q9 partial by self-report: common hepatic signs and functional reserve, species-specific signs (small intestinal diarrhea, acholic feces, PU/PD), limits of physical examination. Exact omissions unknown."
+            }
+          ],
+          "next_review": "2026-12-06"
         },
         {
           "id": "B06.04",
           "objective": "Stomach anatomy and displacement, normal palpability; overeating doughy, gas/fluid tense, obstruction, foreign body, GDV; cat licking/gagging, young overeating, >=12 h undigested food",
-          "status": "unstudied",
-          "evidence": [],
-          "next_review": null
+          "status": "fragile",
+          "evidence": [
+            {
+              "date": "2026-12-06",
+              "assessment": "B06 self-reported recall",
+              "summary": "Q10/Q12 correct; Q11/Q13 partial by self-report: anatomy and five abnormal palpation patterns recalled; conditions for palpability, left costal margin, feline >=12 h undigested food, lip licking/gagging and young animal overeating require cumulative check. Exact omissions unknown."
+            }
+          ],
+          "next_review": "2026-12-06"
         },
         {
           "id": "B06.05",
           "objective": "Foreign body species/breed/age patterns, signs, plication, oral anchoring, imaging",
-          "status": "unstudied",
-          "evidence": [],
-          "next_review": null
+          "status": "fragile",
+          "evidence": [
+            {
+              "date": "2026-12-06",
+              "assessment": "B06 self-reported recall",
+              "summary": "Q14/Q16 correct; Q15 partial by self-report: species/breed/age patterns, linear foreign body/plication, tongue anchoring and imaging recalled; full clinical findings list needs reassessment. Exact omissions unknown."
+            }
+          ],
+          "next_review": "2026-12-06"
         },
         {
           "id": "B06.06",
           "objective": "GDV rotation and left pylorus, obstruction, portal/caval compression, venous return/CO/BP; all eight risk factors and eight signs, emergency",
-          "status": "unstudied",
-          "evidence": [],
-          "next_review": null
+          "status": "acquired",
+          "evidence": [
+            {
+              "date": "2026-12-06",
+              "assessment": "B06 self-reported recall",
+              "summary": "Q17–Q20 correct by self-report: gastric distension/rotation, left pylorus, inflow/outflow obstruction, portal/caval compression, venous return/CO/BP consequences, all eight risk factors and all eight clinical signs, immediate intervention. Provisional, not independently verified."
+            }
+          ],
+          "next_review": "2026-12-06"
         }
       ]
     },
@@ -1470,6 +1506,100 @@
         "B05.04"
       ],
       "next_action": "Proceed immediately to B06 in exam_cram mode, without additional remediation. Preserve all prior gaps and B05 partial/incorrect items for B18; prioritize B04.02 (Q19 incorrect). B04 PD staging and FCGS signs improved on self-report but remaining topic elements require cumulative verification. Coverage first."
+    },
+    {
+      "date": "2026-12-06",
+      "block": "B06",
+      "assessment": "self_reported_reveal_on_demand",
+      "score": 17,
+      "max_score": 20,
+      "validated": false,
+      "question_results": {
+        "Q1": "partial",
+        "Q2": "correct",
+        "Q3": "correct",
+        "Q4": "correct",
+        "Q5": "correct",
+        "Q6": "correct",
+        "Q7": "correct",
+        "Q8": "partial",
+        "Q9": "partial",
+        "Q10": "correct",
+        "Q11": "partial",
+        "Q12": "correct",
+        "Q13": "partial",
+        "Q14": "correct",
+        "Q15": "partial",
+        "Q16": "correct",
+        "Q17": "correct",
+        "Q18": "correct",
+        "Q19": "correct",
+        "Q20": "correct"
+      },
+      "question_topic_ids": {
+        "Q1": "B06.01",
+        "Q2": "B06.02",
+        "Q3": "B06.02",
+        "Q4": "B06.02",
+        "Q5": "B06.02",
+        "Q6": "B06.02",
+        "Q7": "B06.02",
+        "Q8": "B06.03",
+        "Q9": "B06.03",
+        "Q10": "B06.04",
+        "Q11": "B06.04",
+        "Q12": "B06.04",
+        "Q13": "B06.04",
+        "Q14": "B06.05",
+        "Q15": "B06.05",
+        "Q16": "B06.05",
+        "Q17": "B06.06",
+        "Q18": "B06.06",
+        "Q19": "B06.06",
+        "Q20": "B06.06"
+      },
+      "subscores": {
+        "B06": {
+          "score": 17,
+          "max_score": 20
+        }
+      },
+      "topic_counts": {
+        "acquired": 2,
+        "fragile": 4,
+        "unstudied": 0,
+        "durable": 0
+      },
+      "note": "Learner submitted 14 correct, 6 partial, 0 incorrect; arithmetic verified. Provisional acquisition labels, no independent validation or durable mastery inferred. Exact omissions unknown. Q1/Q8/Q9/Q11/Q13/Q15 to be reassessed in B18."
+    },
+    {
+      "date": "2026-12-06",
+      "block": "B06",
+      "event": "advance_with_pending_review",
+      "validated": false,
+      "next_block": "B07",
+      "pending_topics": [
+        "B03.01",
+        "B03.02",
+        "B02.01",
+        "B02.05",
+        "B02.07",
+        "B01.01",
+        "B01.05",
+        "B04.02",
+        "B04.03",
+        "B04.04",
+        "B04.05",
+        "B05.01",
+        "B05.02",
+        "B05.03",
+        "B05.04",
+        "B06.01",
+        "B06.03",
+        "B06.04",
+        "B06.05"
+      ],
+      "next_action": "Proceed immediately to B07 in exam_cram mode without additional remediation or earlier-block retrieval. Preserve all prior gaps and B06 Q1/Q8/Q9/Q11/Q13/Q15 for B18; independently verify provisional acquisitions, including GDV. Coverage first."
     }
   ],
   "source_review": {

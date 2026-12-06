@@ -1175,6 +1175,13 @@
         "B01.05"
       ],
       "next_action": "Proceed immediately to B04 in exam_cram mode. No additional remedial session now. Prioritize these pending topics in B18 cumulative examination; also independently verify provisional acquisitions, CRT and P43 skull recognition. Preserve coverage-first strategy."
+    },
+    {
+      "date": "2026-12-06",
+      "event": "revision_support_prepared",
+      "scope": "B01–B17",
+      "format": "15 panoramic quick-reference sheets",
+      "note": "Reference material only; no learner assessment, topic status or current block changed."
     }
   ],
   "source_review": {

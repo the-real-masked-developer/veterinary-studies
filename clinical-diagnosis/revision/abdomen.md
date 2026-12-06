@@ -195,3 +195,49 @@ Use the L22–23 tables above to check each organ and all seven paired species d
 </details>
 
 Source note: L14–16 (before Anal Sacs), L22–23 summary tables; no clinical photographs or anatomical drawings in B09. Explanatory mechanisms and detailed topography are supplementary, not quotations from the PDF.
+
+## B10 — Anal sacs & rectal/perineal examination (L16–23)
+
+### Anal sacs (L16–18)
+Deux sacs de part et d'autre du canal anal, ducts vers le canal. Non palpables extérieurement chez chien/chat; sécrétions de couleur et consistance variables; flore mixte physiologique. Six paramètres 3S–PES: size, shape, symmetry, pain, ease of expression, secretion characteristics. Impaction: matière épaisse/pâteuse, difficile à exprimer; sacculitis = inflammation; abscessation et rupture/fistula possibles (évolution non obligatoire). Chien: jusqu'à 12% selon le cours, German Shepherds et small breeds; chat moins fréquent, obesity et altered fecal consistency. Chien: scooting, chewing anus/tail base, avoidance of sitting, tail-chasing, perianal swelling. Chat: excessive perineal grooming, redirected hindlimb grooming, difficulty settling/sitting, swelling. Infection: pain, swelling, bloody/purulent discharge. Bactéries seules non diagnostiques; bactéries intracellulaires dans neutrophiles en faveur d'infection. Sedation selon douleur/tolérance.
+
+Anal sac adenocarcinoma: malin, fort potentiel métastatique, sublumbar lymph nodes, même petite tumeur primaire; hypercalcemia of malignancy possible (PU/PD, vomiting, constipation, generalized muscle weakness). Compléments explicitement hors PDF: positions 4h/8h, phagocytose et PTHrP comme mécanisme possible.
+
+### Rectal examination (L18–21)
+| Cats | Dogs |
+|---|---|
+| Scooting | Tenesmus |
+| Dyschezia | Dyschezia |
+| Hematochezia | Hematochezia |
+| Chronic diarrhea | Diarrhea |
+| Constipation/obstipation/megacolon | Constipation |
+| Fecal incontinence | Dysuria/stranguria |
+| Pelvic trauma | Suspected perianal abnormalities |
+| Previous anal sac disease | Suspected perineal hernia |
+
+Non systématique à chaque visite féline. Preparation: restraint, sedation si nécessaire surtout chat, gloves/lubrication, acclimatization, external inspection préalable. Sept anomalies: fecal contamination, matted fur, inflammation, swelling, masses, draining fistulas, enlarged anal sacs.
+Anal wink: stimulation du bord anal avec doigt ganté → contraction sphinctérienne. Tonus diminué/absent suggère impaired innervation; chez chat: pelvic trauma, spinal abnormalities, sacrocaudal malformations, Manx-associated neurological disorders, urinary/fecal incontinence. Complément: nerf pudendal et segments sacrés participent au réflexe.
+DRE douce sans force: rectal mucosa/wall, pelvic diaphragm, pelvic bones, urethra (ventral pelvic floor), prostate (male dog), bilateral anal sacs, anal/rectal margins. Mucosa smooth/supple/uniform. Anomalies: wall thickening, irregular mucosa, rectal/anal masses, diaphragm defects, pelvic fractures/narrowing, palpable enlarged iliac nodes, enlarged/painful sacs. Examiner aussi le canal au retrait (superficial masses/hernia defects).
+
+### Perianal tumors & hernia (L21–22)
+Perianal gland adenomas: older intact male dogs; CBBS (Cocker Spaniel, Bulldog, Beagle, Samoyed); généralement bénins/non métastatiques; ulceration/necrosis, bleeding/intense pruritus. DDx malignant anal SCC and melanoma. Distinguer d'anal sac adenocarcinoma. Perineal hernia: défaut du pelvic diaphragm, structures abdominales/pelviennes dans ischiorectal fossa; RBP (rectum, urinary bladder, prostate); unilateral/bilateral swelling, reducible swelling, tenesmus, dyschezia, constipation/obstipation, urinary obstruction si bladder. Confirmation par rectal exam.
+
+### Quick recall (English)
+<details><summary>List the six anal sac examination parameters and distinguish normal flora from infection.</summary>
+
+3S–PES; bacteria alone do not prove infection; intracellular bacteria within neutrophils support infection.
+</details>
+<details><summary>List the four hypercalcemia signs and the typical metastatic site.</summary>
+
+PU/PD, vomiting, constipation, generalized muscle weakness; sublumbar nodes even with small primary.
+</details>
+<details><summary>Reconstruct both species' rectal examination indications, seven external findings, seven internal structures and seven abnormal DRE findings.</summary>
+
+Use the L18–21 sections above after attempting.
+</details>
+<details><summary>Contrast perianal gland adenoma and anal sac adenocarcinoma; explain perineal hernia and its complication.</summary>
+
+Older intact male, CBBS, usually benign vs malignant anal sac tumor; pelvic diaphragm defect, ischiorectal fossa, rectum/bladder/prostate, urinary obstruction, rectal exam confirmation.
+</details>
+
+Source review: L16–23 visually inspected; comparison tables L17–19 and summaries L22–23, no clinical photographs or anatomical drawings. Summary tables from B09 overlap; no earlier-block remediation. Teaching only; assessment pending.

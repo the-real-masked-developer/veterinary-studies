@@ -29,7 +29,7 @@
     "acquired": "Independent correct immediate recall/application",
     "durable": "Independent correct delayed retrieval on at least two occasions including D+7 or later"
   },
-  "current_block": "B07",
+  "current_block": "B08",
   "blocks": [
     {
       "id": "B01",
@@ -601,37 +601,67 @@
         {
           "id": "B07.01",
           "objective": "Spleen location/body/tail, shapes cat/dog, normal smooth and not palpable, mobility and gastrosplenic ligament vs liver",
-          "status": "unstudied",
-          "evidence": [],
-          "next_review": null
+          "status": "fragile",
+          "evidence": [
+            {
+              "date": "2026-12-06",
+              "assessment": "B07 self-reported recall",
+              "summary": "Q1/Q2 correct by self-report: location, body/tail, shapes, surface and normal palpability. Q3/Q4 partial: ventral/caudal displacement and palpation accessibility; differentiation from liver by mobility, gastrosplenic ligament and caudal displacement. Exact omissions unknown."
+            }
+          ],
+          "next_review": "2026-12-06"
         },
         {
           "id": "B07.02",
           "objective": "Generalized vs focal enlargement, nodular surface, mass differentials, gentle palpation; all common and species-specific splenomegaly causes, torsion breeds",
-          "status": "unstudied",
-          "evidence": [],
-          "next_review": null
+          "status": "fragile",
+          "evidence": [
+            {
+              "date": "2026-12-06",
+              "assessment": "B07 self-reported recall",
+              "summary": "Q5/Q8/Q9 incorrect: generalized enlargement interpretation and localized mass differential diagnoses; all feline-associated and canine-associated causes of splenomegaly. Q6/Q7/Q10 partial: undulating surface/focal architectural changes, five shared causes, torsion conformation and breeds, gentle palpation. Prioritize this entire topic in B18; exact omissions unknown."
+            }
+          ],
+          "next_review": "2026-12-06"
         },
         {
           "id": "B07.03",
           "objective": "Pancreatic endocrine/exocrine anatomy, left/right lobes and relations; normal nonpalpable",
-          "status": "unstudied",
-          "evidence": [],
-          "next_review": null
+          "status": "fragile",
+          "evidence": [
+            {
+              "date": "2026-12-06",
+              "assessment": "B07 self-reported recall",
+              "summary": "Q11/Q13 correct: pancreatic location, functions, two lobes, right lobe anatomical relationships and normal nonpalpability. Q12 partial: left lobe extends caudomedially from pylorus, crosses median plane behind stomach. Exact omission unknown."
+            }
+          ],
+          "next_review": "2026-12-06"
         },
         {
           "id": "B07.04",
           "objective": "Pancreatitis nonspecific signs, pain dogs 58% cats <=19%, not pathognomonic",
-          "status": "unstudied",
-          "evidence": [],
-          "next_review": null
+          "status": "fragile",
+          "evidence": [
+            {
+              "date": "2026-12-06",
+              "assessment": "B07 self-reported recall",
+              "summary": "Q14 partial: five nonspecific physical findings/observations of pancreatitis. Q15/Q16 correct: pain in dogs 58%, cats <=19%, absence of pain does not exclude pancreatitis, pain is not pathognomonic, main purpose of pancreatic palpation. Exact omitted findings unknown."
+            }
+          ],
+          "next_review": "2026-12-06"
         },
         {
           "id": "B07.05",
           "objective": "Pancreatic neoplasia and nodular hyperplasia species differences, canine signs, ultrasound hypo/necrosis hyper/fibrosis fluid",
-          "status": "unstudied",
-          "evidence": [],
-          "next_review": null
+          "status": "fragile",
+          "evidence": [
+            {
+              "date": "2026-12-06",
+              "assessment": "B07 self-reported recall",
+              "summary": "Q17 incorrect: nodular hyperplasia common in older cats at necropsy, feline pancreatic neoplasia extremely rare, structural changes rarely palpable. Q19 partial: five signs of canine pancreatic neoplasia. Q18/Q20 correct: canine exocrine tumor rarity, adenocarcinoma, rare palpability; ultrasound hypo/necrosis, hyper/fibrosis and peripancreatic fluid. Exact omissions unknown."
+            }
+          ],
+          "next_review": "2026-12-06"
         }
       ]
     },
@@ -1600,6 +1630,105 @@
         "B06.05"
       ],
       "next_action": "Proceed immediately to B07 in exam_cram mode without additional remediation or earlier-block retrieval. Preserve all prior gaps and B06 Q1/Q8/Q9/Q11/Q13/Q15 for B18; independently verify provisional acquisitions, including GDV. Coverage first."
+    },
+    {
+      "date": "2026-12-06",
+      "block": "B07",
+      "assessment": "self_reported_reveal_on_demand",
+      "score": 12,
+      "max_score": 20,
+      "validated": false,
+      "question_results": {
+        "Q1": "correct",
+        "Q2": "correct",
+        "Q3": "partial",
+        "Q4": "partial",
+        "Q5": "incorrect",
+        "Q6": "partial",
+        "Q7": "partial",
+        "Q8": "incorrect",
+        "Q9": "incorrect",
+        "Q10": "partial",
+        "Q11": "correct",
+        "Q12": "partial",
+        "Q13": "correct",
+        "Q14": "partial",
+        "Q15": "correct",
+        "Q16": "correct",
+        "Q17": "incorrect",
+        "Q18": "correct",
+        "Q19": "partial",
+        "Q20": "correct"
+      },
+      "question_topic_ids": {
+        "Q1": "B07.01",
+        "Q2": "B07.01",
+        "Q3": "B07.01",
+        "Q4": "B07.01",
+        "Q5": "B07.02",
+        "Q6": "B07.02",
+        "Q7": "B07.02",
+        "Q8": "B07.02",
+        "Q9": "B07.02",
+        "Q10": "B07.02",
+        "Q11": "B07.03",
+        "Q12": "B07.03",
+        "Q13": "B07.03",
+        "Q14": "B07.04",
+        "Q15": "B07.04",
+        "Q16": "B07.04",
+        "Q17": "B07.05",
+        "Q18": "B07.05",
+        "Q19": "B07.05",
+        "Q20": "B07.05"
+      },
+      "subscores": {
+        "B07": {
+          "score": 12,
+          "max_score": 20
+        }
+      },
+      "topic_counts": {
+        "acquired": 0,
+        "fragile": 5,
+        "unstudied": 0,
+        "durable": 0
+      },
+      "note": "Learner submitted 8 correct, 8 partial, 4 incorrect; arithmetic verified. Self-assessment confirmed by learner, not independently validated. All five topics contain partial/incorrect components; exact omissions unknown. Prioritize Q5/Q8/Q9/Q17 and retain all partial items for B18."
+    },
+    {
+      "date": "2026-12-06",
+      "block": "B07",
+      "event": "advance_with_pending_review",
+      "validated": false,
+      "next_block": "B08",
+      "pending_topics": [
+        "B03.01",
+        "B03.02",
+        "B02.01",
+        "B02.05",
+        "B02.07",
+        "B01.01",
+        "B01.05",
+        "B04.02",
+        "B04.03",
+        "B04.04",
+        "B04.05",
+        "B05.01",
+        "B05.02",
+        "B05.03",
+        "B05.04",
+        "B06.01",
+        "B06.03",
+        "B06.04",
+        "B06.05",
+        "B07.01",
+        "B07.02",
+        "B07.03",
+        "B07.04",
+        "B07.05"
+      ],
+      "next_action": "Proceed immediately to B08 in exam_cram mode without remediation or earlier-block retrieval. Preserve all prior gaps and B07 Q3/Q4/Q5/Q6/Q7/Q8/Q9/Q10/Q12/Q14/Q17/Q19 for B18 cumulative examination; prioritize Q5/Q8/Q9/Q17. Independently verify provisional acquisitions. Coverage first."
     }
   ],
   "source_review": {

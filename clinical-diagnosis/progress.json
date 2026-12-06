@@ -29,7 +29,7 @@
     "acquired": "Independent correct immediate recall/application",
     "durable": "Independent correct delayed retrieval on at least two occasions including D+7 or later"
   },
-  "current_block": "B08",
+  "current_block": "B09",
   "blocks": [
     {
       "id": "B01",
@@ -676,51 +676,93 @@
         {
           "id": "B08.01",
           "objective": "Duodenum/jejunum/ileum, location, accessible jejunum; normal texture and cat/dog firmness; palpation wall, content, distribution, pain",
-          "status": "unstudied",
-          "evidence": [],
-          "next_review": null
+          "status": "fragile",
+          "evidence": [
+            {
+              "date": "2026-12-06",
+              "assessment": "B08 self-reported recall",
+              "summary": "Q1/Q2 partial: anatomy/localization and jejunal accessibility; palpation parameters, normal loops, species firmness and peristalsis. Exact omissions unknown."
+            }
+          ],
+          "next_review": "2026-12-07"
         },
         {
           "id": "B08.02",
           "objective": "Diffuse vs focal thickening causes; parasites pot-belly/doughy",
-          "status": "unstudied",
-          "evidence": [],
-          "next_review": null
+          "status": "fragile",
+          "evidence": [
+            {
+              "date": "2026-12-06",
+              "assessment": "B08 self-reported recall",
+              "summary": "Q3/Q4 partial: five diffuse and three focal thickening causes; heavy parasitism pot-belly/doughy findings. Exact omissions unknown."
+            }
+          ],
+          "next_review": "2026-12-07"
         },
         {
           "id": "B08.03",
           "objective": "IBD signs, cat small-cell lymphoma overlap/biopsy; canine forms, melena and all breed predispositions; blood/feces/imaging/folate/cobalamin/biopsy",
-          "status": "unstudied",
-          "evidence": [],
-          "next_review": null
+          "status": "fragile",
+          "evidence": [
+            {
+              "date": "2026-12-06",
+              "assessment": "B08 self-reported recall",
+              "summary": "Q6 correct: feline IBD vs small-cell lymphoma overlap and biopsy. Q5/Q7/Q8/Q9 incorrect: five IBD clinical findings, canine forms/melena, full breed predispositions, and six further diagnostic investigations. Highest priority B18; exact omissions unknown."
+            }
+          ],
+          "next_review": "2026-12-07"
         },
         {
           "id": "B08.04",
           "objective": "Neoplasia types and breed/sex, palpable 20–50% dogs, signs",
-          "status": "unstudied",
-          "evidence": [],
-          "next_review": null
+          "status": "fragile",
+          "evidence": [
+            {
+              "date": "2026-12-06",
+              "assessment": "B08 self-reported recall",
+              "summary": "Q11 correct: canine tumor types, male predisposition, Collie/German Shepherd adenocarcinoma. Q10/Q12 partial: feline tumor hierarchy/types and clinical examination findings including canine 20–50% palpability; exact omissions unknown."
+            }
+          ],
+          "next_review": "2026-12-07"
         },
         {
           "id": "B08.05",
           "objective": "Intussusception mechanism/sites, foreign bodies/enteritis/parvovirus, feline prolapse differential",
-          "status": "unstudied",
-          "evidence": [],
-          "next_review": null
+          "status": "acquired",
+          "evidence": [
+            {
+              "date": "2026-12-06",
+              "assessment": "B08 self-reported recall",
+              "summary": "Q13/Q14 correct: mechanism/direction, obstruction, foreign body/enteritis, canine ileocolic/jejunojejunal sites and parvovirus, feline rectal prolapse differential. Provisional immediate self-report only."
+            }
+          ],
+          "next_review": "2026-12-07"
         },
         {
           "id": "B08.06",
           "objective": "Ingesta/fluid sloshing/gas/foreign object; small intestinal diarrhea features and all listed causes; borborygmi interpretation",
-          "status": "unstudied",
-          "evidence": [],
-          "next_review": null
+          "status": "fragile",
+          "evidence": [
+            {
+              "date": "2026-12-06",
+              "assessment": "B08 self-reported recall",
+              "summary": "Q18 correct: contents/motility and absent/excessive borborygmi. Q15/Q16/Q17 partial: luminal palpation and pain, six small intestinal diarrhea features and nine categories of causes. Exact omissions unknown."
+            }
+          ],
+          "next_review": "2026-12-07"
         },
         {
           "id": "B08.07",
           "objective": "Mesenteric node location, normal nonpalpable, inflammatory/neoplastic; cat 20–50% lymphoma and dog imaging",
-          "status": "unstudied",
-          "evidence": [],
-          "next_review": null
+          "status": "fragile",
+          "evidence": [
+            {
+              "date": "2026-12-06",
+              "assessment": "B08 self-reported recall",
+              "summary": "Q19 correct: node anatomy, normal nonpalpability, inflammatory/neoplastic enlargement. Q20 partial: feline IBD/lymphoma, 20–50% palpable small-cell lymphoma lymphadenopathy and canine imaging/laparotomy; exact omissions unknown."
+            }
+          ],
+          "next_review": "2026-12-07"
         }
       ]
     },
@@ -1729,6 +1771,111 @@
         "B07.05"
       ],
       "next_action": "Proceed immediately to B08 in exam_cram mode without remediation or earlier-block retrieval. Preserve all prior gaps and B07 Q3/Q4/Q5/Q6/Q7/Q8/Q9/Q10/Q12/Q14/Q17/Q19 for B18 cumulative examination; prioritize Q5/Q8/Q9/Q17. Independently verify provisional acquisitions. Coverage first."
+    },
+    {
+      "date": "2026-12-06",
+      "block": "B08",
+      "assessment": "self_reported_reveal_on_demand",
+      "score": 11,
+      "max_score": 20,
+      "validated": false,
+      "question_results": {
+        "Q1": "partial",
+        "Q2": "partial",
+        "Q3": "partial",
+        "Q4": "partial",
+        "Q5": "incorrect",
+        "Q6": "correct",
+        "Q7": "incorrect",
+        "Q8": "incorrect",
+        "Q9": "incorrect",
+        "Q10": "partial",
+        "Q11": "correct",
+        "Q12": "partial",
+        "Q13": "correct",
+        "Q14": "correct",
+        "Q15": "partial",
+        "Q16": "partial",
+        "Q17": "partial",
+        "Q18": "correct",
+        "Q19": "correct",
+        "Q20": "partial"
+      },
+      "question_topic_ids": {
+        "Q1": "B08.01",
+        "Q2": "B08.01",
+        "Q3": "B08.02",
+        "Q4": "B08.02",
+        "Q5": "B08.03",
+        "Q6": "B08.03",
+        "Q7": "B08.03",
+        "Q8": "B08.03",
+        "Q9": "B08.03",
+        "Q10": "B08.04",
+        "Q11": "B08.04",
+        "Q12": "B08.04",
+        "Q13": "B08.05",
+        "Q14": "B08.05",
+        "Q15": "B08.06",
+        "Q16": "B08.06",
+        "Q17": "B08.06",
+        "Q18": "B08.06",
+        "Q19": "B08.07",
+        "Q20": "B08.07"
+      },
+      "subscores": {
+        "B08": {
+          "score": 11,
+          "max_score": 20
+        }
+      },
+      "topic_counts": {
+        "acquired": 1,
+        "fragile": 6,
+        "unstudied": 0,
+        "durable": 0
+      },
+      "note": "Learner submitted 6 correct, 10 partial, 4 incorrect; arithmetic verified. Self-report confirmed by learner, not independently validated. Prioritize Q5/Q7/Q8/Q9 (IBD) and retain all partial items for B18. B02–B08 mean 104/7 = 14.857142857/20. No exact omissions inferred."
+    },
+    {
+      "date": "2026-12-06",
+      "block": "B08",
+      "event": "advance_with_pending_review",
+      "validated": false,
+      "next_block": "B09",
+      "pending_topics": [
+        "B03.01",
+        "B03.02",
+        "B02.01",
+        "B02.05",
+        "B02.07",
+        "B01.01",
+        "B01.05",
+        "B04.02",
+        "B04.03",
+        "B04.04",
+        "B04.05",
+        "B05.01",
+        "B05.02",
+        "B05.03",
+        "B05.04",
+        "B06.01",
+        "B06.03",
+        "B06.04",
+        "B06.05",
+        "B07.01",
+        "B07.02",
+        "B07.03",
+        "B07.04",
+        "B07.05",
+        "B08.01",
+        "B08.02",
+        "B08.03",
+        "B08.04",
+        "B08.06",
+        "B08.07"
+      ],
+      "next_action": "Proceed immediately to B09 in exam_cram without remediation. Preserve all prior gaps, including B07 splenomegaly, and B08 Q1/Q2/Q3/Q4/Q5/Q7/Q8/Q9/Q10/Q12/Q15/Q16/Q17/Q20 for B18; prioritize Q5/Q7/Q8/Q9. Independently verify provisional acquisitions."
     }
   ],
   "source_review": {

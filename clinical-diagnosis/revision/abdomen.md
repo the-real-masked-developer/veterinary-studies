@@ -1,6 +1,6 @@
 # Abdominal examination — B06 onward
 
-Original concise revision notes from lower digestive tract (L). Current coverage: B06, PDF pages 1–5. Add future blocks in order after teaching; do not treat this summary as complete for B07–B11.
+Original concise revision notes from lower digestive tract (L). Current notes: B06 (L1–5) and B08 (L9–14). B07 was assessed but its separate revision summary is not yet present here. Consult progress.json for assessment history and the original PDF for complete coverage.
 
 ## B06 — Liver, stomach, foreign bodies & GDV (L1–5)
 
@@ -68,4 +68,67 @@ See GDV section above. Recall each group of two before checking; shock follows p
 </details>
 
 ## Source and coverage note
-L1–5 include comparison tables but no original clinical photographs or anatomical drawings. Use the original pages to check wording and tables. B07 and later are not yet covered in this revision file.
+L1–5 include comparison tables but no original clinical photographs or anatomical drawings. Use the original pages to check wording and tables. This source note applies to B06.
+
+
+## B08 — Small intestine & mesenteric nodes (L9–14, before Large Intestine)
+
+### Anatomy and palpation (L9–10)
+Duodenum: paroi abdominale droite; jejunum: abdomen moyen ventral, segment principalement accessible; ileum: jonction avec le gros intestin. Peristalsis modifie continuellement le contenu. Checklist TWCDP: texture, wall thickness, contents, distribution, pain. Normal: surface lisse, épaisseur uniforme, anses glissant entre les doigts, sans masses focales, bunching ni douleur. Chat légèrement plus ferme; chien plus souple.
+
+### Wall thickening (L10)
+- Diffuse (P-F-D-E-I): gastrointestinal parasitism, food intolerance, dietary indiscretion, enteritis, IBD.
+- Focal (IFN): IBD, foreign body, intestinal neoplasia. IBD peut donner les deux distributions.
+- Infestation parasitaire importante des jeunes: pot-bellied appearance + doughy abdominal consistency.
+
+### IBD (L10–11)
+Cinq groupes de signes: GI signs chroniques; weight loss et poor body condition; vomiting et/ou diarrhea; abdominal discomfort; épaississement focal ou généralisé. Chez le chat, IBD et small-cell intestinal lymphoma peuvent être cliniquement et échographiquement indiscernables: biopsies intestinales parfois nécessaires. Chez le chien, melena possible si saignement intestinal.
+
+| Forme | Races |
+|---|---|
+| Lymphocytic-plasmacytic enteritis (LPE) | German Shepherd, Shar-Pei |
+| LPE héréditaire sévère | Basenji |
+| Eosinophilic enteritis | Boxer, German Shepherd, Doberman |
+| Familial protein-losing enteropathy and nephropathy | Soft Coated Wheaten Terrier |
+
+Six investigations du cours: bloodwork, fecal analysis, diagnostic imaging, serum folate, serum cobalamin, intestinal biopsy.
+
+### Neoplasia (L11–12)
+Chat: lymphoma dominant, puis adenocarcinoma; mast cell tumors et leiomyosarcoma également possibles. Chien: lymphoma, adenocarcinoma, leiomyosarcoma; mâles surreprésentés dans la plupart des types; Collie et German Shepherd prédisposés à adenocarcinoma. Examen: épaississement focal, masse abdominale, inconfort, perte de poids. Lésions palpables chez 20–50% des chiens atteints selon le cours.
+
+### Intussusception (L12)
+Télescopage intestinal, le plus souvent proximal dans distal, avec risque d'obstruction; associé à foreign body ingestion ou enteritis. Chien: ileocolic et jejunojejunal, parvoviral enteritis prédisposante. Chat: ileocolic intussusception peut imiter rectal prolapse.
+
+### Contents, diarrhea and auscultation (L12–14)
+Ingesta variable avec transit; fluid = sloshing entre les doigts; gas = distension; foreign material = objet distinct ou épaississement localisé. Douleur reproductible: investigation GI ou autre maladie intra-abdominale.
+
+Small intestinal diarrhea: volume fécal augmenté, perte de poids, fréquence généralement sans hausse marquée, tenesmus/dyschezia rares, mucus abondant rare, anses liquidiennes parfois palpables. Neuf catégories de causes canines (1+2+2+2+2): dietary indiscretion; parasitic/viral enteritis et SIBO; pancreatitis et EPI; PSS et hypoadrenocorticism; intestinal obstruction et toxicosis.
+
+Borborygmi nécessitent contenu + motilité. Absence: tube digestif vide, non mobile ou obstruction possible; excès: hypermotilité possiblement liée à diarrhée. Non spécifique.
+
+### Mesenteric lymph nodes (L14)
+Racine mésentérique; autres ganglions associés au jejunum, cecum, colon. Normalement non palpables dans les deux espèces. Enlargement inflammatoire ou néoplasique. Chat: IBD/lymphoma, lymphadénopathie palpable dans 20–50% des small-cell intestinal lymphoma. Chien: rarement détectés par palpation seule, plutôt ultrasound ou exploratory laparotomy. Ultrasound utile dans les deux espèces. Ne pas confondre les deux statistiques 20–50% (lésions néoplasiques canines vs ganglions félins).
+
+### Quick recall (English)
+<details><summary>List the five IBD clinical findings, canine forms, breed associations and six investigations.</summary>
+
+Reconstruct the IBD section and table above from memory before checking. Canine forms: LPE, eosinophilic enteritis, familial protein-losing enteropathy; melena may accompany bleeding.
+
+</details>
+<details><summary>List diffuse and focal thickening differentials and two heavy-parasite findings.</summary>
+
+Diffuse: P-F-D-E-I. Focal: IFN. Young animals: pot belly and doughy consistency.
+
+</details>
+<details><summary>List the six small intestinal diarrhea features and nine cause categories.</summary>
+
+Reconstruct the diarrhea section above (cause groups 1+2+2+2+2).
+
+</details>
+<details><summary>What are the two 20–50% figures, and what are the species differences for palpating mesenteric nodes?</summary>
+
+Canine palpable intestinal neoplastic lesions; feline palpable lymphadenopathy in small-cell intestinal lymphoma. Canine lymphadenopathy seldom detected by palpation alone; ultrasound/laparotomy more often identify it.
+
+</details>
+
+Source note: L9–14 contains comparison tables, no clinical photographs or anatomical drawings within B08. Summary is original and source-linked; see PDF for complete wording. Supplementary mechanism: intussusception may compromise blood supply, causing ischemia/necrosis; not explicitly stated in the B08 course.

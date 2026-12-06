@@ -29,7 +29,7 @@
     "acquired": "Independent correct immediate recall/application",
     "durable": "Independent correct delayed retrieval on at least two occasions including D+7 or later"
   },
-  "current_block": "B05",
+  "current_block": "B06",
   "blocks": [
     {
       "id": "B01",
@@ -366,6 +366,11 @@
               "date": "2026-12-06",
               "assessment": "B04 self-reported recall",
               "summary": "Q5 correct by self-report: gingivitis vs periodontitis. Q4/Q6/Q7 partial: four components, examination parameters and definitions (recession, probing depth, mobility, furcation); exact omissions unknown."
+            },
+            {
+              "date": "2026-12-06",
+              "assessment": "B05 self-reported recall",
+              "summary": "Q19 incorrect by self-report: four periodontium components and four periodontal examination parameters. Exact omissions unknown; prioritize B18."
             }
           ],
           "next_review": "2026-12-06"
@@ -379,6 +384,11 @@
               "date": "2026-12-06",
               "assessment": "B04 self-reported recall",
               "summary": "Q8–Q10 partial by self-report: PD staging and thresholds, GI/CI/PD case and full-mouth intraoral radiography; exact omissions unknown."
+            },
+            {
+              "date": "2026-12-06",
+              "assessment": "B05 self-reported recall",
+              "summary": "Q18 correct by self-report: all PD0–4 stages and attachment-loss thresholds. Improved recall, but distinction between GI/CI/PD and radiographic staging not fully reassessed; retain fragile status for the entire topic."
             }
           ],
           "next_review": "2026-12-06"
@@ -392,6 +402,11 @@
               "date": "2026-12-06",
               "assessment": "B04 self-reported recall",
               "summary": "Q11–Q15 partial by self-report: FCGS definition/distribution, clinical signs, lesion appearance, differential diagnoses and diagnostic/treatment principles; exact omissions unknown."
+            },
+            {
+              "date": "2026-12-06",
+              "assessment": "B05 self-reported recall",
+              "summary": "Q20 correct by self-report: FCGS signs and lesion appearance. Q15 partial on integrated painful feline mouth case; diagnostic reasoning and other previously pending diagnostic/treatment elements remain fragile. Exact omissions unknown."
             }
           ],
           "next_review": "2026-12-06"
@@ -436,30 +451,54 @@
         {
           "id": "B05.01",
           "objective": "Closed mouth, incisors/canine interdigitation/cheek teeth, symmetry, traumatic contact; scissor bite",
-          "status": "unstudied",
-          "evidence": [],
-          "next_review": null
+          "status": "fragile",
+          "evidence": [
+            {
+              "date": "2026-12-06",
+              "assessment": "B05 self-reported recall",
+              "summary": "Q1/Q3–Q6 correct by self-report: definition, scissor bite, canine interdigitation, premolar alignment and traumatic contact. Q2 partial: five assessment parameters and technique with gently closed mouth; exact omissions unknown."
+            }
+          ],
+          "next_review": "2026-12-06"
         },
         {
           "id": "B05.02",
           "objective": "Classes I neutroclusion, II distocclusion, III mesiocclusion; dental vs skeletal, small/brachycephalic crowding; pain and function",
-          "status": "unstudied",
-          "evidence": [],
-          "next_review": null
+          "status": "fragile",
+          "evidence": [
+            {
+              "date": "2026-12-06",
+              "assessment": "B05 self-reported recall",
+              "summary": "Q7/Q9/Q10 correct by self-report: classes I and III and dental versus skeletal distinction. Q8/Q11/Q12 partial: class II distocclusion/overbite, crowding predisposition and consequences, pain/soft-tissue trauma/functional impairment. Exact omissions unknown."
+            }
+          ],
+          "next_review": "2026-12-06"
         },
         {
           "id": "B05.03",
           "objective": "Clinical dental charting location, tooth, surface, size, severity/distribution, objective vs diagnosis, radiography",
-          "status": "unstudied",
-          "evidence": [],
-          "next_review": null
+          "status": "fragile",
+          "evidence": [
+            {
+              "date": "2026-12-06",
+              "assessment": "B05 self-reported recall",
+              "summary": "Q13 correct by self-report: lesion documentation. Q14 partial: charting abnormal teeth and purpose of dental radiographs; exact omissions unknown."
+            }
+          ],
+          "next_review": "2026-12-06"
         },
         {
           "id": "B05.04",
           "objective": "Visuals P33,45–47; painful feline caudal inflammation and canine proliferative lesion: description, localization, differentials, next test",
-          "status": "unstudied",
-          "evidence": [],
-          "next_review": null
+          "status": "fragile",
+          "evidence": [
+            {
+              "date": "2026-12-06",
+              "assessment": "B05 self-reported recall",
+              "summary": "Q16/Q17 correct by self-report: original P33/47 lesion and P45/46 occlusion image descriptions, localization limitations and diagnostic reasoning. Q15 partial: feline painful-mouth case, distribution, differentials, awake screening limits and next investigations; exact omissions unknown."
+            }
+          ],
+          "next_review": "2026-12-06"
         }
       ]
     },
@@ -1337,6 +1376,100 @@
       "scope": "All five course PDFs",
       "format": "56-page searchable text PDF, 153 source-page references, chapter and section bookmarks",
       "note": "Native course text preserved apart from repeated headers; photographed slides transcribed from legible text; images and linked media remain separate. No learner assessment or topic status change."
+    },
+    {
+      "date": "2026-12-06",
+      "block": "B05",
+      "assessment": "self_reported_reveal_on_demand",
+      "score": 16,
+      "max_score": 20,
+      "validated": false,
+      "question_results": {
+        "Q1": "correct",
+        "Q2": "partial",
+        "Q3": "correct",
+        "Q4": "correct",
+        "Q5": "correct",
+        "Q6": "correct",
+        "Q7": "correct",
+        "Q8": "partial",
+        "Q9": "correct",
+        "Q10": "correct",
+        "Q11": "partial",
+        "Q12": "partial",
+        "Q13": "correct",
+        "Q14": "partial",
+        "Q15": "partial",
+        "Q16": "correct",
+        "Q17": "correct",
+        "Q18": "correct",
+        "Q19": "incorrect",
+        "Q20": "correct"
+      },
+      "question_topic_ids": {
+        "Q1": "B05.01",
+        "Q2": "B05.01",
+        "Q3": "B05.01",
+        "Q4": "B05.01",
+        "Q5": "B05.01",
+        "Q6": "B05.01",
+        "Q7": "B05.02",
+        "Q8": "B05.02",
+        "Q9": "B05.02",
+        "Q10": "B05.02",
+        "Q11": "B05.02",
+        "Q12": "B05.02",
+        "Q13": "B05.03",
+        "Q14": "B05.03",
+        "Q15": "B05.04",
+        "Q16": "B05.04",
+        "Q17": "B05.04",
+        "Q18": "B04.03",
+        "Q19": "B04.02",
+        "Q20": "B04.04"
+      },
+      "subscores": {
+        "B05": {
+          "score": 14,
+          "max_score": 17
+        },
+        "prior_retrieval": {
+          "score": 2,
+          "max_score": 3
+        }
+      },
+      "topic_counts": {
+        "acquired": 0,
+        "fragile": 4,
+        "unstudied": 0,
+        "durable": 0
+      },
+      "note": "Learner submitted self-assessment: 13 correct, 6 partial, 1 incorrect. No independent validation or durable mastery inferred. All B05 topics contain at least one partially recalled component."
+    },
+    {
+      "date": "2026-12-06",
+      "block": "B05",
+      "event": "advance_with_pending_review",
+      "validated": false,
+      "next_block": "B06",
+      "pending_topics": [
+        "B03.01",
+        "B03.02",
+        "B02.01",
+        "B02.05",
+        "B02.07",
+        "B01.01",
+        "B01.05",
+        "B04.02",
+        "B04.03",
+        "B04.04",
+        "B04.05",
+        "B05.01",
+        "B05.02",
+        "B05.03",
+        "B05.04"
+      ],
+      "next_action": "Proceed immediately to B06 in exam_cram mode, without additional remediation. Preserve all prior gaps and B05 partial/incorrect items for B18; prioritize B04.02 (Q19 incorrect). B04 PD staging and FCGS signs improved on self-report but remaining topic elements require cumulative verification. Coverage first."
     }
   ],
   "source_review": {

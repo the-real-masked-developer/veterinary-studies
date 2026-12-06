@@ -29,7 +29,7 @@
     "acquired": "Independent correct immediate recall/application",
     "durable": "Independent correct delayed retrieval on at least two occasions including D+7 or later"
   },
-  "current_block": "B03",
+  "current_block": "B04",
   "blocks": [
     {
       "id": "B01",
@@ -103,6 +103,11 @@
               "date": "2026-12-06",
               "assessment": "B02 self-reported recall",
               "summary": "Q11 self-reported correct CRT technique, normal interval and three contextual parameters; provisional acquisition from self-report combined with earlier recall of causes. Verify on cumulative examination."
+            },
+            {
+              "date": "2026-12-06",
+              "assessment": "B03 self-reported recall",
+              "summary": "B03 Q20 correct by self-report: CRT technique, normal interval, prolonged CRT interpretation, pulse quality/heart rate/temperature and limitations. Repeated same-day recall is not durable mastery; independently verify in B18."
             }
           ],
           "next_review": "2026-12-06"
@@ -145,6 +150,11 @@
               "date": "2026-12-06",
               "assessment": "B02 self-reported recall",
               "summary": "Q1 correct, Q2 partial by self-report. Anatomy recalled; lesion list/documentation/biopsy need targeted retrieval, exact omissions unknown."
+            },
+            {
+              "date": "2026-12-06",
+              "assessment": "B03 self-reported recall",
+              "summary": "B03 Q18 partial by self-report: mucosal lesion list, documentation and biopsy indications remain incomplete; exact omissions unknown."
             }
           ],
           "next_review": "2026-12-06"
@@ -197,6 +207,11 @@
               "date": "2026-12-06",
               "assessment": "B02 self-reported recall",
               "summary": "Q8/Q10 correct GI grading, distribution and distinction from attachment loss by self-report; Q14 incorrect on five gingival assessment parameters. Exact omissions unknown."
+            },
+            {
+              "date": "2026-12-06",
+              "assessment": "B03 self-reported recall",
+              "summary": "B03 Q19 partial by self-report: five key gingival examination questions (P12) remain incompletely recalled; improved from prior incorrect recall, exact omissions unknown."
             }
           ],
           "next_review": "2026-12-06"
@@ -241,37 +256,67 @@
         {
           "id": "B03.01",
           "objective": "Diphyodont, I/C/P/M, no deciduous molars; four formulas and totals 28/42 dog, 26/30 cat",
-          "status": "unstudied",
-          "evidence": [],
-          "next_review": null
+          "status": "fragile",
+          "evidence": [
+            {
+              "date": "2026-12-06",
+              "assessment": "B03 self-reported recall",
+              "summary": "Q1–Q3 correct; Q4 partial by self-report. Diphyodont/no deciduous molars and both canine formulas recalled; feline formulas/totals not fully recalled, exact omission unknown."
+            }
+          ],
+          "next_review": "2026-12-06"
         },
         {
           "id": "B03.02",
           "objective": "Eruption timeline for both species, mixed dentition, missing/supernumerary teeth, fracture, wear, discoloration, abnormal position/mobility",
-          "status": "unstudied",
-          "evidence": [],
-          "next_review": null
+          "status": "fragile",
+          "evidence": [
+            {
+              "date": "2026-12-06",
+              "assessment": "B03 self-reported recall",
+              "summary": "Q5–Q8 partial by self-report: canine deciduous/permanent eruption intervals, feline eruption timeline, mixed dentition and abnormality checklist/eruption assessment need consolidation; exact omissions unknown."
+            }
+          ],
+          "next_review": "2026-12-06"
         },
         {
           "id": "B03.03",
           "objective": "Retained deciduous canines, crowding/plaque/malocclusion, assess permanent successor",
-          "status": "unstudied",
-          "evidence": [],
-          "next_review": null
+          "status": "acquired",
+          "evidence": [
+            {
+              "date": "2026-12-06",
+              "assessment": "B03 self-reported recall",
+              "summary": "Q9 correct by self-report: retained deciduous canine, crowding/plaque retention/malocclusion and permanent successor position/eruption. Provisional, not independently verified."
+            }
+          ],
+          "next_review": "2026-12-06"
         },
         {
           "id": "B03.04",
           "objective": "Triadan quadrants patient right/left, positions 01–11, natural gaps, examples, tooth charting by surface",
-          "status": "unstudied",
-          "evidence": [],
-          "next_review": null
+          "status": "acquired",
+          "evidence": [
+            {
+              "date": "2026-12-06",
+              "assessment": "B03 self-reported recall",
+              "summary": "Q10–Q14 and Q17 correct by self-report: quadrants, patient sides, tooth positions, identifiers, natural feline gaps and objective chart entry/radiography. Provisional, not independently verified."
+            }
+          ],
+          "next_review": "2026-12-06"
         },
         {
           "id": "B03.05",
           "objective": "Visuals P18–19,43–44: dental arches, models, numbering, retained left mandibular canine",
-          "status": "unstudied",
-          "evidence": [],
-          "next_review": null
+          "status": "acquired",
+          "evidence": [
+            {
+              "date": "2026-12-06",
+              "assessment": "B03 self-reported recall",
+              "summary": "Q15–Q16 correct by self-report: original P44 retained left mandibular deciduous canine and permanent 304; P19 dental models and numbering direction. P43 skull not separately assessed. Provisional, not independently verified."
+            }
+          ],
+          "next_review": "2026-12-06"
         }
       ]
     },
@@ -1044,6 +1089,92 @@
         "B01.05"
       ],
       "next_action": "Proceed to B03 in exam_cram mode. Briefly retrieve Q2/Q14, assess original B02 photos later, verify CRT and other provisional acquisitions in B18."
+    },
+    {
+      "date": "2026-12-06",
+      "block": "B03",
+      "assessment": "self_reported_reveal_on_demand",
+      "score": 16.5,
+      "max_score": 20,
+      "validated": false,
+      "question_results": {
+        "Q1": "correct",
+        "Q2": "correct",
+        "Q3": "correct",
+        "Q4": "partial",
+        "Q5": "partial",
+        "Q6": "partial",
+        "Q7": "partial",
+        "Q8": "partial",
+        "Q9": "correct",
+        "Q10": "correct",
+        "Q11": "correct",
+        "Q12": "correct",
+        "Q13": "correct",
+        "Q14": "correct",
+        "Q15": "correct",
+        "Q16": "correct",
+        "Q17": "correct",
+        "Q18": "partial",
+        "Q19": "partial",
+        "Q20": "correct"
+      },
+      "question_topic_ids": {
+        "Q1": "B03.01",
+        "Q2": "B03.01",
+        "Q3": "B03.01",
+        "Q4": "B03.01",
+        "Q5": "B03.02",
+        "Q6": "B03.02",
+        "Q7": "B03.02",
+        "Q8": "B03.02",
+        "Q9": "B03.03",
+        "Q10": "B03.04",
+        "Q11": "B03.04",
+        "Q12": "B03.04",
+        "Q13": "B03.04",
+        "Q14": "B03.04",
+        "Q15": "B03.05",
+        "Q16": "B03.05",
+        "Q17": "B03.04",
+        "Q18": "B02.01",
+        "Q19": "B02.05",
+        "Q20": "B01.04"
+      },
+      "subscores": {
+        "B03": {
+          "score": 14.5,
+          "max_score": 17
+        },
+        "prior_retrieval": {
+          "score": 2,
+          "max_score": 3
+        }
+      },
+      "topic_counts": {
+        "acquired": 3,
+        "fragile": 2,
+        "unstudied": 0,
+        "durable": 0
+      },
+      "note": "Learner submitted self-assessment after individual answer reveal; 13 correct, 7 partial, 0 incorrect. Provisional acquisition labels are not independently verified. Exact omitted elements of partial answers unknown."
+    },
+    {
+      "date": "2026-12-06",
+      "block": "B03",
+      "event": "advance_with_pending_review",
+      "validated": false,
+      "next_block": "B04",
+      "pending_topics": [
+        "B03.01",
+        "B03.02",
+        "B02.01",
+        "B02.05",
+        "B02.07",
+        "B01.01",
+        "B01.05"
+      ],
+      "next_action": "Proceed immediately to B04 in exam_cram mode. No additional remedial session now. Prioritize these pending topics in B18 cumulative examination; also independently verify provisional acquisitions, CRT and P43 skull recognition. Preserve coverage-first strategy."
     }
   ],
   "source_review": {

@@ -29,7 +29,7 @@
     "acquired": "Independent correct immediate recall/application",
     "durable": "Independent correct delayed retrieval on at least two occasions including D+7 or later"
   },
-  "current_block": "B09",
+  "current_block": "B10",
   "blocks": [
     {
       "id": "B01",
@@ -777,30 +777,54 @@
         {
           "id": "B09.01",
           "objective": "Cecum/ascending/transverse/descending colon, rectum, anal canal; stiff wall, compressible feces vs mass or impaction; feline comma cecum pitfall",
-          "status": "unstudied",
-          "evidence": [],
-          "next_review": null
+          "status": "acquired",
+          "evidence": [
+            {
+              "date": "2026-12-07",
+              "assessment": "B09 self-reported recall",
+              "summary": "Q1–Q5 correct by self-report: six components, colonic topography and descending colon palpability, wall stiffness, fecal compressibility, mass vs impaction, feline comma-shaped cecum. Provisional; independently verify at B18."
+            }
+          ],
+          "next_review": "2026-12-07"
         },
         {
           "id": "B09.02",
           "objective": "Constipation vs obstipation vs megacolon; all contributing factors; course proposed L7 criterion; all signs including overflow diarrhea",
-          "status": "unstudied",
-          "evidence": [],
-          "next_review": null
+          "status": "fragile",
+          "evidence": [
+            {
+              "date": "2026-12-07",
+              "assessment": "B09 self-reported recall",
+              "summary": "Q6–Q10 and Q12–Q14 correct by self-report: three definitions, feline importance, all six factors, pelvic/orthopedic mechanisms, course L7 criterion, seven signs and overflow diarrhea. Q11 partial: explanatory vicious cycle of hypomotility, retention and dilation; exact omissions unknown."
+            }
+          ],
+          "next_review": "2026-12-07"
         },
         {
           "id": "B09.03",
           "objective": "Rectal prolapse superficial/deep, straining, chronic diarrhea/megacolon, ileocolic intussusception differential",
-          "status": "unstudied",
-          "evidence": [],
-          "next_review": null
+          "status": "fragile",
+          "evidence": [
+            {
+              "date": "2026-12-07",
+              "assessment": "B09 self-reported recall",
+              "summary": "Q17 correct by self-report: ileocolic intussusception differential. Q15/Q16 partial: definition and three associations of rectal prolapse, mild mucosal vs severe deeper-tissue exteriorization. Exact omissions unknown."
+            }
+          ],
+          "next_review": "2026-12-07"
         },
         {
           "id": "B09.04",
           "objective": "Normal organ palpation and species-specific summary tables",
-          "status": "unstudied",
-          "evidence": [],
-          "next_review": null
+          "status": "fragile",
+          "evidence": [
+            {
+              "date": "2026-12-07",
+              "assessment": "B09 self-reported recall",
+              "summary": "Q18/Q19 correct by self-report: normal organ palpation summary. Q20 partial: seven feline/canine clinical contrasts from L23; exact omissions unknown."
+            }
+          ],
+          "next_review": "2026-12-07"
         }
       ]
     },
@@ -1876,6 +1900,114 @@
         "B08.07"
       ],
       "next_action": "Proceed immediately to B09 in exam_cram without remediation. Preserve all prior gaps, including B07 splenomegaly, and B08 Q1/Q2/Q3/Q4/Q5/Q7/Q8/Q9/Q10/Q12/Q15/Q16/Q17/Q20 for B18; prioritize Q5/Q7/Q8/Q9. Independently verify provisional acquisitions."
+    },
+    {
+      "date": "2026-12-07",
+      "block": "B09",
+      "assessment": "self_reported_reveal_on_demand",
+      "score": 18,
+      "max_score": 20,
+      "validated": false,
+      "question_results": {
+        "Q1": "correct",
+        "Q2": "correct",
+        "Q3": "correct",
+        "Q4": "correct",
+        "Q5": "correct",
+        "Q6": "correct",
+        "Q7": "correct",
+        "Q8": "correct",
+        "Q9": "correct",
+        "Q10": "correct",
+        "Q11": "partial",
+        "Q12": "correct",
+        "Q13": "correct",
+        "Q14": "correct",
+        "Q15": "partial",
+        "Q16": "partial",
+        "Q17": "correct",
+        "Q18": "correct",
+        "Q19": "correct",
+        "Q20": "partial"
+      },
+      "question_topic_ids": {
+        "Q1": "B09.01",
+        "Q2": "B09.01",
+        "Q3": "B09.01",
+        "Q4": "B09.01",
+        "Q5": "B09.01",
+        "Q6": "B09.02",
+        "Q7": "B09.02",
+        "Q8": "B09.02",
+        "Q9": "B09.02",
+        "Q10": "B09.02",
+        "Q11": "B09.02",
+        "Q12": "B09.02",
+        "Q13": "B09.02",
+        "Q14": "B09.02",
+        "Q15": "B09.03",
+        "Q16": "B09.03",
+        "Q17": "B09.03",
+        "Q18": "B09.04",
+        "Q19": "B09.04",
+        "Q20": "B09.04"
+      },
+      "subscores": {
+        "B09": {
+          "score": 18,
+          "max_score": 20
+        }
+      },
+      "topic_counts": {
+        "acquired": 1,
+        "fragile": 3,
+        "unstudied": 0,
+        "durable": 0
+      },
+      "note": "Learner submitted 16 correct, 4 partial, 0 incorrect; arithmetic verified. Learner confirmed self-report; not independently validated. Preserve Q11/Q15/Q16/Q20 for B18; exact omissions unknown. B02–B09 mean 122/8 = 15.25/20."
+    },
+    {
+      "date": "2026-12-07",
+      "block": "B09",
+      "event": "advance_with_pending_review",
+      "validated": false,
+      "next_block": "B10",
+      "pending_topics": [
+        "B03.01",
+        "B03.02",
+        "B02.01",
+        "B02.05",
+        "B02.07",
+        "B01.01",
+        "B01.05",
+        "B04.02",
+        "B04.03",
+        "B04.04",
+        "B04.05",
+        "B05.01",
+        "B05.02",
+        "B05.03",
+        "B05.04",
+        "B06.01",
+        "B06.03",
+        "B06.04",
+        "B06.05",
+        "B07.01",
+        "B07.02",
+        "B07.03",
+        "B07.04",
+        "B07.05",
+        "B08.01",
+        "B08.02",
+        "B08.03",
+        "B08.04",
+        "B08.06",
+        "B08.07",
+        "B09.02",
+        "B09.03",
+        "B09.04"
+      ],
+      "next_action": "Proceed immediately to B10 in exam_cram without earlier-block remediation. Preserve all earlier gaps, especially B07 splenomegaly and B08 IBD (clinical signs, forms, breed predispositions, investigations), plus B09 Q11/Q15/Q16/Q20 for B18. Independently verify provisional acquisition. Coverage first."
     }
   ],
   "source_review": {

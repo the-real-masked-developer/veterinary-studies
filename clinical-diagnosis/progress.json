@@ -29,7 +29,7 @@
     "acquired": "Independent correct immediate recall/application",
     "durable": "Independent correct delayed retrieval on at least two occasions including D+7 or later"
   },
-  "current_block": "B04",
+  "current_block": "B05",
   "blocks": [
     {
       "id": "B01",
@@ -212,6 +212,11 @@
               "date": "2026-12-06",
               "assessment": "B03 self-reported recall",
               "summary": "B03 Q19 partial by self-report: five key gingival examination questions (P12) remain incompletely recalled; improved from prior incorrect recall, exact omissions unknown."
+            },
+            {
+              "date": "2026-12-06",
+              "assessment": "B04 self-reported recall",
+              "summary": "Q20 partial by self-report: five key questions of gingival examination (P12) remain fragile; exact omissions unknown."
             }
           ],
           "next_review": "2026-12-06"
@@ -262,6 +267,11 @@
               "date": "2026-12-06",
               "assessment": "B03 self-reported recall",
               "summary": "Q1–Q3 correct; Q4 partial by self-report. Diphyodont/no deciduous molars and both canine formulas recalled; feline formulas/totals not fully recalled, exact omission unknown."
+            },
+            {
+              "date": "2026-12-06",
+              "assessment": "B04 self-reported recall",
+              "summary": "Q19 partial by self-report: feline deciduous/permanent dental formulas and totals remain fragile; exact omissions unknown."
             }
           ],
           "next_review": "2026-12-06"
@@ -275,6 +285,11 @@
               "date": "2026-12-06",
               "assessment": "B03 self-reported recall",
               "summary": "Q5–Q8 partial by self-report: canine deciduous/permanent eruption intervals, feline eruption timeline, mixed dentition and abnormality checklist/eruption assessment need consolidation; exact omissions unknown."
+            },
+            {
+              "date": "2026-12-06",
+              "assessment": "B04 self-reported recall",
+              "summary": "Q18 partial by self-report: canine and feline eruption timeline remains fragile; exact omissions unknown."
             }
           ],
           "next_review": "2026-12-06"
@@ -332,44 +347,80 @@
         {
           "id": "B04.01",
           "objective": "Plaque biofilm, mineralised calculus focal/generalised; CI 0–3 by buccal crown thirds and subgingival extension",
-          "status": "unstudied",
-          "evidence": [],
-          "next_review": null
+          "status": "acquired",
+          "evidence": [
+            {
+              "date": "2026-12-06",
+              "assessment": "B04 self-reported recall",
+              "summary": "Q1–Q3 correct by self-report: plaque vs mineralised calculus, CI grades and case interpretation; localized/generalized distribution not explicitly retested. Provisional acquisition."
+            }
+          ],
+          "next_review": "2026-12-06"
         },
         {
           "id": "B04.02",
           "objective": "Periodontium four components; gingivitis vs periodontitis; recession, pocket depth, mobility, furcation; radiographs",
-          "status": "unstudied",
-          "evidence": [],
-          "next_review": null
+          "status": "fragile",
+          "evidence": [
+            {
+              "date": "2026-12-06",
+              "assessment": "B04 self-reported recall",
+              "summary": "Q5 correct by self-report: gingivitis vs periodontitis. Q4/Q6/Q7 partial: four components, examination parameters and definitions (recession, probing depth, mobility, furcation); exact omissions unknown."
+            }
+          ],
+          "next_review": "2026-12-06"
         },
         {
           "id": "B04.03",
           "objective": "PD 0–4 attachment loss thresholds; GI, CI, PD distinct",
-          "status": "unstudied",
-          "evidence": [],
-          "next_review": null
+          "status": "fragile",
+          "evidence": [
+            {
+              "date": "2026-12-06",
+              "assessment": "B04 self-reported recall",
+              "summary": "Q8–Q10 partial by self-report: PD staging and thresholds, GI/CI/PD case and full-mouth intraoral radiography; exact omissions unknown."
+            }
+          ],
+          "next_review": "2026-12-06"
         },
         {
           "id": "B04.04",
           "objective": "FCGS caudal mucosa, pain, dysphagia, drool, halitosis, reluctance to eat, weight loss; red/proliferative/ulcerated/friable; differential, anaesthesia/radiography, biopsy, extraction, analgesia, incomplete remission",
-          "status": "unstudied",
-          "evidence": [],
-          "next_review": null
+          "status": "fragile",
+          "evidence": [
+            {
+              "date": "2026-12-06",
+              "assessment": "B04 self-reported recall",
+              "summary": "Q11–Q15 partial by self-report: FCGS definition/distribution, clinical signs, lesion appearance, differential diagnoses and diagnostic/treatment principles; exact omissions unknown."
+            }
+          ],
+          "next_review": "2026-12-06"
         },
         {
           "id": "B04.05",
           "objective": "Feline tooth resorption painful, hidden, cervical red focus not diagnostic; radiographs for extent and pattern",
-          "status": "unstudied",
-          "evidence": [],
-          "next_review": null
+          "status": "fragile",
+          "evidence": [
+            {
+              "date": "2026-12-06",
+              "assessment": "B04 self-reported recall",
+              "summary": "Q16 partial by self-report: cervical lesion clue, limitations of conscious examination and radiographic assessment of extent/pattern; exact omissions unknown."
+            }
+          ],
+          "next_review": "2026-12-06"
         },
         {
           "id": "B04.06",
           "objective": "Visuals P22,28,32: deposits, periodontal inspection, arrow at cervical lesion",
-          "status": "unstudied",
-          "evidence": [],
-          "next_review": null
+          "status": "acquired",
+          "evidence": [
+            {
+              "date": "2026-12-06",
+              "assessment": "B04 self-reported recall",
+              "summary": "Q17 correct by self-report: original P22/28/32 descriptions and limitations of image-only assessment. Provisional, not independently verified."
+            }
+          ],
+          "next_review": "2026-12-06"
         }
       ]
     },
@@ -1182,6 +1233,96 @@
       "scope": "B01–B17",
       "format": "15 panoramic quick-reference sheets",
       "note": "Reference material only; no learner assessment, topic status or current block changed."
+    },
+    {
+      "date": "2026-12-06",
+      "block": "B04",
+      "assessment": "self_reported_reveal_on_demand",
+      "score": 12.5,
+      "max_score": 20,
+      "validated": false,
+      "question_results": {
+        "Q1": "correct",
+        "Q2": "correct",
+        "Q3": "correct",
+        "Q4": "partial",
+        "Q5": "correct",
+        "Q6": "partial",
+        "Q7": "partial",
+        "Q8": "partial",
+        "Q9": "partial",
+        "Q10": "partial",
+        "Q11": "partial",
+        "Q12": "partial",
+        "Q13": "partial",
+        "Q14": "partial",
+        "Q15": "partial",
+        "Q16": "partial",
+        "Q17": "correct",
+        "Q18": "partial",
+        "Q19": "partial",
+        "Q20": "partial"
+      },
+      "question_topic_ids": {
+        "Q1": "B04.01",
+        "Q2": "B04.01",
+        "Q3": "B04.01",
+        "Q4": "B04.02",
+        "Q5": "B04.02",
+        "Q6": "B04.02",
+        "Q7": "B04.02",
+        "Q8": "B04.03",
+        "Q9": "B04.03",
+        "Q10": "B04.03",
+        "Q11": "B04.04",
+        "Q12": "B04.04",
+        "Q13": "B04.04",
+        "Q14": "B04.04",
+        "Q15": "B04.04",
+        "Q16": "B04.05",
+        "Q17": "B04.06",
+        "Q18": "B03.02",
+        "Q19": "B03.01",
+        "Q20": "B02.05"
+      },
+      "subscores": {
+        "B04": {
+          "score": 11,
+          "max_score": 17
+        },
+        "prior_retrieval": {
+          "score": 1.5,
+          "max_score": 3
+        }
+      },
+      "topic_counts": {
+        "acquired": 2,
+        "fragile": 4,
+        "unstudied": 0,
+        "durable": 0
+      },
+      "note": "Learner submitted self-assessment: 5 correct, 15 partial, 0 incorrect. Provisional acquisition labels are not independently verified. Exact omitted elements unknown."
+    },
+    {
+      "date": "2026-12-06",
+      "block": "B04",
+      "event": "advance_with_pending_review",
+      "validated": false,
+      "next_block": "B05",
+      "pending_topics": [
+        "B03.01",
+        "B03.02",
+        "B02.01",
+        "B02.05",
+        "B02.07",
+        "B01.01",
+        "B01.05",
+        "B04.02",
+        "B04.03",
+        "B04.04",
+        "B04.05"
+      ],
+      "next_action": "Proceed immediately to B05 in exam_cram mode without an additional remedial session. Prioritize B04.02–B04.05 and persistent B02/B03 gaps in B18 cumulative examination; retain earlier pending topics and independently verify provisional acquisitions. Coverage first."
     }
   ],
   "source_review": {

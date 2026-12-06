@@ -43,37 +43,67 @@
         {
           "id": "B01.01",
           "objective": "Screening sequence; appetite, salivation, pain; safe lip lifting; restraint; sedation/anaesthesia and dental radiographs; record site, side, severity, distribution",
-          "status": "unstudied",
-          "evidence": [],
-          "next_review": null
+          "status": "fragile",
+          "evidence": [
+            {
+              "date": "2026-12-06",
+              "assessment": "B01 initial and targeted retest",
+              "summary": "Initial: sequence and pre-exam observations correct. Retest: stops painful manipulation and considers sedation; general anaesthesia/dental radiography and distribution not recalled. Recheck gentle lip lifting and complete documentation."
+            }
+          ],
+          "next_review": "2026-12-06"
         },
         {
           "id": "B01.02",
           "objective": "Normal pink moist smooth mucosa; physiological pigmentation; non-pigmented region, lighting, surface integrity",
-          "status": "unstudied",
-          "evidence": [],
-          "next_review": null
+          "status": "acquired",
+          "evidence": [
+            {
+              "date": "2026-12-06",
+              "assessment": "B01 initial and targeted retest",
+              "summary": "Initial: pink, moist, smooth. Retest: correctly selects non-pigmented area. Recheck lighting, surface integrity and physiological pigmentation during delayed retrieval."
+            }
+          ],
+          "next_review": "2026-12-07"
         },
         {
           "id": "B01.03",
           "objective": "Pale/white: anaemia or hypoperfusion; blue-grey: cyanosis; yellow: icterus/hyperbilirubinaemia; cherry-red: possible CO",
-          "status": "unstudied",
-          "evidence": [],
-          "next_review": null
+          "status": "acquired",
+          "evidence": [
+            {
+              "date": "2026-12-06",
+              "assessment": "B01 initial and targeted retest",
+              "summary": "Initial: correct colour associations; retest: possible CO exposure, not diagnostic. Recheck exact term hyperbilirubinaemia and clinical context during delayed retrieval."
+            }
+          ],
+          "next_review": "2026-12-07"
         },
         {
           "id": "B01.04",
           "objective": "CRT technique and 1–2 s; hypoperfusion, dehydration, hypovolaemia, shock; interpret pulse, HR, temperature; normal CRT not exclusion",
-          "status": "unstudied",
-          "evidence": [],
-          "next_review": null
+          "status": "fragile",
+          "evidence": [
+            {
+              "date": "2026-12-06",
+              "assessment": "B01 initial and targeted retest",
+              "summary": "Initial: causes of prolonged CRT and hypoperfusion recognized. Retest: blanching, 1–2 s interval and pulse quality/heart rate/temperature not recalled; knows normal CRT does not exclude serious disease."
+            }
+          ],
+          "next_review": "2026-12-06"
         },
         {
           "id": "B01.05",
           "objective": "Photo recognition P3,4,6,34: handling, pigmentation, abnormal colour; no definitive diagnosis from colour",
-          "status": "unstudied",
-          "evidence": [],
-          "next_review": null
+          "status": "fragile",
+          "evidence": [
+            {
+              "date": "2026-12-06",
+              "assessment": "B01 initial and targeted retest",
+              "summary": "Initial: recognizes yellow/icteric appearance; overinterprets red colour. Retest: knows colour alone cannot confirm CO; independent image description and other source images still need testing."
+            }
+          ],
+          "next_review": "2026-12-06"
         }
       ]
     },
@@ -861,7 +891,30 @@
       ]
     }
   ],
-  "history": [],
+  "history": [
+    {
+      "date": "2026-12-06",
+      "block": "B01",
+      "assessment": "initial",
+      "score": 8,
+      "max_score": 10,
+      "validated": false
+    },
+    {
+      "date": "2026-12-06",
+      "block": "B01",
+      "assessment": "targeted retest 1",
+      "score": 3.5,
+      "max_score": 6,
+      "validated": false,
+      "topic_counts": {
+        "acquired": 2,
+        "fragile": 3,
+        "durable": 0
+      },
+      "next_action": "Targeted retrieval of CRT protocol and interpretation, complete dental assessment, documentation, and objective source-photo description; keep B01 current."
+    }
+  ],
   "source_review": {
     "pdf_pages": 153,
     "external_media": "linked videos and audio not watched/listened; some photo captions low resolution",

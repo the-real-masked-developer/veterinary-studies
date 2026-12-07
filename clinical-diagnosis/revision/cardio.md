@@ -101,3 +101,64 @@ S1/lub: AV closure, start of systole. S2/dub: aortic and pulmonic closure, start
 </details>
 
 For assessment evidence, including Q15 and media limitations, see ../progress.json.
+
+
+## B13 — Murmurs, PMI & extra sounds
+
+Source : C23–31 (texte, schéma, légendes et photographies statiques). Synthèse originale ; compléments cliniques signalés séparément.
+
+### B13.01 — Normal sounds, murmurs and grades (C23–26)
+- S1 (lub) : fermeture des AV valves (mitral et tricuspid), début de ventricular systole. S2 (dub) : fermeture aortic et pulmonic, début de diastole puis remplissage.
+- Murmur : bruit de souffle (whoosh) lié à turbulent blood flow. Décrire location, intensity et timing. Systolic murmur entre S1 et S2 ; diastolic murmur entre S2 et le S1 suivant.
+- Classification du cours (C26) :
+
+| Grade | Critères |
+|---|---|
+| 1 | Faible, difficile à détecter immédiatement, souvent très focal |
+| 2 | Faible mais distinct, plus facilement identifiable, tend à être focal |
+| 3 | Modéré, immédiatement audible dès application du stéthoscope au thorax |
+| 4 | Fort, tend à être plus diffus |
+| 5 | Très fort et diffus, palpable thrill : turbulence créant une vibration perceptible à travers la paroi thoracique |
+| 6 | Très fort, audible sans stéthoscope selon la formulation du cours |
+
+- Focal = région limitée ; diffuse = propagation sur une zone plus étendue. Mémo : 1 Search, 2 Soft, 3 Immediate, 4 Loud, 5 Feel, 6 No stethoscope.
+- Compléments cliniques : sténose, régurgitation ou vitesse de flux élevée peuvent générer un souffle ; intensité non systématiquement proportionnelle à la gravité de la maladie. Certaines échelles décrivent le grade 6 avec le stéthoscope décollé du thorax ; conserver la définition du cours pour l'examen.
+
+### B13.02 — Point of maximal intensity and original diagram (C27)
+PMI = région où le souffle est maximal, associée à une aire valvulaire (pas une preuve de lésion de cette valve).
+- Pulmonic : left 2nd–3rd intercostal spaces, environ un tiers de la distance sternum–vertebral column en remontant dorsalement depuis le sternum.
+- Aortic : left 3rd–4th intercostal spaces.
+- Mitral : left 5th–6th intercostal spaces, near the sternum.
+- Tricuspid : 4th–5th intercostal spaces, near the sternum. Le côté droit est une précision clinique externe : le texte de C27 omet le côté.
+- Mémo PAM à gauche (2–3, 3–4, 5–6), T à droite (4–5).
+- Schéma original : vue latérale LEFT ; 1 aortic valve, 2 left atrium, 3 left ventricle, 4 mitral valve, 5 pulmonic valve. Trois valves et deux cavités, aucune tricuspid valve numérotée. Revoir l'image dans le PDF du projet.
+
+### B13.03 — S3, S4 and gallop sounds (C28)
+- S3 : juste après S2 (early diastole), flux des atria vers les ventricules relâchés, partiellement remplis ; associé dans le cours à ventricular dilation et DCM. Feline DCM rare, association avec taurine deficiency (pas une cause exclusive).
+- S4 : pendant atrial contraction juste avant S1 (late diastole) ; associé dans le cours à atrial dilation et HCM.
+- Complément physiopathologique : S4 traduit une contraction atriale contre un ventricule peu compliant, notamment hypertrophié ; atrial dilation peut être une conséquence de pressions de remplissage augmentées.
+- Complément de terminologie absent des diapositives : gallop rhythm = rythme avec bruit supplémentaire discret S3 ou S4, distinct d'un murmur turbulent prolongé. S3 gallop protodiastolic ; S4 gallop presystolic. À fréquence élevée, fusion possible (summation gallop). La distinction à l'oreille peut être difficile chez le chat tachycarde. Associations S3/DCM et S4/HCM non exclusives.
+
+### B13.04 — Visual and audiovisual coverage (C28–31)
+- C28 : photographie d'auscultation d'un chien sur une table ; impossible de reconnaître un son à partir de la photo seule. C31 : chat sur un livre et rappel éthique de traiter chaque patient comme son propre animal.
+- C29 : trois supports Heart sounds (YouTube IDs 89g2VETqOj8, xcTaMc9KAVA, SZcAJVcbHaY). C30 : Clinical examination in practice (ID -N9UnaEBg6c). Tentatives d'accès signalées en session B13 ; aucun des quatre médias effectivement écouté/visionné. Ne pas considérer la reconnaissance auditive ou vidéo acquise. C5 reste également non visionné.
+- Q20 évalue uniquement la reconnaissance de la photographie statique C28. Les limites média restent à traiter si possible lors du B18.
+
+### Active recall (B18)
+<details><summary>Define a murmur, distinguish systolic/diastolic timing, and give all six grades.</summary>
+
+Turbulent blood flow, whoosh; systolic S1–S2, diastolic S2–next S1. 1 hard to detect/focal; 2 soft but distinct/focal; 3 moderate/immediate; 4 loud/more diffuse; 5 very loud/diffuse with palpable thrill; 6 audible without stethoscope (lecture).
+
+</details>
+<details><summary>Give all four PMI landmarks and identify C27 labels 1–5.</summary>
+
+P L2–3, one-third sternum to vertebral column; A L3–4; M L5–6 near sternum; T R4–5 near sternum (right is clinical clarification). Labels: aortic valve, left atrium, left ventricle, mitral valve, pulmonic valve.
+
+</details>
+<details><summary>Compare S3 and S4, including timing, mechanism and associations.</summary>
+
+S3 after S2, ventricular filling, ventricular dilation/DCM (feline taurine deficiency association); S4 before S1, atrial contraction, atrial dilation/HCM in the lecture. Supplement: S4 reflects reduced ventricular compliance.
+
+</details>
+
+For individual assessment evidence and unresolved media, see ../progress.json.

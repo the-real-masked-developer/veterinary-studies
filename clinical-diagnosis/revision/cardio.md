@@ -54,3 +54,50 @@ Heartbeat without palpable pulse; assess by simultaneous auscultation and palpat
 </details>
 
 For individual assessment evidence and pending reviews, see ../progress.json.
+
+
+## B12 — Cardiac anatomy, cycle & physical examination
+
+Sources : C5–6,17–23,30 ; C24–26 pour la définition du murmur/thrill et la chronologie. Synthèse originale, sans reproduire les images.
+
+### B12.01 — Anatomy and circulation (C6,17–18)
+- Quatre chambres : right atrium (RA), right ventricle (RV), left atrium (LA), left ventricle (LV).
+- AV valves : tricuspid entre RA et RV ; mitral entre LA et LV. Pulmonic entre RV et pulmonary artery ; aortic entre LV et aorta. Les deux dernières sont les semilunar valves (complément de terminologie).
+- Trajet : body → venae cavae → RA → tricuspid → RV → pulmonic → pulmonary arteries → lungs → pulmonary veins → LA → mitral → LV → aortic → aorta → body.
+- Pulmonary circuit : RV → poumons → LA ; systemic circuit : LV → tissus → RA. Le côté droit transporte le sang désoxygéné, le gauche le sang oxygéné. Complément : artère = quitte le cœur, veine = revient au cœur ; les vaisseaux pulmonaires illustrent la distinction avec l'oxygénation.
+- Visuels : C6 huit légendes (quatre chambres et quatre valves) ; C17 quatre chambres avec droite bleue/gauche rouge ; C18 pulmonary artery/vein, lung alveoli, pulmonary circuit, left ventricle, systemic veins/arteries, systemic circuit.
+
+### B12.02 — Cardiac cycle and normal sounds (C17–18,23)
+- Systole = ventricular contraction. Fermeture mitral/tricuspid, évite le reflux ventricules → atria ; S1 = lub. Éjection via les valves aortique et pulmonaire ouvertes.
+- Diastole = ventricular relaxation. Fermeture aortic/pulmonic au début, S2 = dub ; remplissage suivant par ouverture des AV valves. Sang oxygéné depuis les poumons vers le cœur gauche ; désoxygéné depuis la périphérie vers le droit.
+- Complément physiologique : gradients de pression ; quatre valves fermées durant les brèves phases isovolumétriques.
+- Introduction C24–25 : murmur = bruit de turbulence (whoosh) ; systolique entre S1 et S2, diastolique entre S2 et S1 suivant.
+
+### B12.03 — Physical cardiac examination (C19–22,26)
+- OPPA : observation, palpation, percussion, auscultation.
+- Observation : apical blows (apical impulses).
+- Palpation : TSTA = temperature, sensitivity, thrill, apical blows. Thrill = vibration transmise à la paroi thoracique par forte turbulence ; distinct de l'impulsion mécanique du cœur. Le cours C26 associe un palpable thrill au grade 5.
+- Percussion : area of cardiac dullness, L456 / R45 (4e, 5e, 6e espaces intercostaux à gauche ; 4e et 5e à droite). Complément : matité des tissus cardiaques par rapport au poumon aéré ; ne permet pas à elle seule de diagnostiquer une cardiomégalie.
+
+### B12.04 — Original visual supports and media
+- C20 : chien debout, observation de la région cardiaque ; C21 : petit chien, mains sur la région thoracique pour palpation ; C22 : chien en décubitus latéral, percussion digitale, membre thoracique maintenu.
+- C5 et C30 : liens d'anatomie et d'examen clinique, non visionnés (accès non abouti pendant la session). Aucune conclusion sur mouvement ni son à partir d'une photographie. C29 audio à traiter en B13.
+
+### Active recall (B18)
+<details><summary>List the four cardiac palpation parameters (priority).</summary>
+
+Temperature, sensitivity, thrill, apical blows (TSTA).
+
+</details>
+<details><summary>Trace blood flow through all four chambers and valves, and explain pulmonary vessel oxygenation.</summary>
+
+Body → venae cavae → RA → tricuspid → RV → pulmonic → pulmonary arteries → lungs → pulmonary veins → LA → mitral → LV → aortic → aorta → body. Pulmonary arteries carry deoxygenated blood, pulmonary veins oxygenated blood.
+
+</details>
+<details><summary>Relate S1 and S2 to valve closure and ventricular phases; give the percussion landmarks.</summary>
+
+S1/lub: AV closure, start of systole. S2/dub: aortic and pulmonic closure, start of diastole. Cardiac dullness: left 4–6, right 4–5 intercostal spaces.
+
+</details>
+
+For assessment evidence, including Q15 and media limitations, see ../progress.json.

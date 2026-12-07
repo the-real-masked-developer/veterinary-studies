@@ -29,7 +29,7 @@
     "acquired": "Independent correct immediate recall/application",
     "durable": "Independent correct delayed retrieval on at least two occasions including D+7 or later"
   },
-  "current_block": "B16",
+  "current_block": "B17",
   "blocks": [
     {
       "id": "B01",
@@ -1320,23 +1320,41 @@
         {
           "id": "B16.01",
           "objective": "Lower airway expiratory difficulty as course heuristic; all seven examples, tachypnea/dyspnea, radiography; cardiac differential",
-          "status": "unstudied",
-          "evidence": [],
-          "next_review": null
+          "status": "acquired",
+          "evidence": [
+            {
+              "date": "2026-12-07",
+              "assessment": "B16 self-reported recall",
+              "summary": "Q1, Q2, Q3, Q4, Q5, Q6, Q7, Q8, Q9: 9/9 correct by self-report. Lower airway lecture heuristic, seven diseases, tachypnea/dyspnea, radiography, expiratory obstruction, location-dependent tracheal collapse, parenchymal caveats, cardiogenic edema and cardiac differential. Provisional immediate recall; independently verify in B18."
+            }
+          ],
+          "next_review": "2026-12-07"
         },
         {
           "id": "B16.02",
           "objective": "Pleural air/fluid/solid tissue limits expansion; extended head/neck, rapid shallow breaths, open mouth possible",
-          "status": "unstudied",
-          "evidence": [],
-          "next_review": null
+          "status": "acquired",
+          "evidence": [
+            {
+              "date": "2026-12-07",
+              "assessment": "B16 self-reported recall",
+              "summary": "Q10, Q11, Q12, Q13, Q14, Q20: 6/6 correct by self-report. Pleural air/fluid/tissue, distress posture and respiratory signs, restrictive pattern, differential of pneumothorax/effusion/mass, emergency priorities, four-compartment localization. Provisional immediate recall; independently verify in B18."
+            }
+          ],
+          "next_review": "2026-12-07"
         },
         {
           "id": "B16.03",
           "objective": "Pleural effusion causes and fluid appearances CHF/FIP/pyothorax/chylothorax; appearance not definitive",
-          "status": "unstudied",
-          "evidence": [],
-          "next_review": null
+          "status": "acquired",
+          "evidence": [
+            {
+              "date": "2026-12-07",
+              "assessment": "B16 self-reported recall",
+              "summary": "Q15, Q16, Q17, Q18, Q19: 5/5 correct by self-report. All four lecture effusion causes and exact fluid appearances, CHF/FIP/pyothorax/chylothorax mechanisms and diagnostic limits. Provisional immediate recall; independently verify in B18."
+            }
+          ],
+          "next_review": "2026-12-07"
         }
       ]
     },
@@ -2907,12 +2925,132 @@
         "B15.06"
       ],
       "next_action": "Continue immediately with B16 Lower airway & thoracic cavity diseases (R23–24) in exam_cram; no earlier-block remediation. Preserve all 44 historical pending topics plus B15.06 (R11 audio limitation only); independently verify provisional B15 recall at B18. Preserve all historical gaps and media limitations."
+    },
+    {
+      "date": "2026-12-07",
+      "block": "B16",
+      "assessment": "self_reported_reveal_on_demand",
+      "score": 20,
+      "max_score": 20,
+      "validated": false,
+      "question_results": {
+        "Q1": "correct",
+        "Q2": "correct",
+        "Q3": "correct",
+        "Q4": "correct",
+        "Q5": "correct",
+        "Q6": "correct",
+        "Q7": "correct",
+        "Q8": "correct",
+        "Q9": "correct",
+        "Q10": "correct",
+        "Q11": "correct",
+        "Q12": "correct",
+        "Q13": "correct",
+        "Q14": "correct",
+        "Q15": "correct",
+        "Q16": "correct",
+        "Q17": "correct",
+        "Q18": "correct",
+        "Q19": "correct",
+        "Q20": "correct"
+      },
+      "question_topic_ids": {
+        "Q1": "B16.01",
+        "Q2": "B16.01",
+        "Q3": "B16.01",
+        "Q4": "B16.01",
+        "Q5": "B16.01",
+        "Q6": "B16.01",
+        "Q7": "B16.01",
+        "Q8": "B16.01",
+        "Q9": "B16.01",
+        "Q10": "B16.02",
+        "Q11": "B16.02",
+        "Q12": "B16.02",
+        "Q13": "B16.02",
+        "Q14": "B16.02",
+        "Q15": "B16.03",
+        "Q16": "B16.03",
+        "Q17": "B16.03",
+        "Q18": "B16.03",
+        "Q19": "B16.03",
+        "Q20": "B16.02"
+      },
+      "subscores": {
+        "B16": {
+          "score": 20,
+          "max_score": 20
+        }
+      },
+      "topic_counts": {
+        "acquired": 3,
+        "fragile": 0,
+        "unstudied": 0,
+        "durable": 0
+      },
+      "note": "20 correct, 0 partial, 0 incorrect; arithmetic verified. Learner confirmed self-evaluation; not independent validation. No new question errors. R23–24 text-only slides inspected; all static content covered; no new audiovisual material. B02–B16 mean 251.5/15 = 16.77/20; Respiratory B14–B16 mean 20/20; 16/17 blocks covered (94.1%)."
+    },
+    {
+      "date": "2026-12-07",
+      "block": "B16",
+      "event": "advance_with_pending_review",
+      "validated": false,
+      "next_block": "B17",
+      "pending_topics": [
+        "B01.01",
+        "B01.04",
+        "B01.05",
+        "B02.01",
+        "B02.05",
+        "B02.07",
+        "B03.01",
+        "B03.02",
+        "B04.02",
+        "B04.03",
+        "B04.04",
+        "B04.05",
+        "B05.01",
+        "B05.02",
+        "B05.03",
+        "B05.04",
+        "B06.01",
+        "B06.03",
+        "B06.04",
+        "B06.05",
+        "B07.01",
+        "B07.02",
+        "B07.03",
+        "B07.04",
+        "B07.05",
+        "B08.01",
+        "B08.02",
+        "B08.03",
+        "B08.04",
+        "B08.06",
+        "B08.07",
+        "B09.02",
+        "B09.03",
+        "B09.04",
+        "B10.01",
+        "B10.02",
+        "B10.03",
+        "B10.04",
+        "B10.06",
+        "B10.07",
+        "B11.01",
+        "B12.03",
+        "B13.04",
+        "B14.06",
+        "B15.06"
+      ],
+      "next_action": "Continue immediately with B17 Physical exam & respiratory sounds (R31–42) in exam_cram; no earlier-block remediation. Preserve all 45 historical pending topics and every prior audiovisual/caption limitation for B18; independently verify provisional B16 recall. R37/R40 audio pending B17. After B17 proceed to cumulative B18."
     }
   ],
   "source_review": {
     "pdf_pages": 153,
     "external_media": "Linked videos and audio not watched/listened; some photo captions low resolution. C5 anatomy and C30 clinical examination videos not viewed during B12 (access unsuccessful as reported in session); C29 heart sound links pending B13. B13: access attempts reported for all three C29 audio links and C30 clinical video; none actually listened to/viewed; C28 static recognition self-reported correct, not audiovisual assessment. B14: R6 canine (opibN_NJUlk) and feline (b-0qATMYqQg) anatomy video access attempts reported unsuccessful; no viewing or usable transcript. R4 numbered illustration lacks a corresponding key; exact recumbency side R5 not indicated. B15: R11 tracheal coughing clinical case assessed as still image only; actual sound and motion not verified. R10/R15 static illustrations recognized by self-report.",
-    "note": "Page ranges use PDF page numbers. Assessment history is recorded separately; static course coverage through B15, with outstanding audiovisual and caption limitations."
+    "note": "Page ranges use PDF page numbers. Assessment history is recorded separately; static course coverage through B16, with outstanding audiovisual and caption limitations. R23–24 text-only, no new media; R31–42 remain for B17."
   },
   "study_mode": {
     "mode": "exam_cram",

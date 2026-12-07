@@ -29,7 +29,7 @@
     "acquired": "Independent correct immediate recall/application",
     "durable": "Independent correct delayed retrieval on at least two occasions including D+7 or later"
   },
-  "current_block": "B13",
+  "current_block": "B14",
   "blocks": [
     {
       "id": "B01",
@@ -1082,30 +1082,54 @@
         {
           "id": "B13.01",
           "objective": "Turbulence whoosh, timing systolic vs diastolic; intensity grades 1–6 according to lecture",
-          "status": "unstudied",
-          "evidence": [],
-          "next_review": null
+          "status": "acquired",
+          "evidence": [
+            {
+              "date": "2026-12-07",
+              "assessment": "B13 self-reported recall",
+              "summary": "Q1–Q10 all correct by self-report (10/10): S1/S2 valve closures, turbulent whoosh, location/intensity/timing, systolic vs diastolic timing, exact lecture grade 1–6 criteria, focal vs diffuse, palpable thrill. Provisional immediate acquisition; verify independently in B18."
+            }
+          ],
+          "next_review": "2026-12-07"
         },
         {
           "id": "B13.02",
           "objective": "PMI pulmonic L2–3 1/3 dorsal, aortic L3–4, mitral L5–6 near sternum, tricuspid 4–5 near sternum (right in clinical interpretation; text omits side); diagram C27",
-          "status": "unstudied",
-          "evidence": [],
-          "next_review": null
+          "status": "acquired",
+          "evidence": [
+            {
+              "date": "2026-12-07",
+              "assessment": "B13 self-reported recall",
+              "summary": "Q11–Q15 all correct by self-report (5/5): PMI definition, pulmonic L2–3 one-third sternum to vertebral column, aortic L3–4, mitral L5–6 near sternum, tricuspid 4–5 near sternum (right is external clinical clarification), all five original C27 numbered structures. Provisional; verify independently in B18."
+            }
+          ],
+          "next_review": "2026-12-07"
         },
         {
           "id": "B13.03",
           "objective": "S3 after S2 ventricular filling/DCM, feline taurine association in course; S4 before S1 atrial contraction/HCM",
-          "status": "unstudied",
-          "evidence": [],
-          "next_review": null
+          "status": "acquired",
+          "evidence": [
+            {
+              "date": "2026-12-07",
+              "assessment": "B13 self-reported recall",
+              "summary": "Q16–Q19 all correct by self-report (4/4): S3 after S2 ventricular filling, ventricular dilation/DCM and feline taurine association; S4 before S1 atrial contraction/atrial dilation and HCM in lecture; supplemental reduced compliance and gallop vs murmur distinction. Provisional; verify independently in B18."
+            }
+          ],
+          "next_review": "2026-12-07"
         },
         {
           "id": "B13.04",
           "objective": "Heart sound audio links C29 and clinical exam video C30 pending; visual recognition does not replace listening",
-          "status": "unstudied",
-          "evidence": [],
-          "next_review": null
+          "status": "fragile",
+          "evidence": [
+            {
+              "date": "2026-12-07",
+              "assessment": "B13 self-reported recall",
+              "summary": "Q20 correct by self-report (1/1): static C28 canine auscultation photograph and inability to identify an extra sound from a still image. C23–31 static material covered; all 3 C29 audio links and C30 clinical video remain not actually heard/viewed despite reported access attempts. Mark fragile for incomplete audiovisual coverage, not a wrong question; auditory/video competence not assessed. C5 historical video limitation unchanged."
+            }
+          ],
+          "next_review": "2026-12-07"
         }
       ]
     },
@@ -2454,12 +2478,130 @@
         "B12.03"
       ],
       "next_action": "Continue immediately with B13 in exam_cram; no earlier-block remediation. Preserve every historical gap and all prior pending topics for B18, especially B07 splenomegaly, B08 IBD, B09 megacolon/prolapse/species differences, B10 Q11/Q12/Q19 and partial questions, B11 Q2, B12 Q15 cardiac palpation TSTA. Independently verify provisional acquisition and pending media if accessible."
+    },
+    {
+      "date": "2026-12-07",
+      "block": "B13",
+      "assessment": "self_reported_reveal_on_demand",
+      "score": 20,
+      "max_score": 20,
+      "validated": false,
+      "question_results": {
+        "Q1": "correct",
+        "Q2": "correct",
+        "Q3": "correct",
+        "Q4": "correct",
+        "Q5": "correct",
+        "Q6": "correct",
+        "Q7": "correct",
+        "Q8": "correct",
+        "Q9": "correct",
+        "Q10": "correct",
+        "Q11": "correct",
+        "Q12": "correct",
+        "Q13": "correct",
+        "Q14": "correct",
+        "Q15": "correct",
+        "Q16": "correct",
+        "Q17": "correct",
+        "Q18": "correct",
+        "Q19": "correct",
+        "Q20": "correct"
+      },
+      "question_topic_ids": {
+        "Q1": "B13.01",
+        "Q2": "B13.01",
+        "Q3": "B13.01",
+        "Q4": "B13.01",
+        "Q5": "B13.01",
+        "Q6": "B13.01",
+        "Q7": "B13.01",
+        "Q8": "B13.01",
+        "Q9": "B13.01",
+        "Q10": "B13.01",
+        "Q11": "B13.02",
+        "Q12": "B13.02",
+        "Q13": "B13.02",
+        "Q14": "B13.02",
+        "Q15": "B13.02",
+        "Q16": "B13.03",
+        "Q17": "B13.03",
+        "Q18": "B13.03",
+        "Q19": "B13.03",
+        "Q20": "B13.04"
+      },
+      "subscores": {
+        "B13": {
+          "score": 20,
+          "max_score": 20
+        }
+      },
+      "topic_counts": {
+        "acquired": 3,
+        "fragile": 1,
+        "unstudied": 0,
+        "durable": 0
+      },
+      "note": "Learner submitted 20 correct, 0 partial, 0 incorrect; arithmetic verified, self-report confirmed, not independently validated. No new question errors. C23–31 text, diagram, captions and static photos covered. Q20 assesses static recognition only; C29 three heart-sound links and C30 clinical video not heard/viewed, C5 prior limitation preserved. B13.04 remains fragile due to incomplete media assessment rather than wrong answer. B02–B13 mean 191.5/12 = 15.96/20; 13/17 blocks covered (76.5%); cardiovascular static course coverage completed."
+    },
+    {
+      "date": "2026-12-07",
+      "block": "B13",
+      "event": "advance_with_pending_review",
+      "validated": false,
+      "next_block": "B14",
+      "pending_topics": [
+        "B01.01",
+        "B01.04",
+        "B01.05",
+        "B02.01",
+        "B02.05",
+        "B02.07",
+        "B03.01",
+        "B03.02",
+        "B04.02",
+        "B04.03",
+        "B04.04",
+        "B04.05",
+        "B05.01",
+        "B05.02",
+        "B05.03",
+        "B05.04",
+        "B06.01",
+        "B06.03",
+        "B06.04",
+        "B06.05",
+        "B07.01",
+        "B07.02",
+        "B07.03",
+        "B07.04",
+        "B07.05",
+        "B08.01",
+        "B08.02",
+        "B08.03",
+        "B08.04",
+        "B08.06",
+        "B08.07",
+        "B09.02",
+        "B09.03",
+        "B09.04",
+        "B10.01",
+        "B10.02",
+        "B10.03",
+        "B10.04",
+        "B10.06",
+        "B10.07",
+        "B11.01",
+        "B12.03",
+        "B13.04"
+      ],
+      "next_action": "Continue immediately with B14 Respiratory anatomy & physiology in exam_cram (R 2–9,17–22,25–30); no earlier-block remediation. Preserve every historical gap and all prior pending topics for B18, including B07 splenomegaly, B08 IBD, B09 megacolon/prolapse/species differences, B10 Q11/Q12/Q19 and partial questions, B11 Q2, B12 Q15 cardiac palpation TSTA. B13 no new errors; independently verify provisional recall and unresolved C5/C29/C30 media if accessible."
     }
   ],
   "source_review": {
     "pdf_pages": 153,
-    "external_media": "Linked videos and audio not watched/listened; some photo captions low resolution. C5 anatomy and C30 clinical examination videos not viewed during B12 (access unsuccessful as reported in session); C29 heart sound links pending B13.",
-    "note": "Page ranges use PDF page numbers. No assessment results yet."
+    "external_media": "Linked videos and audio not watched/listened; some photo captions low resolution. C5 anatomy and C30 clinical examination videos not viewed during B12 (access unsuccessful as reported in session); C29 heart sound links pending B13. B13: access attempts reported for all three C29 audio links and C30 clinical video; none actually listened to/viewed; C28 static recognition self-reported correct, not audiovisual assessment.",
+    "note": "Page ranges use PDF page numbers. Assessment history is recorded separately; static course coverage through B13, with outstanding audiovisual limitations."
   },
   "study_mode": {
     "mode": "exam_cram",

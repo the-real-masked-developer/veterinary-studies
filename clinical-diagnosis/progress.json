@@ -29,7 +29,7 @@
     "acquired": "Independent correct immediate recall/application",
     "durable": "Independent correct delayed retrieval on at least two occasions including D+7 or later"
   },
-  "current_block": "B12",
+  "current_block": "B13",
   "blocks": [
     {
       "id": "B01",
@@ -1015,36 +1015,59 @@
         {
           "id": "B12.01",
           "objective": "Four chambers, AV valves, pulmonic/aortic valve positions, circulation and oxygenation; diagrams C6,17–18",
-          "status": "unstudied",
+          "status": "acquired",
           "evidence": [
             {
               "date": "2026-12-07",
               "assessment": "B11 self-reported recall (anatomy preview)",
               "summary": "Q5 correct by self-report on C6 eight labeled structures and four valve locations. Full B12.01 circulation/oxygenation and C17–18 diagrams remain to be assessed in B12; status left unstudied for full objective."
+            },
+            {
+              "date": "2026-12-07",
+              "assessment": "B12 self-reported recall",
+              "summary": "Q1–Q8 correct by self-report (8/8): original C6, C17, C18 diagrams, eight anatomical structures and four chambers, all valve locations, full blood pathway, pulmonary/systemic circulation, oxygenation and pulmonary vessel distinction. Provisional immediate acquisition; independently verify in B18."
             }
           ],
-          "next_review": null
+          "next_review": "2026-12-07"
         },
         {
           "id": "B12.02",
           "objective": "Systole/diastole, valve closure sequence, S1 lub and S2 dub",
-          "status": "unstudied",
-          "evidence": [],
-          "next_review": null
+          "status": "acquired",
+          "evidence": [
+            {
+              "date": "2026-12-07",
+              "assessment": "B12 self-reported recall",
+              "summary": "Q9–Q12 and Q18–Q20 correct by self-report (7/7): ventricular contraction/relaxation, valve closures and anti-reflux function, filling origins and oxygenation, S1/S2, turbulent murmur and systolic/diastolic timing. Provisional; independently verify in B18."
+            }
+          ],
+          "next_review": "2026-12-07"
         },
         {
           "id": "B12.03",
           "objective": "Observation apical blows; palpation temperature/sensitivity/thrill/apical blows; percussion cardiac dullness L4–6 R4–5 intercostal spaces",
-          "status": "unstudied",
-          "evidence": [],
-          "next_review": null
+          "status": "fragile",
+          "evidence": [
+            {
+              "date": "2026-12-07",
+              "assessment": "B12 self-reported recall",
+              "summary": "Q15 incorrect by self-report: four cardiac palpation parameters (temperature, sensitivity, thrill, apical blows; TSTA); exact omissions unknown. Q16–Q17 correct: palpable thrill mechanism vs apical impulse, percussion cardiac dullness L4–6/R4–5. Prioritize Q15 in B18; no remediation before then."
+            }
+          ],
+          "next_review": "2026-12-07"
         },
         {
           "id": "B12.04",
           "objective": "Photos C20–22 handling/exam, four exam methods; clinical examination video link C30 pending",
-          "status": "unstudied",
-          "evidence": [],
-          "next_review": null
+          "status": "acquired",
+          "evidence": [
+            {
+              "date": "2026-12-07",
+              "assessment": "B12 self-reported recall",
+              "summary": "Q13–Q14 correct by self-report (2/2): observation, palpation, percussion, auscultation; original C20–22 photo recognition and apical blows. C30 clinical examination and C5 anatomy videos not viewed (access unsuccessful as reported during session); video/audio competence not assessed. Provisional for tested static material."
+            }
+          ],
+          "next_review": "2026-12-07"
         }
       ]
     },
@@ -2315,11 +2338,127 @@
         "B11.01"
       ],
       "next_action": "Continue immediately with B12 in exam_cram; no earlier-block remediation. Preserve all prior gaps, including B07 splenomegaly, B08 IBD, B09 megacolon/prolapse/species differences, B10 Q11/Q12/Q19 and partial questions, plus B11 Q2, for B18. Independently verify provisional acquisition."
+    },
+    {
+      "date": "2026-12-07",
+      "block": "B12",
+      "assessment": "self_reported_reveal_on_demand",
+      "score": 19,
+      "max_score": 20,
+      "validated": false,
+      "question_results": {
+        "Q1": "correct",
+        "Q2": "correct",
+        "Q3": "correct",
+        "Q4": "correct",
+        "Q5": "correct",
+        "Q6": "correct",
+        "Q7": "correct",
+        "Q8": "correct",
+        "Q9": "correct",
+        "Q10": "correct",
+        "Q11": "correct",
+        "Q12": "correct",
+        "Q13": "correct",
+        "Q14": "correct",
+        "Q15": "incorrect",
+        "Q16": "correct",
+        "Q17": "correct",
+        "Q18": "correct",
+        "Q19": "correct",
+        "Q20": "correct"
+      },
+      "question_topic_ids": {
+        "Q1": "B12.01",
+        "Q2": "B12.01",
+        "Q3": "B12.01",
+        "Q4": "B12.01",
+        "Q5": "B12.01",
+        "Q6": "B12.01",
+        "Q7": "B12.01",
+        "Q8": "B12.01",
+        "Q9": "B12.02",
+        "Q10": "B12.02",
+        "Q11": "B12.02",
+        "Q12": "B12.02",
+        "Q13": "B12.04",
+        "Q14": "B12.04",
+        "Q15": "B12.03",
+        "Q16": "B12.03",
+        "Q17": "B12.03",
+        "Q18": "B12.02",
+        "Q19": "B12.02",
+        "Q20": "B12.02"
+      },
+      "subscores": {
+        "B12": {
+          "score": 19,
+          "max_score": 20
+        }
+      },
+      "topic_counts": {
+        "acquired": 3,
+        "fragile": 1,
+        "unstudied": 0,
+        "durable": 0
+      },
+      "note": "Learner submitted 19 correct, 0 partial, 1 incorrect (Q15); arithmetic verified, self-report confirmed, not independently validated. Preserve Q15 (TSTA; exact omissions unknown) for B18. C5–6,17–23,30 static pages reviewed, C24/26 used for murmur/thrill definitions. C5 and C30 linked videos not viewed; media assessment remains pending. B02–B12 mean 171.5/11 = 15.59/20; 12/17 blocks covered (70.6%)."
+    },
+    {
+      "date": "2026-12-07",
+      "block": "B12",
+      "event": "advance_with_pending_review",
+      "validated": false,
+      "next_block": "B13",
+      "pending_topics": [
+        "B03.01",
+        "B03.02",
+        "B02.01",
+        "B02.05",
+        "B02.07",
+        "B01.01",
+        "B01.05",
+        "B04.02",
+        "B04.03",
+        "B04.04",
+        "B04.05",
+        "B05.01",
+        "B05.02",
+        "B05.03",
+        "B05.04",
+        "B06.01",
+        "B06.03",
+        "B06.04",
+        "B06.05",
+        "B07.01",
+        "B07.02",
+        "B07.03",
+        "B07.04",
+        "B07.05",
+        "B08.01",
+        "B08.02",
+        "B08.03",
+        "B08.04",
+        "B08.06",
+        "B08.07",
+        "B09.02",
+        "B09.03",
+        "B09.04",
+        "B10.01",
+        "B10.02",
+        "B10.03",
+        "B10.04",
+        "B10.06",
+        "B10.07",
+        "B11.01",
+        "B12.03"
+      ],
+      "next_action": "Continue immediately with B13 in exam_cram; no earlier-block remediation. Preserve every historical gap and all prior pending topics for B18, especially B07 splenomegaly, B08 IBD, B09 megacolon/prolapse/species differences, B10 Q11/Q12/Q19 and partial questions, B11 Q2, B12 Q15 cardiac palpation TSTA. Independently verify provisional acquisition and pending media if accessible."
     }
   ],
   "source_review": {
     "pdf_pages": 153,
-    "external_media": "linked videos and audio not watched/listened; some photo captions low resolution",
+    "external_media": "Linked videos and audio not watched/listened; some photo captions low resolution. C5 anatomy and C30 clinical examination videos not viewed during B12 (access unsuccessful as reported in session); C29 heart sound links pending B13.",
     "note": "Page ranges use PDF page numbers. No assessment results yet."
   },
   "study_mode": {

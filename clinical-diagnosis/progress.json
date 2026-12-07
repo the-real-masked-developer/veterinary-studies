@@ -3045,6 +3045,13 @@
         "B15.06"
       ],
       "next_action": "Continue immediately with B17 Physical exam & respiratory sounds (R31–42) in exam_cram; no earlier-block remediation. Preserve all 45 historical pending topics and every prior audiovisual/caption limitation for B18; independently verify provisional B16 recall. R37/R40 audio pending B17. After B17 proceed to cumulative B18."
+    },
+    {
+      "date": "2026-12-07",
+      "block": "B01–B05",
+      "event": "requested_oral_exam_recap",
+      "validated": false,
+      "note": "Requested overview of upper digestive/intra-oral examination; teaching recap only, including examination sequence, mucosal findings, GI/CI/PD, dentition, Triadan, occlusion and feline oral diseases. No new assessment or status change; current block and pending reviews preserved."
     }
   ],
   "source_review": {

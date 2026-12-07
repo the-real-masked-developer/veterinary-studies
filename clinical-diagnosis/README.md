@@ -14,7 +14,8 @@ All 153 PDF pages indexed; projected slide captions sometimes low-resolution. Ca
 ## Revision notes
 
 - [Oral examination — B01–B05](revision/oral.md): quick revision sheets for the completed oral blocks.
-- [Abdominal examination — B06 onward](revision/abdomen.md): initial sheet for B06, to be expanded as subsequent blocks are studied.
+- [Abdominal examination — B06–B10](revision/abdomen.md): revision notes for the abdominal blocks.
+- [Cardiovascular examination — B11 onward](revision/cardio.md): B11 revision sheet; expand with B12–B13.
 
 These initial notes are concise original summaries, not substitutes for complete course PDFs or visual/media assessment. Future chapters are added when studied. For live progress and exact gaps use progress.json, not this static index.
 

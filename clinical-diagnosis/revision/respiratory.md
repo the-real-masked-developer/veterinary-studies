@@ -136,3 +136,50 @@ Discharge, airflow, noises; lift head/neck, palpate larynx for symmetry; palpate
 </details>
 
 Reopen R10 diagram, R11 still and R15 Bulldog photograph in the original project PDF for visual recall; no actual R11 audio recognition performed.
+
+## B16 — Lower airway & thoracic cavity diseases (R23–24)
+
+### B16.01 — Lower airway patient (R23)
+- Le cours associe inflammation/neoplasia à une difficulté surtout expiratoire. Sept exemples dans l'ordre (BAL–PTBP) : bronchopneumonia, allergic airway disease, left-sided congestive heart failure, parasites, tracheal collapse, bronchial collapse, pulmonary neoplasia. Signes : tachypnea (fréquence augmentée), dyspnea (respiration difficile) ; investigation : radiography.
+- Compléments : bronchoconstriction, inflammation, mucus et collapsus réduisent le calibre et augmentent la résistance ; compression expiratoire dynamique, expiration prolongée/active, abdominal push, wheezes, air trapping possible. Extrathoracic tracheal collapse surtout inspiratoire, intrathoracic surtout expiratoire ; coexistence possible.
+- Limite de la règle : pneumonie, œdème ou néoplasie parenchymateuse diminuent compliance et échanges gazeux, pouvant donner tachypnea, pattern restrictif ou mixte ; pas nécessairement expiratory dyspnea. Left-sided CHF : pression atriale gauche puis veineuse/capillaire pulmonaire accrue → œdème interstitiel/alvéolaire → compliance et échanges altérés.
+- Complément différentiel : toux/wheezes orientent vers maladie bronchique, notamment feline asthma ; toux rare chez chat en CHF, possible chez chien. Murmur/gallop, cardiomegaly, pulmonary venous congestion, radiographic edema, échocardiographie et NT-proBNP orientent sans être isolément définitifs. Chez le chat, CHF peut produire œdème et/ou épanchement pleural.
+
+### B16.02 — Thoracic cavity disease and localization (R24)
+- Cours : air, liquide ou tissu solide limitent l'expansion pulmonaire. Respiratory distress : tête et cou étendus, gasping for air, open-mouth breathing possible, rapid shallow breathing.
+- Compléments : pneumothorax = air pleural et perte du gradient de pression ; pleural effusion = liquide pleural ; space-occupying lesion = masse pleurale/médiastinale/pulmonaire comprimant le poumon (pas nécessairement dans l'espace pleural strict). Restrictive pattern : tidal volume réduit, fréquence augmentée en compensation.
+- Upper airway obstruction : nez/pharynx/larynx/trachée extrathoracique, inspiration, stridor/stertor. Lower conducting airway obstruction : trachée intrathoracique/bronches/bronchioles, expiration prolongée, wheezes. Pulmonary parenchymal disease : alvéoles/interstitium, pattern variable/mixte/restrictif, crackles possibles. Thoracic cavity disease : expansion limitée, respiration rapide superficielle, sons parfois atténués. Signes non absolus.
+- Complément sécurité : détresse avec bouche ouverte chez le chat = urgence ; limiter stress, oxygène/stabilisation, échographie ciblée et thoracocentesis si épanchement significatif, radiographie quand l'état le permet.
+
+### B16.03 — Pleural effusion (R24)
+- Les quatre associations à mémoriser : CHF — clear to pale yellow ; wet feline infectious peritonitis — straw-colored ; pyothorax — opaque and cream-colored ; chylothorax — milky white to pink. Mémo : clair, paille, crème, lait.
+- Compléments mécanismes/tests : CHF — pression hydrostatique et/ou drainage lymphatique perturbé, transudat ou modified transudate, parfois chyle ; bilan cardiaque. Wet FIP — inflammation vasculaire/périvasculaire liée au FCoV et perméabilité accrue, liquide riche en protéines ; protéines/cytologie/tests ciblés FCoV. Pyothorax — infection bactérienne, exsudat neutrophilique et débris ; cytologie (bactéries intracellulaires) et culture. Chylothorax — fuite/perturbation drainage lymphatique, chyle riche en triglycérides/chylomicrons, parfois sang ; comparer triglycérides pleuraux et sériques (liquide plus élevé).
+- Couleur seule insuffisante : recouvrement des aspects et coexistence possible de causes (CHF peut entraîner un chylothorax). Thoracocentesis pour analyse et soulagement de la compression quand indiqué.
+- R23–24 : diapositives uniquement textuelles, aucune photo, table, schéma clinique, légende ou annotation supplémentaire à reconnaître ; pas de nouveau média à vérifier.
+
+### Active recall (English, answers hidden)
+
+<details><summary>List all seven R23 diseases, signs and investigation.</summary>
+Bronchopneumonia, allergic airway disease, left-sided CHF, parasites, tracheal collapse, bronchial collapse, pulmonary neoplasia; tachypnea, dyspnea; radiography.
+</details>
+
+<details><summary>Explain expiratory difficulty and compare cervical versus intrathoracic collapse.</summary>
+Narrowed lower airways resist flow and may narrow further on expiration; active abdominal effort and air trapping may occur. Extrathoracic predominantly inspiratory, intrathoracic predominantly expiratory; pressure gradients differ.
+</details>
+
+<details><summary>Why is pulmonary edema not necessarily expiratory dyspnea? Differentiate cardiac and airway disease.</summary>
+Raised left atrial/pulmonary capillary hydrostatic pressure causes interstitial/alveolar fluid, reduced compliance and gas exchange; mixed/restrictive patterns possible. Evaluate history, auscultation, radiography, echocardiography and NT-proBNP; no isolated sign proves CHF.
+</details>
+
+<details><summary>Give all R24 distress signs and distinguish pleural air, fluid and mass.</summary>
+Extended head/neck, gasping, possible open-mouth breathing, rapid shallow breathing. Pneumothorax = air; effusion = fluid; mass = tissue limiting lung expansion. Reduced tidal volume drives compensatory tachypnea.
+</details>
+
+<details><summary>Give the four R24 effusion causes, exact colors, mechanisms and tests.</summary>
+CHF clear to pale yellow (hydrostatic/drainage; cardiac assessment); wet FIP straw-colored (vascular permeability; fluid protein/cytology/FCoV tests); pyothorax opaque and cream-colored (septic exudate; cytology/culture); chylothorax milky white to pink (chyle; fluid vs serum triglycerides). Color alone cannot establish cause.
+</details>
+
+<details><summary>Compare four respiratory localizations and initial priorities in severe distress.</summary>
+Upper generally inspiratory obstruction; lower conducting airways generally expiratory obstruction; parenchymal mixed/restrictive with altered gas exchange and compliance; thoracic cavity restrictive rapid shallow breaths. Minimize stress, oxygen/stabilize, targeted imaging/drainage as indicated before stressful procedures.
+</details>
+

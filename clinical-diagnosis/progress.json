@@ -29,7 +29,7 @@
     "acquired": "Independent correct immediate recall/application",
     "durable": "Independent correct delayed retrieval on at least two occasions including D+7 or later"
   },
-  "current_block": "B14",
+  "current_block": "B15",
   "blocks": [
     {
       "id": "B01",
@@ -1144,44 +1144,80 @@
         {
           "id": "B14.01",
           "objective": "Upper/lower/thoracic categories; upper tract anatomy, thoracic boundaries, mediastinum contents; lateral radiograph R5 landmarks",
-          "status": "unstudied",
-          "evidence": [],
-          "next_review": null
+          "status": "acquired",
+          "evidence": [
+            {
+              "date": "2026-12-07",
+              "assessment": "B14 self-reported recall",
+              "summary": "Q1–Q4: 4/4 correct by self-report. Three clinical categories, five upper tract components, R3 labels, thoracic boundaries, six mediastinal contents and lateral radiograph landmarks R5. Provisional immediate acquisition; independently verify in B18."
+            }
+          ],
+          "next_review": "2026-12-07"
         },
         {
           "id": "B14.02",
           "objective": "Turbinates, three passages, dorsal/ventral; sinuses by bone, skull types, frontal/maxillary/sphenoidal labels R8; trachea C-rings, cilia/mucus, trachealis and layers R9",
-          "status": "unstudied",
-          "evidence": [],
-          "next_review": null
+          "status": "acquired",
+          "evidence": [
+            {
+              "date": "2026-12-07",
+              "assessment": "B14 self-reported recall",
+              "summary": "Q5–Q8: 4/4 correct by self-report. Turbinates and passages, skull types, sinus diagrams, tracheal rings/cilia/mucus and R9 cross-section. Provisional immediate acquisition; independently verify in B18."
+            }
+          ],
+          "next_review": "2026-12-07"
         },
         {
           "id": "B14.03",
           "objective": "Lower tract bronchi/bronchioles/alveolar ducts/alveoli, surfactant and gas exchange; pleural membranes/space, ribs, diaphragm, lung; bronchial tree labels and autonomic bronchodilation/constriction",
-          "status": "unstudied",
-          "evidence": [],
-          "next_review": null
+          "status": "acquired",
+          "evidence": [
+            {
+              "date": "2026-12-07",
+              "assessment": "B14 self-reported recall",
+              "summary": "Q9–Q12: 4/4 correct by self-report. Lower tract and gas exchange/surfactant, pleural structures, bronchial tree labels and autonomic regulation. Provisional immediate acquisition; independently verify in B18."
+            }
+          ],
+          "next_review": "2026-12-07"
         },
         {
           "id": "B14.04",
           "objective": "Lobes, hilus, species table and horse exception; R21 text calls left middle lobe while diagram shows cranial lobe divided in two; preserve discrepancy and explain",
-          "status": "unstudied",
-          "evidence": [],
-          "next_review": null
+          "status": "acquired",
+          "evidence": [
+            {
+              "date": "2026-12-07",
+              "assessment": "B14 self-reported recall",
+              "summary": "Q13–Q15: 3/3 correct by self-report. All seven species in R22 table, horse exception, R21 diagram vs left middle lobe wording, hilus and lobe boundaries. Provisional immediate acquisition; independently verify in B18."
+            }
+          ],
+          "next_review": "2026-12-07"
         },
         {
           "id": "B14.05",
           "objective": "Medulla/pons centers, pneumotaxic/apneustic, DRG/VRG, accessory muscles diagram; mechanical stretch feedback and chemical receptors carotid/aorta/brainstem CO2,pH,O2",
-          "status": "unstudied",
-          "evidence": [],
-          "next_review": null
+          "status": "acquired",
+          "evidence": [
+            {
+              "date": "2026-12-07",
+              "assessment": "B14 self-reported recall",
+              "summary": "Q16–Q19: 4/4 correct by self-report. Medulla and pons, PRG/DRG/VRG and R26 labels, mechanical stretch feedback and chemical chemoreceptors CO2/pH/O2. Provisional immediate acquisition; independently verify in B18."
+            }
+          ],
+          "next_review": "2026-12-07"
         },
         {
           "id": "B14.06",
           "objective": "Inspiration diaphragm/external intercostals, expiration internal intercostals/abdominals for active expiration; resting passive vs course wording; anatomy videos R6 pending",
-          "status": "unstudied",
-          "evidence": [],
-          "next_review": null
+          "status": "fragile",
+          "evidence": [
+            {
+              "date": "2026-12-07",
+              "assessment": "B14 self-reported recall",
+              "summary": "Q20: 1/1 correct by self-report. Inspiration and passive versus active expiration, muscle groups and still photo limitations; R6 canine and feline anatomy videos not viewed/transcribed despite reported attempts. Static recall correct; media not assessed. Fragile only for outstanding audiovisual coverage."
+            }
+          ],
+          "next_review": "2026-12-07"
         }
       ]
     },
@@ -2596,12 +2632,131 @@
         "B13.04"
       ],
       "next_action": "Continue immediately with B14 Respiratory anatomy & physiology in exam_cram (R 2–9,17–22,25–30); no earlier-block remediation. Preserve every historical gap and all prior pending topics for B18, including B07 splenomegaly, B08 IBD, B09 megacolon/prolapse/species differences, B10 Q11/Q12/Q19 and partial questions, B11 Q2, B12 Q15 cardiac palpation TSTA. B13 no new errors; independently verify provisional recall and unresolved C5/C29/C30 media if accessible."
+    },
+    {
+      "date": "2026-12-07",
+      "block": "B14",
+      "assessment": "self_reported_reveal_on_demand",
+      "score": 20,
+      "max_score": 20,
+      "validated": false,
+      "question_results": {
+        "Q1": "correct",
+        "Q2": "correct",
+        "Q3": "correct",
+        "Q4": "correct",
+        "Q5": "correct",
+        "Q6": "correct",
+        "Q7": "correct",
+        "Q8": "correct",
+        "Q9": "correct",
+        "Q10": "correct",
+        "Q11": "correct",
+        "Q12": "correct",
+        "Q13": "correct",
+        "Q14": "correct",
+        "Q15": "correct",
+        "Q16": "correct",
+        "Q17": "correct",
+        "Q18": "correct",
+        "Q19": "correct",
+        "Q20": "correct"
+      },
+      "question_topic_ids": {
+        "Q1": "B14.01",
+        "Q2": "B14.01",
+        "Q3": "B14.01",
+        "Q4": "B14.01",
+        "Q5": "B14.02",
+        "Q6": "B14.02",
+        "Q7": "B14.02",
+        "Q8": "B14.02",
+        "Q9": "B14.03",
+        "Q10": "B14.03",
+        "Q11": "B14.03",
+        "Q12": "B14.03",
+        "Q13": "B14.04",
+        "Q14": "B14.04",
+        "Q15": "B14.04",
+        "Q16": "B14.05",
+        "Q17": "B14.05",
+        "Q18": "B14.05",
+        "Q19": "B14.05",
+        "Q20": "B14.06"
+      },
+      "subscores": {
+        "B14": {
+          "score": 20,
+          "max_score": 20
+        }
+      },
+      "topic_counts": {
+        "acquired": 5,
+        "fragile": 1,
+        "unstudied": 0,
+        "durable": 0
+      },
+      "note": "20 correct, 0 partial, 0 incorrect; arithmetic verified. Learner confirmed self-evaluation; not independent validation. No new question errors. R2–9,17–22,25–30 static material covered, including original visual recognition by self-report. R4 numbered illustration lacks matching legend; R5 exact recumbency not indicated; R6 two linked videos not actually viewed. B14.06 fragile for media limitation only. B02–B14 mean 211.5/13 = 16.27/20; 14/17 blocks covered (82.4%)."
+    },
+    {
+      "date": "2026-12-07",
+      "block": "B14",
+      "event": "advance_with_pending_review",
+      "validated": false,
+      "next_block": "B15",
+      "pending_topics": [
+        "B01.01",
+        "B01.04",
+        "B01.05",
+        "B02.01",
+        "B02.05",
+        "B02.07",
+        "B03.01",
+        "B03.02",
+        "B04.02",
+        "B04.03",
+        "B04.04",
+        "B04.05",
+        "B05.01",
+        "B05.02",
+        "B05.03",
+        "B05.04",
+        "B06.01",
+        "B06.03",
+        "B06.04",
+        "B06.05",
+        "B07.01",
+        "B07.02",
+        "B07.03",
+        "B07.04",
+        "B07.05",
+        "B08.01",
+        "B08.02",
+        "B08.03",
+        "B08.04",
+        "B08.06",
+        "B08.07",
+        "B09.02",
+        "B09.03",
+        "B09.04",
+        "B10.01",
+        "B10.02",
+        "B10.03",
+        "B10.04",
+        "B10.06",
+        "B10.07",
+        "B11.01",
+        "B12.03",
+        "B13.04",
+        "B14.06"
+      ],
+      "next_action": "Continue immediately with B15 Upper airway diseases (R10–16,32–34) in exam_cram; no earlier-block remediation. Preserve every historical gap and audiovisual limitation for B18; independently verify B14 provisional recall, including lecture versus standard anatomy and resting versus active expiration. R6 canine/feline anatomy videos pending; no new B14 question errors."
     }
   ],
   "source_review": {
     "pdf_pages": 153,
-    "external_media": "Linked videos and audio not watched/listened; some photo captions low resolution. C5 anatomy and C30 clinical examination videos not viewed during B12 (access unsuccessful as reported in session); C29 heart sound links pending B13. B13: access attempts reported for all three C29 audio links and C30 clinical video; none actually listened to/viewed; C28 static recognition self-reported correct, not audiovisual assessment.",
-    "note": "Page ranges use PDF page numbers. Assessment history is recorded separately; static course coverage through B13, with outstanding audiovisual limitations."
+    "external_media": "Linked videos and audio not watched/listened; some photo captions low resolution. C5 anatomy and C30 clinical examination videos not viewed during B12 (access unsuccessful as reported in session); C29 heart sound links pending B13. B13: access attempts reported for all three C29 audio links and C30 clinical video; none actually listened to/viewed; C28 static recognition self-reported correct, not audiovisual assessment. B14: R6 canine (opibN_NJUlk) and feline (b-0qATMYqQg) anatomy video access attempts reported unsuccessful; no viewing or usable transcript. R4 numbered illustration lacks a corresponding key; exact recumbency side R5 not indicated.",
+    "note": "Page ranges use PDF page numbers. Assessment history is recorded separately; static course coverage through B14, with outstanding audiovisual and caption limitations."
   },
   "study_mode": {
     "mode": "exam_cram",

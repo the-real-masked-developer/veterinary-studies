@@ -77,3 +77,62 @@ Diaphragm/external intercostals expand thorax; passive recoil at rest; internal 
 </details>
 
 For visual recall reopen the original figures R3–5,7–9,17–22,26,29–30. Static recognition does not replace actual audio/video assessment.
+
+## B15 — Upper airway diseases (R10–16,32–34)
+
+### B15.01 — Tracheal collapse (R10)
+- Toy breeds; ouverture dorsale musculaire élargie, membrane dorsale aspirée dans la lumière à l'inspiration selon le cours, réduction du calibre et inspiratory dyspnea. Anneaux en C et trachealis muscle (R9). R10 coupe dans l'axe : normal (lumière ouverte), minor collapse (invagination dorsale), major collapse (aplatissement marqué).
+- Overweight et exertion aggravent; weight loss, exercise restriction, surgery selon indication.
+- Complément : faiblesse cartilagineuse et laxité dorsale; extrathoracic collapse surtout inspiration (pression intraluminale baisse relativement à l'extérieur), intrathoracic collapse surtout expiration (pression externe comprime la voie aérienne); coexistence possible. Goose-honking cough évocatrice, non pathognomonique.
+
+### B15.02 — Infectious and feline noninfectious causes (R12–13)
+- Cat : FHV-1, FCV; Chlamydia felis, Bordetella bronchiseptica, Mycoplasma felis; noninfectious : nasopharyngeal polyps, neoplasia. Mémo 2+3+2.
+- Dog, 6 virus (DAPHCI) : canine distemper virus, canine adenovirus type 2, canine parainfluenza virus, canine herpesvirus-1, canine respiratory coronavirus, canine influenza virus.
+- Bactéries : Bordetella bronchiseptica, Mycoplasma spp.; secondary invaders SPP = Streptococcus spp., Pasteurella spp., Pseudomonas spp. Fungal : Aspergillus fumigatus. Nuance : Mycoplasma spp. ne sont pas tous des agents primaires.
+
+### B15.03 — Canine structural diseases (R14)
+- Chronic hyperplastic rhinitis (secondaire à infection selon cours, pas systématiquement en clinique), brachycephalic airway syndrome, intranasal neoplasia : adenocarcinoma, fibrosarcoma, chondrosarcoma, osteosarcoma, squamous cell carcinoma, lymphoma (rare); benign intranasal polyps (rare). Mémo AFCOSL.
+- Aspiration reflex / reverse sneezing / inspiratory sneezing : réponse réflexe à irritation mécanique de la muqueuse nasale selon cours; complément : irritation nasopharyngée, inspirations forcées répétées, réflexe et non lésion structurelle. Foreign body : grass awn (cours « grass own », coquille).
+
+### B15.04 — BOAS (R15)
+- 11 anomalies, mémo 3+3+3+2 : (1) stenotic nares, (2) narrowed nasal passages, (3) malformed and/or oversized rostral and caudal nasal turbinates, (4) hyperplastic tongue, (5) elongated soft palate, (6) thickened soft palate, (7) chondromalacia of arytenoid cartilages avec protrusion dans lumière, (8) everted laryngeal saccules, (9) laryngeal collapse dû à résistance accrue, (10) hypoplastic trachea, (11) bronchial collapse.
+- Complément : obstruction primaire → résistance accrue → effort inspiratoire et pression intraluminale plus négative → éversion saccules et lésions/affaiblissement cartilagineux → collapsus laryngé secondaire → résistance accrue. Hypoplastic trachea = calibre anatomiquement petit, différent du collapsus dynamique.
+- R15 : English Bulldog blanc/fauve de face sur fond noir; conformation brachycéphale visible, les anomalies internes ne peuvent pas être confirmées sur photo.
+
+### B15.05 — Laryngeal disease and upper airway sounds (R16,33)
+- Brachycephalic syndrome; canine laryngeal paralysis chronique progressive surtout large-breed dogs. Congenital breeds : Bouvier des Flandres, Dalmatian, Bull Terrier, Siberian Husky, white-coated German Shepherd.
+- Complément : abduction insuffisante des arytenoids à l'inspiration. Upper airway obstruction, stridorous breathing, exercise intolerance, respiratory distress, possible collapse (effondrement du patient).
+- Stridor : high-pitched, wind-like, air sur tissus plus rigides; narrowing nasal cavities or laryngeal tissue selon cours. Stertor : low-pitched, snore-like, loose tissue dans lumière (elongated soft palate), typiquement pharyngeal. Complément : stridor classiquement larynx/trachée proximale; stertor nasal/pharyngé; localisation non absolue.
+
+### B15.06 — Clinical examination and R11 case (R11,32–34)
+- Nose : nasal discharge, airflow, audible abnormal upper airway noises (stridor/stertor). Complément : caractériser latéralité et aspect, comparer airflow sans gêner respiration.
+- Larynx : lift head and neck, palpate for symmetry. Trachea : palpate from distal to larynx to thoracic inlet; reproducible cough? Toux provoquée non spécifique; ne pas provoquer en détresse sévère.
+- R11 : petit chien à poil long d'apparence Yorkshire, tête abaissée sur table, diapositive de cas de toux trachéale. Seule image fixe examinée; son, mouvement et diagnostic définitif non vérifiés. R32–34 textuelles, pas de photographie de technique.
+
+### Active recall (English, answers hidden)
+
+<details><summary>Explain tracheal collapse and distinguish respiratory phases; give aggravating factors and management.</summary>
+Toy breeds; enlarged dorsal opening, membrane drawn into lumen; extrathoracic inspiratory, intrathoracic expiratory. Overweight/exertion; weight loss, exercise restriction, surgery when indicated.
+</details>
+
+<details><summary>List feline and canine infectious agents and feline noninfectious causes.</summary>
+Cat: FHV-1, FCV, Chlamydia felis, Bordetella bronchiseptica, Mycoplasma felis; polyps/neoplasia. Dog: DAPHCI six viruses, Bordetella/Mycoplasma, secondary SPP, Aspergillus fumigatus.
+</details>
+
+<details><summary>List canine structural causes and all intranasal tumours; define reverse sneezing.</summary>
+Chronic hyperplastic rhinitis, BOAS, intranasal neoplasia (AFCOSL: adenocarcinoma, fibrosarcoma, chondrosarcoma, osteosarcoma, squamous cell carcinoma, lymphoma), rare benign polyps, grass awns. Reverse/inspiratory sneezing or aspiration reflex from mechanical irritation.
+</details>
+
+<details><summary>List all eleven BOAS abnormalities and explain the vicious cycle.</summary>
+Nares, nasal passages, turbinates; tongue, elongated and thickened soft palate; arytenoid chondromalacia, everted saccules, laryngeal collapse; hypoplastic trachea, bronchial collapse. Increased resistance and inspiratory effort drive secondary obstruction.
+</details>
+
+<details><summary>Give congenital laryngeal paralysis breeds, signs, and distinguish stridor from stertor.</summary>
+Bouvier des Flandres, Dalmatian, Bull Terrier, Siberian Husky, white-coated German Shepherd. Obstruction, stridor, exercise intolerance, distress, collapse. Stridor high/wind-like/rigid tissues; stertor low/snore-like/loose tissues, typically pharyngeal.
+</details>
+
+<details><summary>Describe nasal, laryngeal and tracheal examination.</summary>
+Discharge, airflow, noises; lift head/neck, palpate larynx for symmetry; palpate distal to larynx through thoracic inlet, reproducible cough.
+</details>
+
+Reopen R10 diagram, R11 still and R15 Bulldog photograph in the original project PDF for visual recall; no actual R11 audio recognition performed.

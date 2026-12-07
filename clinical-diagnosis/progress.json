@@ -29,7 +29,7 @@
     "acquired": "Independent correct immediate recall/application",
     "durable": "Independent correct delayed retrieval on at least two occasions including D+7 or later"
   },
-  "current_block": "B10",
+  "current_block": "B11",
   "blocks": [
     {
       "id": "B01",
@@ -839,51 +839,93 @@
         {
           "id": "B10.01",
           "objective": "Anal sacs anatomy, normal secretions and bacteria, nonpalpable externally; size/shape/symmetry/pain/expression/secretion",
-          "status": "unstudied",
-          "evidence": [],
-          "next_review": null
+          "status": "fragile",
+          "evidence": [
+            {
+              "date": "2026-12-07",
+              "assessment": "B10 self-reported recall",
+              "summary": "Q1–Q3 partial by self-report: paired location/drainage/external palpability, normal secretion color/consistency/flora, and six examination parameters remain incomplete; exact omissions unknown."
+            }
+          ],
+          "next_review": "2026-12-07"
         },
         {
           "id": "B10.02",
           "objective": "Impaction, sacculitis, abscess, rupture/fistula; cat/dog prevalence, predispositions and signs; infection pain/blood/pus; intracellular bacteria in neutrophils, sedation",
-          "status": "unstudied",
-          "evidence": [],
-          "next_review": null
+          "status": "fragile",
+          "evidence": [
+            {
+              "date": "2026-12-07",
+              "assessment": "B10 self-reported recall",
+              "summary": "Q4–Q6 partial by self-report: four abnormalities/progression, prevalence/predispositions, and all canine/feline clinical signs remain fragile. Q7–Q8 correct by self-report: impaction presentation, four infection findings, physiological flora vs intracellular neutrophil bacteria, and sedation indications. Exact partial omissions unknown."
+            }
+          ],
+          "next_review": "2026-12-07"
         },
         {
           "id": "B10.03",
           "objective": "Anal sac adenocarcinoma metastasis sublumbar nodes, even small primary, hypercalcemia and four signs",
-          "status": "unstudied",
-          "evidence": [],
-          "next_review": null
+          "status": "fragile",
+          "evidence": [
+            {
+              "date": "2026-12-07",
+              "assessment": "B10 self-reported recall",
+              "summary": "Q9–Q10 partial by self-report: malignancy/metastatic potential/sublumbar nodes even with small primary, and hypercalcemia syndrome/four signs need B18 retrieval; exact omissions unknown."
+            }
+          ],
+          "next_review": "2026-12-07"
         },
         {
           "id": "B10.04",
           "objective": "Rectal exam indications by species, feline nonroutine; restraint, sedation, gloves/lubrication, external perineum findings",
-          "status": "unstudied",
-          "evidence": [],
-          "next_review": null
+          "status": "fragile",
+          "evidence": [
+            {
+              "date": "2026-12-07",
+              "assessment": "B10 self-reported recall",
+              "summary": "Q11–Q12 incorrect by self-report: all eight rectal examination indications in each species and feline nonroutine exam need priority B18 retrieval. Q13 correct: preparation and external assessment. Q14 partial: seven external perineal abnormalities, exact omissions unknown."
+            }
+          ],
+          "next_review": "2026-12-07"
         },
         {
           "id": "B10.05",
           "objective": "Anal wink and reduced tone; pelvic/spinal/sacrocaudal/Manx/incontinence associations",
-          "status": "unstudied",
-          "evidence": [],
-          "next_review": null
+          "status": "acquired",
+          "evidence": [
+            {
+              "date": "2026-12-07",
+              "assessment": "B10 self-reported recall",
+              "summary": "Q15–Q16 correct by self-report: anal wink technique and normal response, impaired innervation, five feline associations including Manx case. Provisional acquisition, not independently verified or durable."
+            }
+          ],
+          "next_review": "2026-12-07"
         },
         {
           "id": "B10.06",
           "objective": "DRE structures, normal mucosa, abnormal findings, withdrawal inspection",
-          "status": "unstudied",
-          "evidence": [],
-          "next_review": null
+          "status": "fragile",
+          "evidence": [
+            {
+              "date": "2026-12-07",
+              "assessment": "B10 self-reported recall",
+              "summary": "Q17 correct by self-report: gentle DRE, seven structures and normal mucosa. Q18 partial: seven abnormal DRE findings and withdrawal assessment for superficial masses/hernia defects; exact omissions unknown."
+            }
+          ],
+          "next_review": "2026-12-07"
         },
         {
           "id": "B10.07",
           "objective": "Perianal adenomas older intact males, breeds, ulceration/necrosis/bleeding/pruritus, SCC/melanoma DDx; perineal hernia pelvic diaphragm, contents, signs, urinary obstruction, confirmation",
-          "status": "unstudied",
-          "evidence": [],
-          "next_review": null
+          "status": "fragile",
+          "evidence": [
+            {
+              "date": "2026-12-07",
+              "assessment": "B10 self-reported recall",
+              "summary": "Q19 incorrect by self-report: perianal gland adenoma case, patient profile, four breeds, behavior, clinical characteristics and SCC/melanoma differentials. Priority B18. Q20 partial: perineal hernia definition/mechanism, ischiorectal fossa, three contents, six clinical findings including urinary obstruction and diagnostic confirmation; exact omissions unknown."
+            }
+          ],
+          "next_review": "2026-12-07"
         }
       ]
     },
@@ -2008,6 +2050,120 @@
         "B09.04"
       ],
       "next_action": "Proceed immediately to B10 in exam_cram without earlier-block remediation. Preserve all earlier gaps, especially B07 splenomegaly and B08 IBD (clinical signs, forms, breed predispositions, investigations), plus B09 Q11/Q15/Q16/Q20 for B18. Independently verify provisional acquisition. Coverage first."
+    },
+    {
+      "date": "2026-12-07",
+      "block": "B10",
+      "assessment": "self_reported_reveal_on_demand",
+      "score": 11.5,
+      "max_score": 20,
+      "validated": false,
+      "question_results": {
+        "Q1": "partial",
+        "Q2": "partial",
+        "Q3": "partial",
+        "Q4": "partial",
+        "Q5": "partial",
+        "Q6": "partial",
+        "Q7": "correct",
+        "Q8": "correct",
+        "Q9": "partial",
+        "Q10": "partial",
+        "Q11": "incorrect",
+        "Q12": "incorrect",
+        "Q13": "correct",
+        "Q14": "partial",
+        "Q15": "correct",
+        "Q16": "correct",
+        "Q17": "correct",
+        "Q18": "partial",
+        "Q19": "incorrect",
+        "Q20": "partial"
+      },
+      "question_topic_ids": {
+        "Q1": "B10.01",
+        "Q2": "B10.01",
+        "Q3": "B10.01",
+        "Q4": "B10.02",
+        "Q5": "B10.02",
+        "Q6": "B10.02",
+        "Q7": "B10.02",
+        "Q8": "B10.02",
+        "Q9": "B10.03",
+        "Q10": "B10.03",
+        "Q11": "B10.04",
+        "Q12": "B10.04",
+        "Q13": "B10.04",
+        "Q14": "B10.04",
+        "Q15": "B10.05",
+        "Q16": "B10.05",
+        "Q17": "B10.06",
+        "Q18": "B10.06",
+        "Q19": "B10.07",
+        "Q20": "B10.07"
+      },
+      "subscores": {
+        "B10": {
+          "score": 11.5,
+          "max_score": 20
+        }
+      },
+      "topic_counts": {
+        "acquired": 1,
+        "fragile": 6,
+        "unstudied": 0,
+        "durable": 0
+      },
+      "note": "Learner submitted 6 correct, 11 partial, 3 incorrect; arithmetic verified. Learner confirmed self-report; not independently validated. Prioritize Q11/Q12/Q19 and preserve Q1/Q2/Q3/Q4/Q5/Q6/Q9/Q10/Q14/Q18/Q20 for B18; exact omissions unknown. B02–B10 mean 133.5/9 = 14.833333333333334/20. Lower digestive tract content completed, not mastered."
+    },
+    {
+      "date": "2026-12-07",
+      "block": "B10",
+      "event": "advance_with_pending_review",
+      "validated": false,
+      "next_block": "B11",
+      "pending_topics": [
+        "B03.01",
+        "B03.02",
+        "B02.01",
+        "B02.05",
+        "B02.07",
+        "B01.01",
+        "B01.05",
+        "B04.02",
+        "B04.03",
+        "B04.04",
+        "B04.05",
+        "B05.01",
+        "B05.02",
+        "B05.03",
+        "B05.04",
+        "B06.01",
+        "B06.03",
+        "B06.04",
+        "B06.05",
+        "B07.01",
+        "B07.02",
+        "B07.03",
+        "B07.04",
+        "B07.05",
+        "B08.01",
+        "B08.02",
+        "B08.03",
+        "B08.04",
+        "B08.06",
+        "B08.07",
+        "B09.02",
+        "B09.03",
+        "B09.04",
+        "B10.01",
+        "B10.02",
+        "B10.03",
+        "B10.04",
+        "B10.06",
+        "B10.07"
+      ],
+      "next_action": "Proceed immediately to B11 in exam_cram without earlier-block remediation. Preserve every earlier gap for B18, especially B07 splenomegaly, B08 IBD clinical signs/forms/breed predispositions/investigations, B09 Q11/Q15/Q16/Q20, and B10 Q11/Q12/Q19 plus all 11 partial questions. Independently verify provisional acquisition. Coverage first."
     }
   ],
   "source_review": {

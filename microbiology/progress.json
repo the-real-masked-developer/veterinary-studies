@@ -1,0 +1,147 @@
+{
+  "schema_version": 1,
+  "subject": "Microbiology",
+  "mode": "exam_cram",
+  "exam_date": "2026-12-10",
+  "inventory_status": "partial; expected five lectures and approximately five classes; no current project files visible, recovered library sources",
+  "sources": {
+    "L1": {
+      "title": "Lecture 1 Enterobacterales and Escherichia coli",
+      "pages": 15
+    },
+    "C1": {
+      "title": "Class 1 Escherichia coli, Salmonella",
+      "pages": 6
+    },
+    "C1slides": {
+      "title": "Escherichia, Salmonella",
+      "pages": 27
+    },
+    "K": {
+      "title": "Klebsiella, Enterobacter, Proteus, Yersinia",
+      "pages": 32,
+      "number": "unverified"
+    },
+    "C2": {
+      "title": "Class 2 Streptococcus, Enterococcus",
+      "pages": 11
+    },
+    "C2slides": {
+      "title": "STREPTOCOCCUS ENTEROCOCCUS 2026",
+      "pages": 29
+    },
+    "C2alt": {
+      "title": "CLASS 2 Bacteriology Streptococcus",
+      "pages": 18,
+      "coverage": "text extraction incomplete; visual review pending"
+    },
+    "L4": {
+      "title": "Bacteriology IV Streptococcus Enterococcus",
+      "pages": 22
+    },
+    "S": {
+      "title": "Staphylococcus 2026",
+      "pages": 46,
+      "number": "unverified"
+    }
+  },
+  "status_definitions": {
+    "unstudied": "no independent evidence",
+    "fragile": "partial or prompted recall",
+    "acquired": "correct independent immediate recall",
+    "durable": "correct delayed retrieval on multiple occasions"
+  },
+  "current_block": "B01",
+  "blocks": [
+    {
+      "id": "B01",
+      "title": "Enterobacterales foundations and E. coli",
+      "sources": [
+        "L1 1–15",
+        "C1 1,3–6",
+        "C1slides 2–3,9–10,14–27"
+      ],
+      "topics": [
+        {
+          "id": "B01.01",
+          "objective": "Taxonomy, ecology, morphology, culture, biochemical identity, antigens and shared diagnostic logic",
+          "status": "unstudied"
+        },
+        {
+          "id": "B01.02",
+          "objective": "ExPEC: SEPEC, UPEC, APEC, MEPC; clinical associations and virulence",
+          "status": "unstudied"
+        },
+        {
+          "id": "B01.03",
+          "objective": "ETEC, EPEC, STEC/EHEC, enterotoxins, adhesins, LPS and pathotype diagnosis",
+          "status": "unstudied"
+        },
+        {
+          "id": "B01.04",
+          "objective": "E. coli media and interpretation; common diagnostic principles",
+          "status": "unstudied"
+        }
+      ]
+    },
+    {
+      "id": "B02",
+      "title": "Salmonella",
+      "sources": [
+        "C1 1–6",
+        "C1slides 4–27"
+      ],
+      "depends_on": [
+        "B01"
+      ],
+      "status": "unstudied"
+    },
+    {
+      "id": "B03",
+      "title": "Klebsiella, Enterobacter, Proteus, Yersinia",
+      "sources": [
+        "K 1–32"
+      ],
+      "depends_on": [
+        "B01",
+        "B02"
+      ],
+      "status": "unstudied"
+    },
+    {
+      "id": "B04",
+      "title": "Streptococcus and Enterococcus",
+      "sources": [
+        "L4 1–22",
+        "C2 1–11",
+        "C2slides 1–29",
+        "C2alt 1–18"
+      ],
+      "status": "unstudied"
+    },
+    {
+      "id": "B05",
+      "title": "Staphylococcus",
+      "sources": [
+        "S 1–46"
+      ],
+      "depends_on": [
+        "B04"
+      ],
+      "status": "unstudied"
+    }
+  ],
+  "gaps": [
+    "Missing confirmed full lecture/class inventory; do not infer missing titles",
+    "Some source images and alternate Class 2 not yet fully reviewed",
+    "Salmonella lecture and other lecture/class numbering not verified",
+    "MacConkey neutral red is an indicator, not inhibitor; Class 1 handout wording inconsistent"
+  ],
+  "history": [
+    {
+      "date": "2026-12-08",
+      "event": "Initialized provisional inventory and integrated exam-cram curriculum; no recall assessment yet."
+    }
+  ],
+  "next_action": "B01.01 first learning and independent recall"
+}

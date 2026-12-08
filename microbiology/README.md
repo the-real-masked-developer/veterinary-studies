@@ -1,0 +1,2 @@
+# Microbiology
+See [AGENTS.md](AGENTS.md) and [progress.json](progress.json). Current exam: 2026-12-10. Integrated theory/practical blocks; provisional inventory because not all five expected lectures and classes are accessible. Start B01 Enterobacterales and E. coli; then B02 Salmonella, B03 other Enterobacterales, B04 Streptococcus/Enterococcus, B05 Staphylococcus. Reserve time for missing sources. Record independent recall before marking topics acquired.

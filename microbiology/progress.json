@@ -72,7 +72,17 @@
         {
           "id": "B01.01",
           "objective": "Taxonomy, ecology, morphology, culture, biochemical identity, antigens and shared diagnostic logic",
-          "status": "unstudied"
+          "status": "fragile",
+          "evidence": [
+            {
+              "date": "2026-12-08",
+              "assessment": "B01 microbloc 1.1 independent recall",
+              "score": 7.5,
+              "max_score": 8,
+              "summary": "Seven correct: family count and assignment, morphology/Gram/glucose/oxidase, lactose-positive genera, MacConkey acidification, fecal indicator, mobile genetic elements. Q3 partial: genus correct, species epithet missing (Klebsiella aerogenes). Neutral red exact name reinforced. Biochemical and antigen details not yet assessed."
+            }
+          ],
+          "next_review": "2026-12-08"
         },
         {
           "id": "B01.02",
@@ -265,9 +275,13 @@
     {
       "date": "2026-12-08",
       "event": "Verified original PDF page counts (two blank trailing pages), refined one-pass schedule and shared concept ownership; B01 foundational teaching initiated, no mastery evidence."
+    },
+    {
+      "date": "2026-12-08",
+      "event": "B01 microbloc 1.1 assessed 7.5/8; targeted nomenclature gap recorded. Next microbloc biochemical tests and culture media; no score yet."
     }
   ],
-  "next_action": "B01.01 independent recall; no score received. Proceed to B01.02 after correction.",
+  "next_action": "B01.01/B01.04 biochemical tests, E. coli morphology, antigens and media; independent recall then ExPEC B01.02.",
   "plan": {
     "date": "2026-12-08",
     "teaching_minutes": {

@@ -3,15 +3,23 @@
   "subject": "Microbiology",
   "mode": "exam_cram",
   "exam_date": "2026-12-10",
-  "inventory_status": "All nine project PDFs identified (156 pages); text reviewed and selected visuals checked; complete page-image verification continues during teaching. Original numbering inconsistent; exam scope beyond these files unconfirmed.",
+  "inventory_status": "Nine original PDFs verified locally: 158 physical pages, 156 content pages (L1 p16 and L2 p15 blank). Page headings/text indexed; selected figures and scanned practical inspected; detailed visual coverage verified during teaching.",
   "sources": {
     "L1": {
       "title": "Lecture 1 Enterobacterales and Escherichia coli",
-      "pages": 15
+      "pages": 15,
+      "pdf_pages": 16,
+      "blank_pages": [
+        16
+      ]
     },
     "L2": {
       "title": "Lecture 2 Yersinia and Salmonella",
-      "pages": 14
+      "pages": 14,
+      "pdf_pages": 15,
+      "blank_pages": [
+        15
+      ]
     },
     "L4": {
       "title": "Lecture Streptococcus, Enterococcus (Bacteriology IV)",
@@ -253,7 +261,96 @@
     {
       "date": "2026-12-08",
       "event": "Reconciled previous provisional inventory with nine original project PDFs. Added lecture 2, combined Staphylococcus file, clostridia theory and practice, corrected source page ranges; retained existing block IDs and unassessed status."
+    },
+    {
+      "date": "2026-12-08",
+      "event": "Verified original PDF page counts (two blank trailing pages), refined one-pass schedule and shared concept ownership; B01 foundational teaching initiated, no mastery evidence."
     }
   ],
-  "next_action": "B01.01 first independent recall; no score received"
+  "next_action": "B01.01 independent recall; no score received. Proceed to B01.02 after correction.",
+  "plan": {
+    "date": "2026-12-08",
+    "teaching_minutes": {
+      "B01": 80,
+      "B02": 65,
+      "B03": 80,
+      "B04": 90,
+      "B05": 75,
+      "B06": 130
+    },
+    "sequence": [
+      {
+        "day": "2026-12-08",
+        "blocks": [
+          "B01",
+          "B02",
+          "B03"
+        ],
+        "retrieval_minutes": 15
+      },
+      {
+        "day": "2026-12-09",
+        "blocks": [
+          "B04",
+          "B05",
+          "B06"
+        ],
+        "retrieval_minutes": 50
+      },
+      {
+        "day": "2026-12-10",
+        "blocks": [],
+        "retrieval_minutes": 25
+      }
+    ],
+    "notes": "Flexible time estimates; one teaching pass per concept; within-block recall and targeted delayed retrieval, no full reread."
+  },
+  "shared_concepts": [
+    {
+      "concept": "Gram staining, catalase, oxidase, general culture/fermentation logic",
+      "owner": "B01",
+      "reuse": [
+        "B02",
+        "B03",
+        "B04",
+        "B05",
+        "B06"
+      ]
+    },
+    {
+      "concept": "O/H antigens, IMViC, MacConkey, EMB, TBX, Endo",
+      "owner": "B01",
+      "reuse": [
+        "B02",
+        "B03"
+      ]
+    },
+    {
+      "concept": "TSI, XLD, BGA and H2S differential interpretation",
+      "owner": "B02",
+      "reuse": [
+        "B03"
+      ]
+    },
+    {
+      "concept": "Cocci differentiation, hemolysis, CAMP, BHI, Columbia, esculin",
+      "owner": "B04",
+      "reuse": [
+        "B05",
+        "B06"
+      ]
+    },
+    {
+      "concept": "Superantigen mechanism and Gram-positive cocci antimicrobial resistance comparisons",
+      "owner": "B04",
+      "reuse": [
+        "B05"
+      ]
+    },
+    {
+      "concept": "Spore recognition, anaerobic growth, intoxication versus toxic infection",
+      "owner": "B06",
+      "reuse": []
+    }
+  ]
 }

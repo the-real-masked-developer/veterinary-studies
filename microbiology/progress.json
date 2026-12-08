@@ -99,7 +99,84 @@
           "objective": "E. coli media and interpretation; common diagnostic principles",
           "status": "unstudied"
         }
-      ]
+      ],
+      "prepared_sheets": {
+        "status": "prepared_not_assessed",
+        "date": "2026-12-08",
+        "items": [
+          {
+            "id": "B01.F01",
+            "title": "Taxonomy and general characteristics",
+            "sources": [
+              "L1 1–4"
+            ],
+            "assessment": "7.5/8 already recorded; one targeted recall"
+          },
+          {
+            "id": "B01.F02",
+            "title": "Morphology and antigenic structure",
+            "sources": [
+              "L1 5–6",
+              "C1 1,3"
+            ]
+          },
+          {
+            "id": "B01.F03",
+            "title": "Biochemical tests",
+            "sources": [
+              "L1 5",
+              "C1 1",
+              "K 5–9"
+            ]
+          },
+          {
+            "id": "B01.F04",
+            "title": "Culture media and Gram staining",
+            "sources": [
+              "L1 6",
+              "C1 3–6",
+              "K 4",
+              "C2alt 17–18",
+              "S 27"
+            ]
+          },
+          {
+            "id": "B01.F05",
+            "title": "ExPEC",
+            "sources": [
+              "L1 7–8"
+            ]
+          },
+          {
+            "id": "B01.F06",
+            "title": "ETEC and gastrointestinal classification",
+            "sources": [
+              "L1 9–11"
+            ]
+          },
+          {
+            "id": "B01.F07",
+            "title": "EPEC",
+            "sources": [
+              "L1 12"
+            ]
+          },
+          {
+            "id": "B01.F08",
+            "title": "STEC/EHEC",
+            "sources": [
+              "L1 13"
+            ]
+          },
+          {
+            "id": "B01.F09",
+            "title": "Other virulence and clinical diagnosis",
+            "sources": [
+              "L1 14–15"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "B02",
@@ -283,9 +360,13 @@
     {
       "date": "2026-12-08",
       "event": "Created a private Watch Atlas review resource from the nine project supports: 80 thematic panoramas, 14 optional visual-recognition panoramas, and source index. Course materials not uploaded to public repo. No new assessment or mastery inferred; study progression unchanged."
+    },
+    {
+      "date": "2026-12-08",
+      "event": "Prepared nine voice-readable B01 sheets with source mapping, recall and next-block prompt. Existing score 7.5/8 preserved; no new assessment."
     }
   ],
-  "next_action": "B01.01/B01.04 biochemical tests, E. coli morphology, antigens and media; independent recall then ExPEC B01.02.",
+  "next_action": "Collect independent recall for B01.F02–F09 and targeted B01.F01 nomenclature; then B02 Salmonella. Learner may proceed with explicitly deferred gaps. No new scores inferred.",
   "plan": {
     "date": "2026-12-08",
     "teaching_minutes": {
@@ -370,5 +451,6 @@
       "owner": "B06",
       "reuse": []
     }
-  ]
+  ],
+  "study_workflow": "voice-first complete-block sheets with parallel written active recall"
 }

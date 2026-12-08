@@ -3,46 +3,44 @@
   "subject": "Microbiology",
   "mode": "exam_cram",
   "exam_date": "2026-12-10",
-  "inventory_status": "partial; expected five lectures and approximately five classes; no current project files visible, recovered library sources",
+  "inventory_status": "All nine project PDFs identified (156 pages); text reviewed and selected visuals checked; complete page-image verification continues during teaching. Original numbering inconsistent; exam scope beyond these files unconfirmed.",
   "sources": {
     "L1": {
       "title": "Lecture 1 Enterobacterales and Escherichia coli",
       "pages": 15
     },
+    "L2": {
+      "title": "Lecture 2 Yersinia and Salmonella",
+      "pages": 14
+    },
+    "L4": {
+      "title": "Lecture Streptococcus, Enterococcus (Bacteriology IV)",
+      "pages": 14
+    },
+    "S": {
+      "title": "Staphylococcus - Class 3 + Lecture 3",
+      "pages": 27
+    },
+    "L6": {
+      "title": "Clostridum 2026 (Bacteriology VI)",
+      "pages": 29
+    },
     "C1": {
       "title": "Class 1 Escherichia coli, Salmonella",
       "pages": 6
     },
-    "C1slides": {
-      "title": "Escherichia, Salmonella",
-      "pages": 27
-    },
     "K": {
-      "title": "Klebsiella, Enterobacter, Proteus, Yersinia",
-      "pages": 32,
-      "number": "unverified"
-    },
-    "C2": {
-      "title": "Class 2 Streptococcus, Enterococcus",
-      "pages": 11
-    },
-    "C2slides": {
-      "title": "STREPTOCOCCUS ENTEROCOCCUS 2026",
-      "pages": 29
+      "title": "Class 2 Klebsiella, Proteus, Enterobacter, Yersinia",
+      "pages": 10
     },
     "C2alt": {
       "title": "CLASS 2 Bacteriology Streptococcus",
       "pages": 18,
-      "coverage": "text extraction incomplete; visual review pending"
+      "coverage": "image-based; all 18 page images available and reviewed"
     },
-    "L4": {
-      "title": "Bacteriology IV Streptococcus Enterococcus",
-      "pages": 22
-    },
-    "S": {
-      "title": "Staphylococcus 2026",
-      "pages": 46,
-      "number": "unverified"
+    "C6": {
+      "title": "Clostridium and Clostridioides (practical)",
+      "pages": 23
     }
   },
   "status_definitions": {
@@ -59,7 +57,8 @@
       "sources": [
         "L1 1–15",
         "C1 1,3–6",
-        "C1slides 2–3,9–10,14–27"
+        "K 4–9 (shared tests)",
+        "C2alt 17–18 (Gram stain)"
       ],
       "topics": [
         {
@@ -88,60 +87,173 @@
       "id": "B02",
       "title": "Salmonella",
       "sources": [
-        "C1 1–6",
-        "C1slides 4–27"
+        "L2 7–12",
+        "C1 1–6"
       ],
       "depends_on": [
         "B01"
       ],
-      "status": "unstudied"
+      "status": "unstudied",
+      "topics": [
+        {
+          "id": "B02.01",
+          "objective": "Species/subspecies, serotypes, host adaptation, clinical forms, animal disease",
+          "status": "unstudied"
+        },
+        {
+          "id": "B02.02",
+          "objective": "Virulence, SPI, invasion and intracellular survival",
+          "status": "unstudied"
+        },
+        {
+          "id": "B02.03",
+          "objective": "Diagnostic concepts, serotyping, culture media and comparative TSI/XLD/BGA readings",
+          "status": "unstudied"
+        }
+      ]
     },
     {
       "id": "B03",
       "title": "Klebsiella, Enterobacter, Proteus, Yersinia",
       "sources": [
-        "K 1–32"
+        "L2 1–6,13–14",
+        "K 1–10"
       ],
       "depends_on": [
         "B01",
         "B02"
       ],
-      "status": "unstudied"
+      "status": "unstudied",
+      "topics": [
+        {
+          "id": "B03.01",
+          "objective": "Klebsiella, Proteus, Enterobacter, Citrobacter: species, host disease, biochemical and colony profiles, resistance",
+          "status": "unstudied"
+        },
+        {
+          "id": "B03.02",
+          "objective": "Yersinia species, ecology, epidemiology, clinical forms, biotypes, serotypes, virulence and clinical diagnostic recognition",
+          "status": "unstudied"
+        },
+        {
+          "id": "B03.03",
+          "objective": "Comparative biochemical tests, media and colony recognition, interpretive differences and exceptions",
+          "status": "unstudied"
+        }
+      ]
     },
     {
       "id": "B04",
       "title": "Streptococcus and Enterococcus",
       "sources": [
-        "L4 1–22",
-        "C2 1–11",
-        "C2slides 1–29",
-        "C2alt 1–18"
+        "L4 1–14",
+        "C2alt 1–18",
+        "S 1,9,13 (shared cocci tests)"
       ],
-      "status": "unstudied"
+      "status": "unstudied",
+      "topics": [
+        {
+          "id": "B04.01",
+          "objective": "Cocci differentiation, taxonomy, hemolysis, Lancefield, Sherman and phylogeny; host disease table",
+          "status": "unstudied"
+        },
+        {
+          "id": "B04.02",
+          "objective": "Streptococcal virulence, culture media and species differential tests",
+          "status": "unstudied"
+        },
+        {
+          "id": "B04.03",
+          "objective": "Enterococcus species, host disease, physiology, culture and PYR/BEA/STREPTOtest, virulence, VRE and HLAR",
+          "status": "unstudied"
+        }
+      ]
     },
     {
       "id": "B05",
       "title": "Staphylococcus",
       "sources": [
-        "S 1–46"
+        "S 1–27"
       ],
       "depends_on": [
         "B04"
       ],
-      "status": "unstudied"
+      "status": "unstudied",
+      "topics": [
+        {
+          "id": "B05.01",
+          "objective": "Species and SIG, Mammaliicoccus, CoP/CoN, host associations, SCV",
+          "status": "unstudied"
+        },
+        {
+          "id": "B05.02",
+          "objective": "Culture, double hemolysis, Chapman, Baird-Parker, coagulase and latex interpretation",
+          "status": "unstudied"
+        },
+        {
+          "id": "B05.03",
+          "objective": "Virulence factors, toxins, food poisoning and TSS, antimicrobial resistance including MRSA/MRSP",
+          "status": "unstudied"
+        }
+      ]
+    },
+    {
+      "id": "B06",
+      "title": "Clostridium and Clostridioides",
+      "sources": [
+        "L6 1–29",
+        "C6 1–23"
+      ],
+      "depends_on": [
+        "B01",
+        "B04",
+        "B05"
+      ],
+      "status": "unstudied",
+      "topics": [
+        {
+          "id": "B06.01",
+          "objective": "Obligate anaerobes, endospores, classification and distinction between toxic infection and intoxication",
+          "status": "unstudied"
+        },
+        {
+          "id": "B06.02",
+          "objective": "Neurotoxigenic disease: botulism and tetanus, clinical mechanisms and diagnostic principles",
+          "status": "unstudied"
+        },
+        {
+          "id": "B06.03",
+          "objective": "Histotoxic species, host-disease-toxin links, endogenous/exogenous infection",
+          "status": "unstudied"
+        },
+        {
+          "id": "B06.04",
+          "objective": "Enterotoxic disease: C. perfringens toxinotypes, C. difficile, C. colinum, C. spiroforme, C. piliforme",
+          "status": "unstudied"
+        },
+        {
+          "id": "B06.05",
+          "objective": "Practical species differentiation, anaerobic media, spore stain, hemolysis and test recognition; C. sporogenes",
+          "status": "unstudied"
+        }
+      ]
     }
   ],
   "gaps": [
-    "Missing confirmed full lecture/class inventory; do not infer missing titles",
-    "Some source images and alternate Class 2 not yet fully reviewed",
-    "Salmonella lecture and other lecture/class numbering not verified",
-    "MacConkey neutral red is an indicator, not inhibitor; Class 1 handout wording inconsistent"
+    "No separate Lecture V among nine files; confirm scope if additional materials supplied",
+    "Original numbering: two Class 2 titles; Bacteriology VI clostridia",
+    "Source discrepancies to address when taught: MacConkey neutral red role (C1 vs K); VP acetone wording (K); C. tetani and C. perfringens spore placement (L6 vs C6); Gram stain Lugol timing (S vs C2alt); Streptococcus suis Lancefield and bacitracin cutoff (L4 vs C2alt).",
+    "Complete page-image audit for all sources is pending; verify relevant images/tables before each microblock."
   ],
   "history": [
     {
       "date": "2026-12-08",
       "event": "Initialized provisional inventory and integrated exam-cram curriculum; no recall assessment yet."
+    },
+    {
+      "date": "2026-12-08",
+      "event": "Reconciled previous provisional inventory with nine original project PDFs. Added lecture 2, combined Staphylococcus file, clostridia theory and practice, corrected source page ranges; retained existing block IDs and unassessed status."
     }
   ],
-  "next_action": "B01.01 first learning and independent recall"
+  "next_action": "B01.01 first independent recall; no score received"
 }

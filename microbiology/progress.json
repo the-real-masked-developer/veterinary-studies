@@ -80,6 +80,13 @@
               "score": 7.5,
               "max_score": 8,
               "summary": "Seven correct: family count and assignment, morphology/Gram/glucose/oxidase, lactose-positive genera, MacConkey acidification, fecal indicator, mobile genetic elements. Q3 partial: genus correct, species epithet missing (Klebsiella aerogenes). Neutral red exact name reinforced. Biochemical and antigen details not yet assessed."
+            },
+            {
+              "date": "2026-12-08",
+              "assessment": "B01.F02 oral adapted recall",
+              "score": 5,
+              "max_score": 6,
+              "summary": "Correct peritrichous flagella, 37 C, 12–24 h, O/H/F/K localization, F adhesion. Failed exact O157:H7 example. Mnemonic Outer/Hélice/Fixation/Kevlar used successfully in immediate recall. Colony size, S/R/M morphology, serogroup function and former F4/F5 names not independently assessed; defer gaps to cumulative recall."
             }
           ],
           "next_review": "2026-12-08"
@@ -118,7 +125,9 @@
             "sources": [
               "L1 5–6",
               "C1 1,3"
-            ]
+            ],
+            "assessment": "Oral recall 2026-12-08: 5/6 spoken prompts correct; serotype example not recalled independently. Original sheet questions not all asked.",
+            "status": "fragile"
           },
           {
             "id": "B01.F03",
@@ -364,9 +373,13 @@
     {
       "date": "2026-12-08",
       "event": "Prepared nine voice-readable B01 sheets with source mapping, recall and next-block prompt. Existing score 7.5/8 preserved; no new assessment."
+    },
+    {
+      "date": "2026-12-08",
+      "event": "B01.F02 oral recall 5/6 adapted prompts; learner elected to proceed to F03, with remaining gaps deferred."
     }
   ],
-  "next_action": "Collect independent recall for B01.F02–F09 and targeted B01.F01 nomenclature; then B02 Salmonella. Learner may proceed with explicitly deferred gaps. No new scores inferred.",
+  "next_action": "B01.F03 biochemical identification oral teaching and one-at-a-time English recall; then F04–F09. Revisit F02 gaps and F01 nomenclature in cumulative recall.",
   "plan": {
     "date": "2026-12-08",
     "teaching_minutes": {

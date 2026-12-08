@@ -94,6 +94,11 @@
               "score": 6,
               "max_score": 9,
               "summary": "Voice session announced 6/9; no standardized scoring, first IMViC response partially transcribed. Correct MR acidification, VP negative and later acetoin recall, citrate sole carbon and negative, Kovac reagent and ring (red supplied), catalase H2O2 breakdown and oxidative-stress purpose, urease pink, glucose/lactose and H2S negative. Oxidase incorrectly positive then corrected. Indole mechanism initially prompted. Revisit full IMViC, VP reagents, MR/VP/citrate positive colors, oxidase timing, urease/catalase complete profile and carbohydrate indicator. Learner explicitly prefers causal explanations linked to physiology and exact sheet questions."
+            },
+            {
+              "date": "2026-12-08",
+              "assessment": "B01.F04 adapted oral recall (qualitative)",
+              "summary": "2026-12-08 adapted oral recall: no reliable overall score, despite spoken all-correct feedback. Nutrient agar components partly prompted; MacConkey lactose and neutral red correct, inhibitors supplied; confused metallic sheen on TBX/MacConkey, corrected; TBX enzyme and both selection factors correct; Endo coliform count and blood agar hemolysis correct; Gram reagents correct in order, Lugol duration stated 1 min 50 s instead of 1 min 30 s (Class 1); Gram-negative pink mechanism not tested. Revisit these gaps."
             }
           ],
           "next_review": "2026-12-08"
@@ -156,7 +161,9 @@
               "K 4",
               "C2alt 17–18",
               "S 27"
-            ]
+            ],
+            "status": "fragile",
+            "assessment": "2026-12-08 adapted oral recall: no reliable overall score, despite spoken all-correct feedback. Nutrient agar components partly prompted; MacConkey lactose and neutral red correct, inhibitors supplied; confused metallic sheen on TBX/MacConkey, corrected; TBX enzyme and both selection factors correct; Endo coliform count and blood agar hemolysis correct; Gram reagents correct in order, Lugol duration stated 1 min 50 s instead of 1 min 30 s (Class 1); Gram-negative pink mechanism not tested. Revisit these gaps."
           },
           {
             "id": "B01.F05",
@@ -390,9 +397,13 @@
     {
       "date": "2026-12-08",
       "event": "B01.F03 oral adapted assessment completed; announced 6/9 indicative, gaps retained; learner elected to proceed to F04."
+    },
+    {
+      "date": "2026-12-08",
+      "event": "B01.F04 studied and adapted oral recall completed; qualitative results and gaps recorded; next F05."
     }
   ],
-  "next_action": "B01.F04 culture media and Gram staining; teach mechanisms and use exact prepared sheet recall questions one at a time. Then F05–F09. Revisit F01/F02/F03 deferred gaps in cumulative recall.",
+  "next_action": "B01.F05 ExPEC extraintestinal infections, then F06–F09. Use exact sheet recall questions one at a time. Cumulative recall for remaining F01–F04 gaps.",
   "plan": {
     "date": "2026-12-08",
     "teaching_minutes": {

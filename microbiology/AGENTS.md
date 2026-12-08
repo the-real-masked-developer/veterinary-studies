@@ -1,0 +1,2 @@
+# Microbiology — study protocol
+Follow root AGENTS.md. Exam-cram for 2026-12-10: teach each concept once, merge lecture and practical overlap, preserve unique source details and image recognition. Use French explanations and English terminology/questions; short cycles with independent active recall, targeted corrections, and optional short delayed retrieval rather than full rereading. Track source page ranges, unverified/missing sources, and unresolved contradictions. Never mark mastery without evidence. Source documents stay outside this public repository.

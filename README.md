@@ -7,6 +7,7 @@ Personal veterinary revision workspace, organized by subject. Study notes are or
 | Subject | Study entry point | Progress |
 |---|---|---|
 | Clinical Diagnosis | [Clinical Diagnosis](clinical-diagnosis/README.md) | [Curriculum and assessment history](clinical-diagnosis/progress.json) |
+| Microbiology | [Microbiology](microbiology/README.md) | [Curriculum and assessment history](microbiology/progress.json) |
 
 ## How to resume in a new conversation
 

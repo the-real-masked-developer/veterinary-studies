@@ -87,6 +87,13 @@
               "score": 5,
               "max_score": 6,
               "summary": "Correct peritrichous flagella, 37 C, 12–24 h, O/H/F/K localization, F adhesion. Failed exact O157:H7 example. Mnemonic Outer/Hélice/Fixation/Kevlar used successfully in immediate recall. Colony size, S/R/M morphology, serogroup function and former F4/F5 names not independently assessed; defer gaps to cumulative recall."
+            },
+            {
+              "date": "2026-12-08",
+              "assessment": "B01.F03 adapted oral recall (announced indicative score)",
+              "score": 6,
+              "max_score": 9,
+              "summary": "Voice session announced 6/9; no standardized scoring, first IMViC response partially transcribed. Correct MR acidification, VP negative and later acetoin recall, citrate sole carbon and negative, Kovac reagent and ring (red supplied), catalase H2O2 breakdown and oxidative-stress purpose, urease pink, glucose/lactose and H2S negative. Oxidase incorrectly positive then corrected. Indole mechanism initially prompted. Revisit full IMViC, VP reagents, MR/VP/citrate positive colors, oxidase timing, urease/catalase complete profile and carbohydrate indicator. Learner explicitly prefers causal explanations linked to physiology and exact sheet questions."
             }
           ],
           "next_review": "2026-12-08"
@@ -136,7 +143,9 @@
               "L1 5",
               "C1 1",
               "K 5–9"
-            ]
+            ],
+            "status": "fragile",
+            "assessment": "Oral adapted recall 2026-12-08: 6/9 announced during session; indicative only (spoken questions diverged from sheet and some answers were partial/prompted). Oxidase polarity missed; indole mechanism and acetoin initially needed prompting, acetoin subsequently recalled correctly; citrate correctly explained. Unassessed sheet items deferred."
           },
           {
             "id": "B01.F04",
@@ -377,9 +386,13 @@
     {
       "date": "2026-12-08",
       "event": "B01.F02 oral recall 5/6 adapted prompts; learner elected to proceed to F03, with remaining gaps deferred."
+    },
+    {
+      "date": "2026-12-08",
+      "event": "B01.F03 oral adapted assessment completed; announced 6/9 indicative, gaps retained; learner elected to proceed to F04."
     }
   ],
-  "next_action": "B01.F03 biochemical identification oral teaching and one-at-a-time English recall; then F04–F09. Revisit F02 gaps and F01 nomenclature in cumulative recall.",
+  "next_action": "B01.F04 culture media and Gram staining; teach mechanisms and use exact prepared sheet recall questions one at a time. Then F05–F09. Revisit F01/F02/F03 deferred gaps in cumulative recall.",
   "plan": {
     "date": "2026-12-08",
     "teaching_minutes": {

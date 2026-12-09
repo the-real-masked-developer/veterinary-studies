@@ -230,6 +230,83 @@
           "objective": "Diagnostic concepts, serotyping, culture media and comparative TSI/XLD/BGA readings",
           "status": "unstudied"
         }
+      ],
+      "prepared_sheets": {
+        "status": "prepared_not_assessed",
+        "date": "2026-12-08",
+        "items": [
+          {
+            "id": "B02.F01",
+            "title": "General characteristics and taxonomy",
+            "sources": [
+              "L2 7; C1 1,3"
+            ],
+            "status": "unstudied"
+          },
+          {
+            "id": "B02.F02",
+            "title": "Pathovars and host specificity",
+            "sources": [
+              "L2 8"
+            ],
+            "status": "unstudied"
+          },
+          {
+            "id": "B02.F03",
+            "title": "Virulence factors and antigens",
+            "sources": [
+              "L2 9,11; C1 1–2"
+            ],
+            "status": "unstudied"
+          },
+          {
+            "id": "B02.F04",
+            "title": "Pathogenesis and SPI",
+            "sources": [
+              "L2 9–11"
+            ],
+            "status": "unstudied"
+          },
+          {
+            "id": "B02.F05",
+            "title": "Animal salmonellosis",
+            "sources": [
+              "L2 12"
+            ],
+            "status": "unstudied"
+          },
+          {
+            "id": "B02.F06",
+            "title": "Laboratory diagnosis and serotyping",
+            "sources": [
+              "C1 1–2"
+            ],
+            "status": "unstudied"
+          },
+          {
+            "id": "B02.F07",
+            "title": "Selective enrichment media",
+            "sources": [
+              "C1 2–4"
+            ],
+            "status": "unstudied"
+          },
+          {
+            "id": "B02.F08",
+            "title": "Differential media and TSI",
+            "sources": [
+              "C1 4–6"
+            ],
+            "status": "unstudied"
+          }
+        ]
+      },
+      "source_discrepancies": [
+        "L2 p7 subspecies counts total 2557; 336 belongs to diarizonae despite misplaced layout; counts historical.",
+        "L2 p9 Vi not exclusive to Dublin; Typhi and Paratyphi C also possible. Arizonae typically monophasic; diarizonae diphasic; individual serovars vary.",
+        "L2 p10 SPI-1 encodes T3SS-1, SPI-2 encodes T3SS-2; SPI-2 is not exclusive to systemic serovars; cell death and SCV biology nuanced.",
+        "L2 p8 broad-host serovars can sometimes cause systemic disease; L2 p12 bovine entries are under swine heading.",
+        "C1 p2 teaching workflow is not a validated operational SOP; MSRV only suitable for motile strains. C1 p3 osmotic selection includes magnesium chloride; C1 p4 TSI iron salt wording needs correction; C1 p5 neutral red is pH indicator, bile salts/crystal violet selective."
       ]
     },
     {
@@ -401,9 +478,13 @@
     {
       "date": "2026-12-08",
       "event": "B01.F04 studied and adapted oral recall completed; qualitative results and gaps recorded; next F05."
+    },
+    {
+      "date": "2026-12-08",
+      "event": "Learner requested B02 before remaining B01 assessments. Prepared B02 F01–F08 from L2 7–12 and C1 1–6 with visual interpretation and source discrepancy flags; no assessment or mastery inferred. B01 history and pending items preserved for cumulative recall."
     }
   ],
-  "next_action": "B01.F05 ExPEC extraintestinal infections, then F06–F09. Use exact sheet recall questions one at a time. Cumulative recall for remaining F01–F04 gaps.",
+  "next_action": "B02 voice-first prepared sheets F01–F08, independent recall pending. B01 F05–F09 and unresolved F01–F04 items deferred to cumulative evaluation by learner request; retain validated current_block B01 until evidence. B03 may follow in exam-cram with deferred gaps.",
   "plan": {
     "date": "2026-12-08",
     "teaching_minutes": {

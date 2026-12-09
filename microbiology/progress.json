@@ -453,6 +453,113 @@
           "objective": "Enterococcus species, host disease, physiology, culture and PYR/BEA/STREPTOtest, virulence, VRE and HLAR",
           "status": "unstudied"
         }
+      ],
+      "prepared_sheets": {
+        "status": "prepared_not_assessed",
+        "date": "2026-12-09",
+        "items": [
+          {
+            "id": "B04.F01",
+            "title": "General characteristics and cocci differentiation",
+            "sources": [
+              "L4 1–2,7",
+              "C2alt 1,4,17–18",
+              "S 1,9,13"
+            ],
+            "status": "unstudied"
+          },
+          {
+            "id": "B04.F02",
+            "title": "Classification and Lancefield groups",
+            "sources": [
+              "L4 2–5",
+              "C2alt 1–3"
+            ],
+            "status": "unstudied"
+          },
+          {
+            "id": "B04.F03",
+            "title": "Species, hosts and diseases",
+            "sources": [
+              "L4 4–5"
+            ],
+            "status": "unstudied"
+          },
+          {
+            "id": "B04.F04",
+            "title": "Virulence factors and pathogenesis",
+            "sources": [
+              "L4 6"
+            ],
+            "status": "unstudied"
+          },
+          {
+            "id": "B04.F05",
+            "title": "Culture media and hemolysis",
+            "sources": [
+              "L4 7",
+              "C2alt 4–8",
+              "S 9"
+            ],
+            "status": "unstudied"
+          },
+          {
+            "id": "B04.F06",
+            "title": "CAMP and hippurate hydrolysis",
+            "sources": [
+              "L4 8–9",
+              "C2alt 9–10"
+            ],
+            "status": "unstudied"
+          },
+          {
+            "id": "B04.F07",
+            "title": "Bacitracin, co-trimoxazole, optochin and bile",
+            "sources": [
+              "L4 8–10",
+              "C2alt 10–12"
+            ],
+            "status": "unstudied"
+          },
+          {
+            "id": "B04.F08",
+            "title": "Enterococcus characteristics and diseases",
+            "sources": [
+              "L4 11–13",
+              "C2alt 13"
+            ],
+            "status": "unstudied"
+          },
+          {
+            "id": "B04.F09",
+            "title": "Enterococcus media and diagnostic tests",
+            "sources": [
+              "L4 7,11–13",
+              "C2alt 5–6,8,14–17"
+            ],
+            "status": "unstudied"
+          },
+          {
+            "id": "B04.F10",
+            "title": "Enterococcus virulence and antimicrobial resistance",
+            "sources": [
+              "L4 13–14"
+            ],
+            "status": "unstudied"
+          }
+        ]
+      },
+      "source_discrepancies": [
+        "L4 p2 no hemolysis mistyped beta; gamma is no hemolysis. L4 capsule generalized vs C2alt p4 may produce capsule.",
+        "L4 p5 S. suis group D vs C2alt p3 R/S: historical R/S subgroups related to D; serogroup not definitive. L4 p5 S. uberis alpha vs C2alt p7 no/weak alpha.",
+        "L4 p8 bacitracin >10 mm vs C2alt p11 >=15 mm; course-specific thresholds, presumptive only. CAMP strain ATCC 5923 likely typo for 25923; incubation >24 h can give false positive.",
+        "L4 p6 M protein is surface antiphagocytic adhesin, not cytolysin; not all SPEs superantigens. L4/C2alt viridans grouping broad and hemolysis variable.",
+        "L4 p13 Asp likely Esp; L4 p11 9.5 vs detailed pH 4.5–9.6. L4 p14 HLAR 500–2000 µg/mL course values; drug/method dependent; beta-lactam resistance not universal.",
+        "C2alt p5 esculin iron complex usually ferric (Fe3+) rather than Fe2+; C2alt p15 BEA formulation and 1–4 h reading are course-specific. Bile esculin positivity not unique to enterococci."
+      ],
+      "deferred_recall": [
+        "Preserve B01–B03 existing deferred recall and all prior evidence; cumulative evaluation only, no reset.",
+        "B04 F01–F10 unanswered; targeted within-block recall: catalase polarity, Lugol 90 s, hemolysis, chromogenic colours, bile/esculin vs salt tolerance. No independent score."
       ]
     },
     {
@@ -591,9 +698,13 @@
     {
       "date": "2026-12-09",
       "event": "Rebuilt private English Species Atlas in a three-panel panorama format: 151 pages, larger species names, explicit directional subtitles, adaptive text sizing, 0 clickable links. Reused course-based notes with targeted original-source checks and explicit missing species-level results. Layout bounds and text overlaps checked; not a certified line-by-line visual audit. No assessment or mastery inferred; no course materials published."
+    },
+    {
+      "date": "2026-12-09",
+      "event": "Prepared B04 F01–F10 from L4 1–14, C2alt 1–18 and shared S 1,9,13 with source visual recognition, labeled discrepancies and unanswered English recall. All prior assessment evidence preserved, no B04 independent assessment or mastery inferred; B01–B03 gaps deferred to cumulative evaluation."
     }
   ],
-  "next_action": "B03 F01–F08 prepared, independent recall pending; B04 may follow in exam-cram with B01–B03 gaps deferred to cumulative assessment. Validated current_block unchanged until evidence.",
+  "next_action": "B04 F01–F10 prepared, independent recall pending; B05 may follow in exam-cram with B01–B04 unassessed items and earlier gaps retained for cumulative assessment. Validated current_block unchanged until evidence.",
   "plan": {
     "date": "2026-12-08",
     "teaching_minutes": {

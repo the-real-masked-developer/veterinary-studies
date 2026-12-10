@@ -729,6 +729,134 @@
           "objective": "Practical species differentiation, anaerobic media, spore stain, hemolysis and test recognition; C. sporogenes",
           "status": "unstudied"
         }
+      ],
+      "prepared_sheets": {
+        "status": "prepared_not_assessed",
+        "date": "2026-12-10",
+        "items": [
+          {
+            "id": "B06.F01",
+            "title": "General characteristics & endospores",
+            "sources": [
+              "L6 1–4,23,27",
+              "C6 1–9,23"
+            ],
+            "status": "unstudied"
+          },
+          {
+            "id": "B06.F02",
+            "title": "Anaerobiosis",
+            "sources": [
+              "L6 4,18–20",
+              "C6 3,12–13,18–21"
+            ],
+            "status": "unstudied"
+          },
+          {
+            "id": "B06.F03",
+            "title": "Classification & toxin-mediated diseases",
+            "sources": [
+              "L6 2–5,16,22"
+            ],
+            "status": "unstudied"
+          },
+          {
+            "id": "B06.F04",
+            "title": "Clostridium botulinum",
+            "sources": [
+              "L6 5–11",
+              "C6 4"
+            ],
+            "status": "unstudied"
+          },
+          {
+            "id": "B06.F05",
+            "title": "Clostridium tetani",
+            "sources": [
+              "L6 5,12–15",
+              "C6 5"
+            ],
+            "status": "unstudied"
+          },
+          {
+            "id": "B06.F06",
+            "title": "Histotoxic Clostridia",
+            "sources": [
+              "L6 16–18",
+              "C6 8,11"
+            ],
+            "status": "unstudied"
+          },
+          {
+            "id": "B06.F07",
+            "title": "C. perfringens identification & toxins",
+            "sources": [
+              "L6 17–24",
+              "C6 7,10–11",
+              "S 10"
+            ],
+            "status": "unstudied"
+          },
+          {
+            "id": "B06.F08",
+            "title": "C. perfringens toxinotypes & diseases",
+            "sources": [
+              "L6 22–26"
+            ],
+            "status": "unstudied"
+          },
+          {
+            "id": "B06.F09",
+            "title": "Clostridioides difficile",
+            "sources": [
+              "L6 27–28",
+              "C6 6,14–17"
+            ],
+            "status": "unstudied"
+          },
+          {
+            "id": "B06.F10",
+            "title": "Other Clostridia",
+            "sources": [
+              "L6 29",
+              "C6 9"
+            ],
+            "status": "unstudied"
+          },
+          {
+            "id": "B06.F11",
+            "title": "Anaerobic culture media",
+            "sources": [
+              "L6 18–20,27",
+              "C6 10–22"
+            ],
+            "status": "unstudied"
+          },
+          {
+            "id": "B06.F12",
+            "title": "Biochemical profiles & diagnostic tests",
+            "sources": [
+              "L6 10–11,15,18,21,26,28–29",
+              "C6 4–9,23"
+            ],
+            "status": "unstudied"
+          }
+        ]
+      },
+      "source_discrepancies": [
+        "L6 p4,15 vs C6 p5: C. tetani terminal drumstick; gelatin hydrolysis positive in C6 and ASM reference, negative in L6.",
+        "L6 p23 vs C6 p7: C. perfringens spore central/subterminal, rarely visible; sporulation not exclusive to gut.",
+        "L6 p6–9: classical BoNT A–G; H is historical designation for mosaic FA; C2 is separate binary toxin; honey risk is infant toxicoinfection, wound botulism is in vivo toxin production; SNARE targets vary by serotype.",
+        "L6 p4 catalase/oxidase negativity is not universal proof of absence of oxidative defense; C6 p3 sodium sulfate wording questionable (standard reducing agents include thioglycollate/cyst(e)ine).",
+        "L6 p17 alpha toxin C. novyi and major C. sordellii toxins are glycosylating toxins, not cholesterol-dependent cytolysins; toxin names not interchangeable.",
+        "L6 p23–25 historical A–E vs modern A–G; B alpha beta epsilon, C alpha beta; CPE type F and NetB type G; type D can affect young animals, neonatal risk nuance; type E association less firmly established.",
+        "L6 p27 CCFA yellow reflects acidification from fructose, not alkalinization; C6 p6 capsule variable vs L6 capsulated; dextrose and glucose synonyms in C6 p18.",
+        "L6 p28 TcdA/TcdB expression varies; CDT not universal; antibiotic susceptibility variable; PCR gene detection does not prove active toxin. L6 p29 coliforme typo for piliforme; C. spiroforme iota-like toxin rather than identical toxin.",
+        "C6 p9 C. sporogenes generally nonpathogenic but rare opportunistic infections possible."
+      ],
+      "deferred_recall": [
+        "All B01–B05 deferred items and scores preserved unchanged for cumulative assessment.",
+        "B06.F01–F12 unanswered; prioritize spore location, oxygen physiology, neurotoxin mechanism, double hemolysis, Nagler/reverse CAMP, species–host–toxin–disease, toxinotyping, media and diagnosis. No independent score."
       ]
     }
   ],
@@ -806,9 +934,13 @@
     {
       "date": "2026-12-10",
       "event": "Prepared B05 F01–F10 from S 1–27 with source-based visual recognition, labeled scientific discrepancies and independent unanswered English recall. All prior assessment evidence and cumulative recall preserved; no B05 assessment or mastery inferred."
+    },
+    {
+      "date": "2026-12-10",
+      "event": "Prepared B06 F01–F12 from L6 1–29 and C6 1–23 with relevant page visuals, source discrepancies, external scientific clarifications and unanswered English recall. All prior evidence and deferred retrieval preserved. No B06 mastery inferred."
     }
   ],
-  "next_action": "B05 F01–F10 prepared, independent recall pending. B06 may follow in exam-cram with B01–B05 unassessed items and prior gaps retained for cumulative evaluation. Validated current_block unchanged until evidence.",
+  "next_action": "All six blocks' sheets prepared. Start cumulative independent evaluation B01–B06, prioritize recorded deferred items and source-image/test recognition; do not infer mastery or change validated current_block without evidence.",
   "plan": {
     "date": "2026-12-08",
     "teaching_minutes": {

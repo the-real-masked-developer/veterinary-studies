@@ -1052,5 +1052,15 @@
       "Course conflict: S. suis Lancefield D in L4 p5 versus R/S in C2alt p3; retain both as course-specific"
     ],
     "assessment": "Strategy only; no new learner mastery or score recorded."
+  },
+  "revision_atlas": {
+    "date": "2026-12-10",
+    "status": "prepared_not_assessed",
+    "compact_panoramas": 25,
+    "detail_annex_panoramas": 94,
+    "source_documents": 9,
+    "source_content_pages": 156,
+    "coverage_status": "Candidate extraction and mapping verified; independent scientific exhaustiveness not certified.",
+    "assessment_status": "No learning or mastery inferred from artifact preparation."
   }
 }

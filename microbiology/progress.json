@@ -946,6 +946,10 @@
     {
       "date": "2026-12-10",
       "event": "Prepared cumulative B01–B06 diagnostic revision: sample selection, media interpretation, biochemical tests and confirmation workflows; course-specific discrepancies flagged. No independent assessment or mastery inferred."
+    },
+    {
+      "date": "2026-12-10",
+      "event": "Mock exam 1: completed 20 single-best-answer questions; 17/20 (85%). Incorrect Q4 tellurite reduction on Baird-Parker vs esculin hydrolysis; Q8 Edwards/Columbia vs Chapman/Baird-Parker; Q11 CAMP test identifies S. agalactiae, not S. pyogenes. Extra IMViC interpretation recall correct (unscored). Open questions 21–26 pending; retest three errors after exam. Immediate recognition only, no durable mastery inferred."
     }
   ],
   "next_action": "All six blocks' sheets prepared. Start cumulative independent evaluation B01–B06, prioritize recorded deferred items and source-image/test recognition; do not infer mastery or change validated current_block without evidence.",

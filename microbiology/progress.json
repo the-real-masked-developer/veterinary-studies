@@ -1090,5 +1090,21 @@
     "source_content_pages": 156,
     "coverage_status": "Candidate extraction and mapping verified; independent scientific exhaustiveness not certified.",
     "assessment_status": "No learning or mastery inferred from artifact preparation."
-  }
+  },
+  "review_history": [
+    {
+      "date": "2026-12-10",
+      "type": "exam_question_review",
+      "status": "correction_only_not_assessed",
+      "topics": [
+        "MacConkey lactose interpretation",
+        "Free coagulase species and tube test",
+        "S. uberis capsule expression (oxygen-specific wording uncertain)",
+        "Selective media concepts",
+        "S. agalactiae enriched media and diagnostic profile",
+        "Botulinum toxin diagnostic principles"
+      ],
+      "note": "No independent responses attributable to learner; no score or mastery change."
+    }
+  ]
 }

@@ -790,5 +790,31 @@
       "reuse": []
     }
   ],
-  "study_workflow": "voice-first complete-block sheets with parallel written active recall"
+  "study_workflow": "voice-first complete-block sheets with parallel written active recall",
+  "exam_audit": {
+    "date": "2026-12-10",
+    "basis": "26 available questions from two incomplete reconstructed past papers; non-official correction; 9 course PDFs (156 content pages).",
+    "counts": {
+      "total": 26,
+      "closed": 20,
+      "open": 6,
+      "diagnostic_media_tests_antigens": 14,
+      "clinical_pathogenicity_hosts_transmission": 8,
+      "general_features": 3,
+      "nomenclature": 1,
+      "open_diagnostic": 5
+    },
+    "priority": [
+      "Cross-genus identification: media, visual readouts, test principles and differential profiles",
+      "Six open-question templates: ETEC/EPEC, Salmonella serotyping and diagnostic sequence, E. coli biochemical tests, staphylococcal selective medium and clumping factor",
+      "Species-host-disease associations; general characteristics and exceptions",
+      "Transfer templates to Streptococcus/Enterococcus and other Enterobacterales not individually sampled; Clostridia diagnostic recognition and toxin-disease associations"
+    ],
+    "limitations": [
+      "Incomplete papers, unknown mark weighting; frequencies not predictions",
+      "Several ambiguous reconstructed answers; do not memorize option letters",
+      "Course conflict: S. suis Lancefield D in L4 p5 versus R/S in C2alt p3; retain both as course-specific"
+    ],
+    "assessment": "Strategy only; no new learner mastery or score recorded."
+  }
 }

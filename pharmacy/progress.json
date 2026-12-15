@@ -349,7 +349,7 @@
       "block": "B01",
       "class": "Solid",
       "sources": "P2/S3-5",
-      "status": "non_etudie",
+      "status": "etudie",
       "evidence": [
         {
           "date": "2026-12-15",
@@ -364,10 +364,26 @@
           "remaining": [
             "multiplicata and divisa prescriptions"
           ]
+        },
+        {
+          "date": "2026-12-15",
+          "type": "annale",
+          "id": 15,
+          "result": "correct",
+          "topic": "effervescent powders"
+        },
+        {
+          "date": "2026-12-15",
+          "type": "instruction_presented",
+          "topics": [
+            "multiplicata",
+            "divisa"
+          ],
+          "assessment": "pending"
         }
       ],
       "errors": [],
-      "next_review": null
+      "next_review": "B01 end / later block"
     },
     {
       "id": "3.1",
@@ -846,12 +862,14 @@
       10,
       13,
       49,
-      50
+      50,
+      15
     ],
     "correct": [
       10,
       13,
-      49
+      49,
+      15
     ],
     "incorrect": [],
     "documentary_flags": [
@@ -1746,6 +1764,24 @@
       "block": "B01",
       "unit": "2.5",
       "remaining": "prescriptions and validation"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-15",
+      "block": "B01",
+      "annale": 15,
+      "result": "correct",
+      "unit": "2.5"
+    },
+    {
+      "event": "instruction_presented",
+      "date": "2026-12-15",
+      "block": "B01",
+      "units": [
+        "2.5"
+      ],
+      "assessment": "pending",
+      "next": "annale 20 then targeted cumulative validation"
     }
   ],
   "reference_file": "Pharmacy_coll4_Referentiel_maitre.md"

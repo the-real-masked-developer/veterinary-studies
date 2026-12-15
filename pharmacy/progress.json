@@ -9,7 +9,7 @@
     "L": "Liquid class"
   },
   "current_block": "B01",
-  "awaiting_authorization": true,
+  "awaiting_authorization": false,
   "blocks": [
     {
       "id": "B01",
@@ -202,8 +202,14 @@
       "block": "B01",
       "class": "Solid",
       "sources": "P1/S1",
-      "status": "non_etudie",
-      "evidence": [],
+      "status": "etudie",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "instruction_presented",
+          "assessment": false
+        }
+      ],
       "errors": [],
       "next_review": null
     },
@@ -212,8 +218,14 @@
       "block": "B01",
       "class": "Solid",
       "sources": "P1/S1",
-      "status": "non_etudie",
-      "evidence": [],
+      "status": "etudie",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "instruction_presented",
+          "assessment": false
+        }
+      ],
       "errors": [],
       "next_review": null
     },
@@ -222,8 +234,14 @@
       "block": "B01",
       "class": "Solid",
       "sources": "P1/S1-2",
-      "status": "non_etudie",
-      "evidence": [],
+      "status": "etudie",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "instruction_presented",
+          "assessment": false
+        }
+      ],
       "errors": [],
       "next_review": null
     },
@@ -232,8 +250,14 @@
       "block": "B01",
       "class": "Solid",
       "sources": "P1/S1-3",
-      "status": "non_etudie",
-      "evidence": [],
+      "status": "etudie",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "instruction_presented",
+          "assessment": false
+        }
+      ],
       "errors": [],
       "next_review": null
     },
@@ -242,8 +266,14 @@
       "block": "B01",
       "class": "Solid",
       "sources": "P2/S1",
-      "status": "non_etudie",
-      "evidence": [],
+      "status": "etudie",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "instruction_presented",
+          "assessment": false
+        }
+      ],
       "errors": [],
       "next_review": null
     },
@@ -1570,6 +1600,20 @@
       "extensions": 11,
       "annales_mapped": 57,
       "reason": "Align finer private reference with public state before any assessment; preserve prior audit and flags"
+    },
+    {
+      "event": "instruction_presented",
+      "date": "2026-12-15",
+      "block": "B01",
+      "units": [
+        "1.1",
+        "1.2",
+        "2.1",
+        "2.2",
+        "2.3"
+      ],
+      "assessment": "pending",
+      "next": "B01 shelf-life recall then powder classification"
     }
   ],
   "reference_file": "Pharmacy_coll4_Referentiel_maitre.md"

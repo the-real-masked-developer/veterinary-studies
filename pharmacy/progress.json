@@ -224,10 +224,17 @@
           "date": "2026-12-15",
           "type": "instruction_presented",
           "assessment": false
+        },
+        {
+          "date": "2026-12-15",
+          "type": "unseen_qcu",
+          "id": "B01-U01",
+          "result": "correct",
+          "topic": "shelf life ready-made product"
         }
       ],
       "errors": [],
-      "next_review": null
+      "next_review": "B01 end / later block"
     },
     {
       "id": "2.1",
@@ -818,8 +825,8 @@
     ]
   },
   "unseen": {
-    "attempted": 0,
-    "correct": 0
+    "attempted": 1,
+    "correct": 1
   },
   "mock": {
     "attempted": 0,
@@ -1614,6 +1621,14 @@
       ],
       "assessment": "pending",
       "next": "B01 shelf-life recall then powder classification"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-15",
+      "block": "B01",
+      "id": "B01-U01",
+      "result": "correct",
+      "unit": "1.2"
     }
   ],
   "reference_file": "Pharmacy_coll4_Referentiel_maitre.md"

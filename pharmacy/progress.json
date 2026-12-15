@@ -263,10 +263,16 @@
           "date": "2026-12-15",
           "type": "instruction_presented",
           "assessment": false
+        },
+        {
+          "date": "2026-12-15",
+          "type": "annale",
+          "id": 10,
+          "result": "correct"
         }
       ],
       "errors": [],
-      "next_review": null
+      "next_review": "B01 end / later block"
     },
     {
       "id": "2.3",
@@ -289,8 +295,14 @@
       "block": "B01",
       "class": "Solid",
       "sources": "P2/S2-3",
-      "status": "non_etudie",
-      "evidence": [],
+      "status": "etudie",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "instruction_presented",
+          "assessment": false
+        }
+      ],
       "errors": [],
       "next_review": null
     },
@@ -299,8 +311,14 @@
       "block": "B01",
       "class": "Solid",
       "sources": "S2–3",
-      "status": "non_etudie",
-      "evidence": [],
+      "status": "etudie",
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "instruction_presented",
+          "assessment": false
+        }
+      ],
       "errors": [],
       "next_review": null
     },
@@ -787,8 +805,12 @@
   ],
   "annales": {
     "total": 57,
-    "attempted": [],
-    "correct": [],
+    "attempted": [
+      10
+    ],
+    "correct": [
+      10
+    ],
     "incorrect": [],
     "documentary_flags": [
       6,
@@ -1629,6 +1651,25 @@
       "id": "B01-U01",
       "result": "correct",
       "unit": "1.2"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-15",
+      "block": "B01",
+      "annale": 10,
+      "result": "correct",
+      "unit": "2.2"
+    },
+    {
+      "event": "instruction_presented",
+      "date": "2026-12-15",
+      "block": "B01",
+      "units": [
+        "2.4",
+        "2.X"
+      ],
+      "assessment": "pending",
+      "next": "annale 13 then prescription powders and divided/bulk powders"
     }
   ],
   "reference_file": "Pharmacy_coll4_Referentiel_maitre.md"

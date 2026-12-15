@@ -387,10 +387,17 @@
           "id": 20,
           "result": "correct",
           "topic": "bulk powder overdose risk"
+        },
+        {
+          "date": "2026-12-15",
+          "type": "unseen_qcu",
+          "id": "B01-U02",
+          "result": "correct",
+          "topic": "multiplicata total mass"
         }
       ],
       "errors": [],
-      "next_review": "B01 end / later block"
+      "next_review": "later block / cumulative recall"
     },
     {
       "id": "3.1",
@@ -919,8 +926,8 @@
     ]
   },
   "unseen": {
-    "attempted": 1,
-    "correct": 1
+    "attempted": 2,
+    "correct": 2
   },
   "mock": {
     "attempted": 0,
@@ -1797,6 +1804,14 @@
       "date": "2026-12-15",
       "block": "B01",
       "annale": 20,
+      "result": "correct",
+      "unit": "2.5"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-15",
+      "block": "B01",
+      "id": "B01-U02",
       "result": "correct",
       "unit": "2.5"
     }

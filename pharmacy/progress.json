@@ -331,6 +331,14 @@
           "id": 49,
           "result": "correct",
           "topic": "prescription powders"
+        },
+        {
+          "date": "2026-12-15",
+          "type": "annale",
+          "id": 50,
+          "response": "C",
+          "result": "non_evaluable",
+          "reason": "Specific dual function of potato starch in powders not established in sources"
         }
       ],
       "errors": [],
@@ -342,7 +350,22 @@
       "class": "Solid",
       "sources": "P2/S3-5",
       "status": "non_etudie",
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-15",
+          "type": "partial_instruction_presented",
+          "topics": [
+            "divided and bulk powders",
+            "packaging",
+            "minimum mass",
+            "hygroscopic substances",
+            "effervescent and solution powders"
+          ],
+          "remaining": [
+            "multiplicata and divisa prescriptions"
+          ]
+        }
+      ],
       "errors": [],
       "next_review": null
     },
@@ -822,7 +845,8 @@
     "attempted": [
       10,
       13,
-      49
+      49,
+      50
     ],
     "correct": [
       10,
@@ -862,6 +886,9 @@
       48,
       50,
       54
+    ],
+    "non_evaluable": [
+      50
     ]
   },
   "unseen": {
@@ -1704,6 +1731,21 @@
       "annale": 49,
       "result": "correct",
       "unit": "2.X"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-15",
+      "block": "B01",
+      "annale": 50,
+      "result": "non_evaluable",
+      "unit": "2.X"
+    },
+    {
+      "event": "partial_instruction_presented",
+      "date": "2026-12-15",
+      "block": "B01",
+      "unit": "2.5",
+      "remaining": "prescriptions and validation"
     }
   ],
   "reference_file": "Pharmacy_coll4_Referentiel_maitre.md"

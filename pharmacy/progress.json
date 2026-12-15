@@ -301,10 +301,17 @@
           "date": "2026-12-15",
           "type": "instruction_presented",
           "assessment": false
+        },
+        {
+          "date": "2026-12-15",
+          "type": "annale",
+          "id": 13,
+          "result": "correct",
+          "topic": "standardised powders"
         }
       ],
       "errors": [],
-      "next_review": null
+      "next_review": "B01 end / later block"
     },
     {
       "id": "2.X",
@@ -806,10 +813,12 @@
   "annales": {
     "total": 57,
     "attempted": [
-      10
+      10,
+      13
     ],
     "correct": [
-      10
+      10,
+      13
     ],
     "incorrect": [],
     "documentary_flags": [
@@ -1670,6 +1679,14 @@
       ],
       "assessment": "pending",
       "next": "annale 13 then prescription powders and divided/bulk powders"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-15",
+      "block": "B01",
+      "annale": 13,
+      "result": "correct",
+      "unit": "2.4"
     }
   ],
   "reference_file": "Pharmacy_coll4_Referentiel_maitre.md"

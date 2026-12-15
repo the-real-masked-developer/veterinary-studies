@@ -218,7 +218,7 @@
       "block": "B01",
       "class": "Solid",
       "sources": "P1/S1",
-      "status": "etudie",
+      "status": "maitrise",
       "evidence": [
         {
           "date": "2026-12-15",
@@ -231,10 +231,17 @@
           "id": "B01-U01",
           "result": "correct",
           "topic": "shelf life ready-made product"
+        },
+        {
+          "date": "2026-12-15",
+          "type": "unseen_qcu",
+          "id": "B01-U07",
+          "result": "correct",
+          "topic": "shelf life pharmaceutical substances"
         }
       ],
       "errors": [],
-      "next_review": "B01 end / later block"
+      "next_review": "later block / next session"
     },
     {
       "id": "2.1",
@@ -964,8 +971,8 @@
     ]
   },
   "unseen": {
-    "attempted": 6,
-    "correct": 5
+    "attempted": 7,
+    "correct": 6
   },
   "mock": {
     "attempted": 0,
@@ -1884,6 +1891,14 @@
       "id": "B01-U06",
       "result": "correct",
       "unit": "2.4"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-15",
+      "block": "B01",
+      "id": "B01-U07",
+      "result": "correct",
+      "unit": "1.2"
     }
   ],
   "reference_file": "Pharmacy_coll4_Referentiel_maitre.md"

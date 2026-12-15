@@ -332,6 +332,13 @@
           "id": "B01-U03",
           "result": "correct",
           "topic": "standardised powder assay values"
+        },
+        {
+          "date": "2026-12-15",
+          "type": "unseen_qcu",
+          "id": "B01-U06",
+          "result": "correct",
+          "topic": "trituration 1:100 ratio"
         }
       ],
       "errors": [],
@@ -957,8 +964,8 @@
     ]
   },
   "unseen": {
-    "attempted": 5,
-    "correct": 4
+    "attempted": 6,
+    "correct": 5
   },
   "mock": {
     "attempted": 0,
@@ -1869,6 +1876,14 @@
       "id": "B01-U05",
       "result": "incorrect",
       "unit": "2.3"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-15",
+      "block": "B01",
+      "id": "B01-U06",
+      "result": "correct",
+      "unit": "2.4"
     }
   ],
   "reference_file": "Pharmacy_coll4_Referentiel_maitre.md"

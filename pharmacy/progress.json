@@ -401,6 +401,13 @@
           "id": "B01-U02",
           "result": "correct",
           "topic": "multiplicata total mass"
+        },
+        {
+          "date": "2026-12-15",
+          "type": "unseen_qcu",
+          "id": "B01-U04",
+          "result": "correct",
+          "topic": "minimum divided powder mass and preparation requirements"
         }
       ],
       "errors": [],
@@ -933,8 +940,8 @@
     ]
   },
   "unseen": {
-    "attempted": 3,
-    "correct": 3
+    "attempted": 4,
+    "correct": 4
   },
   "mock": {
     "attempted": 0,
@@ -1829,6 +1836,14 @@
       "id": "B01-U03",
       "result": "correct",
       "unit": "2.4"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-15",
+      "block": "B01",
+      "id": "B01-U04",
+      "result": "correct",
+      "unit": "2.5"
     }
   ],
   "reference_file": "Pharmacy_coll4_Referentiel_maitre.md"

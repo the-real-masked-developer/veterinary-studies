@@ -9,6 +9,8 @@ Personal veterinary revision workspace, organized by subject. Study notes are or
 | Clinical Diagnosis | [Clinical Diagnosis](clinical-diagnosis/README.md) | [Curriculum and assessment history](clinical-diagnosis/progress.json) |
 | Microbiology | [Microbiology](microbiology/README.md) | [Curriculum and assessment history](microbiology/progress.json) |
 
+| Pharmacy | [Pharmacy](pharmacy/README.md) | [Curriculum and assessment history](pharmacy/progress.json) |
+
 ## How to resume in a new conversation
 
 Ask the tutor to consult [AGENTS.md](AGENTS.md), then the relevant subject directory's AGENTS.md, README.md and progress.json. It should resume the saved current block, follow the active study mode and retain all unresolved topics. Original project materials remain authoritative.

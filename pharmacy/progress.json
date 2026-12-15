@@ -8,8 +8,8 @@
     "M": "Semi-solid class",
     "L": "Liquid class"
   },
-  "current_block": "B01",
-  "awaiting_authorization": false,
+  "current_block": "B02",
+  "awaiting_authorization": true,
   "blocks": [
     {
       "id": "B01",
@@ -286,7 +286,7 @@
       "block": "B01",
       "class": "Solid",
       "sources": "P2/S1",
-      "status": "fragile",
+      "status": "etudie",
       "evidence": [
         {
           "date": "2026-12-15",
@@ -300,6 +300,14 @@
           "result": "incorrect",
           "response": "D",
           "correct": "B"
+        },
+        {
+          "date": "2026-12-15",
+          "type": "unseen_qcu",
+          "id": "B01-U08",
+          "result": "correct",
+          "topic": "external powder maximum particle size",
+          "retest_of": "B01-U05"
         }
       ],
       "errors": [
@@ -309,10 +317,12 @@
           "topic": "external powder maximum particle size",
           "response": "0.28 mm",
           "expected": "0.16 mm",
-          "resolved": false
+          "resolved": true,
+          "retest": "B01-U08",
+          "durable_validation_pending": true
         }
       ],
-      "next_review": "after two questions, later block, next session"
+      "next_review": "later block / next session"
     },
     {
       "id": "2.4",
@@ -971,8 +981,8 @@
     ]
   },
   "unseen": {
-    "attempted": 7,
-    "correct": 6
+    "attempted": 8,
+    "correct": 7
   },
   "mock": {
     "attempted": 0,
@@ -1899,6 +1909,29 @@
       "id": "B01-U07",
       "result": "correct",
       "unit": "1.2"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-15",
+      "block": "B01",
+      "id": "B01-U08",
+      "result": "correct",
+      "unit": "2.3"
+    },
+    {
+      "event": "block_learning_completed",
+      "date": "2026-12-15",
+      "block": "B01",
+      "units_covered": 8,
+      "annales_attempted": 6,
+      "annales_correct": 5,
+      "annales_non_evaluable": [
+        50
+      ],
+      "unseen_attempted": 8,
+      "unseen_correct": 7,
+      "remaining_validation": "cumulative recall of incompletely tested units; delayed retest of 2.3",
+      "next": "B02"
     }
   ],
   "reference_file": "Pharmacy_coll4_Referentiel_maitre.md"

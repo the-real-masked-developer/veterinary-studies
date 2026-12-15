@@ -308,10 +308,17 @@
           "id": 13,
           "result": "correct",
           "topic": "standardised powders"
+        },
+        {
+          "date": "2026-12-15",
+          "type": "unseen_qcu",
+          "id": "B01-U03",
+          "result": "correct",
+          "topic": "standardised powder assay values"
         }
       ],
       "errors": [],
-      "next_review": "B01 end / later block"
+      "next_review": "later block / cumulative recall"
     },
     {
       "id": "2.X",
@@ -926,8 +933,8 @@
     ]
   },
   "unseen": {
-    "attempted": 2,
-    "correct": 2
+    "attempted": 3,
+    "correct": 3
   },
   "mock": {
     "attempted": 0,
@@ -1814,6 +1821,14 @@
       "id": "B01-U02",
       "result": "correct",
       "unit": "2.5"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-15",
+      "block": "B01",
+      "id": "B01-U03",
+      "result": "correct",
+      "unit": "2.4"
     }
   ],
   "reference_file": "Pharmacy_coll4_Referentiel_maitre.md"

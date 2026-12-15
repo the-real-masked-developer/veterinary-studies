@@ -8,11 +8,11 @@
     "M": "Semi-solid class",
     "L": "Liquid class"
   },
-  "current_block": "B1",
+  "current_block": "B01",
   "awaiting_authorization": true,
   "blocks": [
     {
-      "id": "B1",
+      "id": "B01",
       "class_name": "Solid",
       "units": [
         "1.1",
@@ -21,19 +21,20 @@
         "2.2",
         "2.3",
         "2.4",
+        "2.X",
         "2.5"
       ],
       "annales": [
         10,
         13,
-        49,
-        50,
         15,
-        20
+        20,
+        49,
+        50
       ]
     },
     {
-      "id": "B2",
+      "id": "B02",
       "class_name": "Solid",
       "units": [
         "3.1",
@@ -43,19 +44,21 @@
         "3.5"
       ],
       "annales": [
+        16,
+        17,
         21,
         46,
-        16,
-        47,
-        17
+        47
       ]
     },
     {
-      "id": "B3",
+      "id": "B03",
       "class_name": "Solid",
       "units": [
-        "3.E1",
-        "3.E2"
+        "3.X1",
+        "3.X2",
+        "3.X3",
+        "3.X4"
       ],
       "annales": [
         18,
@@ -67,7 +70,7 @@
       ]
     },
     {
-      "id": "B4",
+      "id": "B04",
       "class_name": "Semi-solid",
       "units": [
         "4.1",
@@ -79,39 +82,39 @@
         "4.7"
       ],
       "annales": [
-        27,
         25,
+        26,
+        27,
         33,
         45,
         48,
-        26,
         52
       ]
     },
     {
-      "id": "B5",
+      "id": "B05",
       "class_name": "Semi-solid",
       "units": [
         "4.8",
+        "4.X1",
         "4.9",
-        "4.E1",
-        "4.E2"
+        "4.X2"
       ],
       "annales": [
+        24,
         28,
         30,
         31,
         32,
-        35,
-        55,
-        56,
         34,
+        35,
         53,
-        24
+        55,
+        56
       ]
     },
     {
-      "id": "B6",
+      "id": "B06",
       "class_name": "Semi-solid",
       "units": [
         "4.10"
@@ -122,7 +125,7 @@
       ]
     },
     {
-      "id": "B7",
+      "id": "B07",
       "class_name": "Liquid",
       "units": [
         "5.1",
@@ -130,40 +133,28 @@
         "5.3",
         "5.4",
         "5.5",
-        "5.E1"
-      ],
-      "annales": [
-        1,
-        2,
-        14,
-        37,
-        7
-      ]
-    },
-    {
-      "id": "B8",
-      "class_name": "Liquid",
-      "units": [
         "6.1",
         "6.2",
         "6.3",
         "6.4",
-        "6.E1",
-        "7.1",
-        "7.2",
-        "7.3"
+        "6.X"
       ],
       "annales": [
-        54,
-        38,
+        1,
+        2,
         3,
-        39
+        37,
+        38,
+        54
       ]
     },
     {
-      "id": "B9",
+      "id": "B08",
       "class_name": "Liquid",
       "units": [
+        "7.1",
+        "7.2",
+        "7.3",
         "8.1",
         "8.2",
         "8.3",
@@ -177,27 +168,30 @@
       ],
       "annales": [
         4,
-        11,
-        41,
-        57,
         5,
-        40
+        11,
+        14,
+        39,
+        40,
+        41,
+        57
       ]
     },
     {
-      "id": "B10",
+      "id": "B09",
       "class_name": "Liquid",
       "units": [
-        "8.E1",
-        "8.E2",
-        "8.E3"
+        "8.X1",
+        "8.X2",
+        "8.X3"
       ],
       "annales": [
         6,
-        42,
-        43,
+        7,
         8,
         9,
+        42,
+        43,
         44
       ]
     }
@@ -205,7 +199,7 @@
   "units": [
     {
       "id": "1.1",
-      "block": "B1",
+      "block": "B01",
       "class": "Solid",
       "sources": "P1/S1",
       "status": "non_etudie",
@@ -215,7 +209,7 @@
     },
     {
       "id": "1.2",
-      "block": "B1",
+      "block": "B01",
       "class": "Solid",
       "sources": "P1/S1",
       "status": "non_etudie",
@@ -225,7 +219,7 @@
     },
     {
       "id": "2.1",
-      "block": "B1",
+      "block": "B01",
       "class": "Solid",
       "sources": "P1/S1-2",
       "status": "non_etudie",
@@ -235,7 +229,7 @@
     },
     {
       "id": "2.2",
-      "block": "B1",
+      "block": "B01",
       "class": "Solid",
       "sources": "P1/S1-3",
       "status": "non_etudie",
@@ -245,7 +239,7 @@
     },
     {
       "id": "2.3",
-      "block": "B1",
+      "block": "B01",
       "class": "Solid",
       "sources": "P2/S1",
       "status": "non_etudie",
@@ -255,7 +249,7 @@
     },
     {
       "id": "2.4",
-      "block": "B1",
+      "block": "B01",
       "class": "Solid",
       "sources": "P2/S2-3",
       "status": "non_etudie",
@@ -264,8 +258,18 @@
       "next_review": null
     },
     {
+      "id": "2.X",
+      "block": "B01",
+      "class": "Solid",
+      "sources": "S2–3",
+      "status": "non_etudie",
+      "evidence": [],
+      "errors": [],
+      "next_review": null
+    },
+    {
       "id": "2.5",
-      "block": "B1",
+      "block": "B01",
       "class": "Solid",
       "sources": "P2/S3-5",
       "status": "non_etudie",
@@ -275,7 +279,7 @@
     },
     {
       "id": "3.1",
-      "block": "B2",
+      "block": "B02",
       "class": "Solid",
       "sources": "P2/S5",
       "status": "non_etudie",
@@ -285,7 +289,7 @@
     },
     {
       "id": "3.2",
-      "block": "B2",
+      "block": "B02",
       "class": "Solid",
       "sources": "P3/S5-6",
       "status": "non_etudie",
@@ -295,7 +299,7 @@
     },
     {
       "id": "3.3",
-      "block": "B2",
+      "block": "B02",
       "class": "Solid",
       "sources": "P3/S6",
       "status": "non_etudie",
@@ -305,7 +309,7 @@
     },
     {
       "id": "3.4",
-      "block": "B2",
+      "block": "B02",
       "class": "Solid",
       "sources": "P3/S6-8",
       "status": "non_etudie",
@@ -315,7 +319,7 @@
     },
     {
       "id": "3.5",
-      "block": "B2",
+      "block": "B02",
       "class": "Solid",
       "sources": "P3-4/S8",
       "status": "non_etudie",
@@ -324,8 +328,8 @@
       "next_review": null
     },
     {
-      "id": "3.E1",
-      "block": "B3",
+      "id": "3.X1",
+      "block": "B03",
       "class": "Solid",
       "sources": "P1/S9",
       "status": "non_etudie",
@@ -334,10 +338,30 @@
       "next_review": null
     },
     {
-      "id": "3.E2",
-      "block": "B3",
+      "id": "3.X2",
+      "block": "B03",
       "class": "Solid",
-      "sources": "P1/S10-12",
+      "sources": "P1/S10",
+      "status": "non_etudie",
+      "evidence": [],
+      "errors": [],
+      "next_review": null
+    },
+    {
+      "id": "3.X3",
+      "block": "B03",
+      "class": "Solid",
+      "sources": "S10–11",
+      "status": "non_etudie",
+      "evidence": [],
+      "errors": [],
+      "next_review": null
+    },
+    {
+      "id": "3.X4",
+      "block": "B03",
+      "class": "Solid",
+      "sources": "S11–12",
       "status": "non_etudie",
       "evidence": [],
       "errors": [],
@@ -345,7 +369,7 @@
     },
     {
       "id": "4.1",
-      "block": "B4",
+      "block": "B04",
       "class": "Semi-solid",
       "sources": "P4/M1,8-9",
       "status": "non_etudie",
@@ -355,7 +379,7 @@
     },
     {
       "id": "4.2",
-      "block": "B4",
+      "block": "B04",
       "class": "Semi-solid",
       "sources": "P4/M2",
       "status": "non_etudie",
@@ -365,7 +389,7 @@
     },
     {
       "id": "4.3",
-      "block": "B4",
+      "block": "B04",
       "class": "Semi-solid",
       "sources": "P4/M2-3",
       "status": "non_etudie",
@@ -375,7 +399,7 @@
     },
     {
       "id": "4.4",
-      "block": "B4",
+      "block": "B04",
       "class": "Semi-solid",
       "sources": "P4-5/M3",
       "status": "non_etudie",
@@ -385,7 +409,7 @@
     },
     {
       "id": "4.5",
-      "block": "B4",
+      "block": "B04",
       "class": "Semi-solid",
       "sources": "P5/M1,3-5",
       "status": "non_etudie",
@@ -395,7 +419,7 @@
     },
     {
       "id": "4.6",
-      "block": "B4",
+      "block": "B04",
       "class": "Semi-solid",
       "sources": "P5/M1",
       "status": "non_etudie",
@@ -405,7 +429,7 @@
     },
     {
       "id": "4.7",
-      "block": "B4",
+      "block": "B04",
       "class": "Semi-solid",
       "sources": "P5/M1,3,8-9",
       "status": "non_etudie",
@@ -415,7 +439,7 @@
     },
     {
       "id": "4.8",
-      "block": "B5",
+      "block": "B05",
       "class": "Semi-solid",
       "sources": "P5/M6",
       "status": "non_etudie",
@@ -424,18 +448,8 @@
       "next_review": null
     },
     {
-      "id": "4.9",
-      "block": "B5",
-      "class": "Semi-solid",
-      "sources": "P5-6/M3-5",
-      "status": "non_etudie",
-      "evidence": [],
-      "errors": [],
-      "next_review": null
-    },
-    {
-      "id": "4.E1",
-      "block": "B5",
+      "id": "4.X1",
+      "block": "B05",
       "class": "Semi-solid",
       "sources": "M6",
       "status": "non_etudie",
@@ -444,8 +458,18 @@
       "next_review": null
     },
     {
-      "id": "4.E2",
-      "block": "B5",
+      "id": "4.9",
+      "block": "B05",
+      "class": "Semi-solid",
+      "sources": "P5-6/M3-5",
+      "status": "non_etudie",
+      "evidence": [],
+      "errors": [],
+      "next_review": null
+    },
+    {
+      "id": "4.X2",
+      "block": "B05",
       "class": "Semi-solid",
       "sources": "M8",
       "status": "non_etudie",
@@ -455,7 +479,7 @@
     },
     {
       "id": "4.10",
-      "block": "B6",
+      "block": "B06",
       "class": "Semi-solid",
       "sources": "P6/M7-8,L7",
       "status": "non_etudie",
@@ -465,7 +489,7 @@
     },
     {
       "id": "5.1",
-      "block": "B7",
+      "block": "B07",
       "class": "Liquid",
       "sources": "P6/L1",
       "status": "non_etudie",
@@ -475,7 +499,7 @@
     },
     {
       "id": "5.2",
-      "block": "B7",
+      "block": "B07",
       "class": "Liquid",
       "sources": "P6-7/L1-2",
       "status": "non_etudie",
@@ -485,7 +509,7 @@
     },
     {
       "id": "5.3",
-      "block": "B7",
+      "block": "B07",
       "class": "Liquid",
       "sources": "P7/L2",
       "status": "non_etudie",
@@ -495,7 +519,7 @@
     },
     {
       "id": "5.4",
-      "block": "B7",
+      "block": "B07",
       "class": "Liquid",
       "sources": "P7/L2-3",
       "status": "non_etudie",
@@ -505,7 +529,7 @@
     },
     {
       "id": "5.5",
-      "block": "B7",
+      "block": "B07",
       "class": "Liquid",
       "sources": "P7/L2",
       "status": "non_etudie",
@@ -514,18 +538,8 @@
       "next_review": null
     },
     {
-      "id": "5.E1",
-      "block": "B7",
-      "class": "Liquid",
-      "sources": "L6",
-      "status": "non_etudie",
-      "evidence": [],
-      "errors": [],
-      "next_review": null
-    },
-    {
       "id": "6.1",
-      "block": "B8",
+      "block": "B07",
       "class": "Liquid",
       "sources": "P7/L3",
       "status": "non_etudie",
@@ -535,7 +549,7 @@
     },
     {
       "id": "6.2",
-      "block": "B8",
+      "block": "B07",
       "class": "Liquid",
       "sources": "P7/L3",
       "status": "non_etudie",
@@ -545,7 +559,7 @@
     },
     {
       "id": "6.3",
-      "block": "B8",
+      "block": "B07",
       "class": "Liquid",
       "sources": "P7-8/L3",
       "status": "non_etudie",
@@ -555,7 +569,7 @@
     },
     {
       "id": "6.4",
-      "block": "B8",
+      "block": "B07",
       "class": "Liquid",
       "sources": "P8/L3",
       "status": "non_etudie",
@@ -564,8 +578,8 @@
       "next_review": null
     },
     {
-      "id": "6.E1",
-      "block": "B8",
+      "id": "6.X",
+      "block": "B07",
       "class": "Liquid",
       "sources": "L4",
       "status": "non_etudie",
@@ -575,7 +589,7 @@
     },
     {
       "id": "7.1",
-      "block": "B8",
+      "block": "B08",
       "class": "Liquid",
       "sources": "P8/L4",
       "status": "non_etudie",
@@ -585,7 +599,7 @@
     },
     {
       "id": "7.2",
-      "block": "B8",
+      "block": "B08",
       "class": "Liquid",
       "sources": "P8/L4",
       "status": "non_etudie",
@@ -595,7 +609,7 @@
     },
     {
       "id": "7.3",
-      "block": "B8",
+      "block": "B08",
       "class": "Liquid",
       "sources": "P8/L4",
       "status": "non_etudie",
@@ -605,7 +619,7 @@
     },
     {
       "id": "8.1",
-      "block": "B9",
+      "block": "B08",
       "class": "Liquid",
       "sources": "P8-9/L5",
       "status": "non_etudie",
@@ -615,7 +629,7 @@
     },
     {
       "id": "8.2",
-      "block": "B9",
+      "block": "B08",
       "class": "Liquid",
       "sources": "P9/L5",
       "status": "non_etudie",
@@ -625,7 +639,7 @@
     },
     {
       "id": "8.3",
-      "block": "B9",
+      "block": "B08",
       "class": "Liquid",
       "sources": "P9/L5",
       "status": "non_etudie",
@@ -635,7 +649,7 @@
     },
     {
       "id": "8.4",
-      "block": "B9",
+      "block": "B08",
       "class": "Liquid",
       "sources": "P9/L5",
       "status": "non_etudie",
@@ -645,7 +659,7 @@
     },
     {
       "id": "8.5",
-      "block": "B9",
+      "block": "B08",
       "class": "Liquid",
       "sources": "P9/L5",
       "status": "non_etudie",
@@ -655,7 +669,7 @@
     },
     {
       "id": "8.6",
-      "block": "B9",
+      "block": "B08",
       "class": "Liquid",
       "sources": "P9/L5",
       "status": "non_etudie",
@@ -665,7 +679,7 @@
     },
     {
       "id": "8.7",
-      "block": "B9",
+      "block": "B08",
       "class": "Liquid",
       "sources": "P9-10/L5",
       "status": "non_etudie",
@@ -675,7 +689,7 @@
     },
     {
       "id": "8.8",
-      "block": "B9",
+      "block": "B08",
       "class": "Liquid",
       "sources": "P10/L5",
       "status": "non_etudie",
@@ -685,7 +699,7 @@
     },
     {
       "id": "8.9",
-      "block": "B9",
+      "block": "B08",
       "class": "Liquid",
       "sources": "P10/L5",
       "status": "non_etudie",
@@ -695,7 +709,7 @@
     },
     {
       "id": "8.10",
-      "block": "B9",
+      "block": "B08",
       "class": "Liquid",
       "sources": "P10/L5",
       "status": "non_etudie",
@@ -704,8 +718,8 @@
       "next_review": null
     },
     {
-      "id": "8.E1",
-      "block": "B10",
+      "id": "8.X1",
+      "block": "B09",
       "class": "Liquid",
       "sources": "L6",
       "status": "non_etudie",
@@ -714,8 +728,8 @@
       "next_review": null
     },
     {
-      "id": "8.E2",
-      "block": "B10",
+      "id": "8.X2",
+      "block": "B09",
       "class": "Liquid",
       "sources": "L6",
       "status": "non_etudie",
@@ -724,8 +738,8 @@
       "next_review": null
     },
     {
-      "id": "8.E3",
-      "block": "B10",
+      "id": "8.X3",
+      "block": "B09",
       "class": "Liquid",
       "sources": "L7",
       "status": "non_etudie",
@@ -756,6 +770,21 @@
       50,
       54,
       57
+    ],
+    "current_audit_flags": [
+      6,
+      11,
+      14,
+      21,
+      23,
+      33,
+      36,
+      38,
+      42,
+      45,
+      48,
+      50,
+      54
     ]
   },
   "unseen": {
@@ -774,6 +803,774 @@
       "extensions": 9,
       "annales_mapped": 57,
       "learning_started": false
+    },
+    {
+      "event": "reconcile_initial_document_audit",
+      "date": "2026-12-15",
+      "learning_started": false,
+      "previous_mapping": {
+        "blocks": [
+          {
+            "id": "B1",
+            "class_name": "Solid",
+            "units": [
+              "1.1",
+              "1.2",
+              "2.1",
+              "2.2",
+              "2.3",
+              "2.4",
+              "2.5"
+            ],
+            "annales": [
+              10,
+              13,
+              49,
+              50,
+              15,
+              20
+            ]
+          },
+          {
+            "id": "B2",
+            "class_name": "Solid",
+            "units": [
+              "3.1",
+              "3.2",
+              "3.3",
+              "3.4",
+              "3.5"
+            ],
+            "annales": [
+              21,
+              46,
+              16,
+              47,
+              17
+            ]
+          },
+          {
+            "id": "B3",
+            "class_name": "Solid",
+            "units": [
+              "3.E1",
+              "3.E2"
+            ],
+            "annales": [
+              18,
+              19,
+              22,
+              23,
+              36,
+              51
+            ]
+          },
+          {
+            "id": "B4",
+            "class_name": "Semi-solid",
+            "units": [
+              "4.1",
+              "4.2",
+              "4.3",
+              "4.4",
+              "4.5",
+              "4.6",
+              "4.7"
+            ],
+            "annales": [
+              27,
+              25,
+              33,
+              45,
+              48,
+              26,
+              52
+            ]
+          },
+          {
+            "id": "B5",
+            "class_name": "Semi-solid",
+            "units": [
+              "4.8",
+              "4.9",
+              "4.E1",
+              "4.E2"
+            ],
+            "annales": [
+              28,
+              30,
+              31,
+              32,
+              35,
+              55,
+              56,
+              34,
+              53,
+              24
+            ]
+          },
+          {
+            "id": "B6",
+            "class_name": "Semi-solid",
+            "units": [
+              "4.10"
+            ],
+            "annales": [
+              12,
+              29
+            ]
+          },
+          {
+            "id": "B7",
+            "class_name": "Liquid",
+            "units": [
+              "5.1",
+              "5.2",
+              "5.3",
+              "5.4",
+              "5.5",
+              "5.E1"
+            ],
+            "annales": [
+              1,
+              2,
+              14,
+              37,
+              7
+            ]
+          },
+          {
+            "id": "B8",
+            "class_name": "Liquid",
+            "units": [
+              "6.1",
+              "6.2",
+              "6.3",
+              "6.4",
+              "6.E1",
+              "7.1",
+              "7.2",
+              "7.3"
+            ],
+            "annales": [
+              54,
+              38,
+              3,
+              39
+            ]
+          },
+          {
+            "id": "B9",
+            "class_name": "Liquid",
+            "units": [
+              "8.1",
+              "8.2",
+              "8.3",
+              "8.4",
+              "8.5",
+              "8.6",
+              "8.7",
+              "8.8",
+              "8.9",
+              "8.10"
+            ],
+            "annales": [
+              4,
+              11,
+              41,
+              57,
+              5,
+              40
+            ]
+          },
+          {
+            "id": "B10",
+            "class_name": "Liquid",
+            "units": [
+              "8.E1",
+              "8.E2",
+              "8.E3"
+            ],
+            "annales": [
+              6,
+              42,
+              43,
+              8,
+              9,
+              44
+            ]
+          }
+        ],
+        "units": [
+          {
+            "id": "1.1",
+            "block": "B1",
+            "class": "Solid",
+            "sources": "P1/S1",
+            "status": "non_etudie",
+            "evidence": [],
+            "errors": [],
+            "next_review": null
+          },
+          {
+            "id": "1.2",
+            "block": "B1",
+            "class": "Solid",
+            "sources": "P1/S1",
+            "status": "non_etudie",
+            "evidence": [],
+            "errors": [],
+            "next_review": null
+          },
+          {
+            "id": "2.1",
+            "block": "B1",
+            "class": "Solid",
+            "sources": "P1/S1-2",
+            "status": "non_etudie",
+            "evidence": [],
+            "errors": [],
+            "next_review": null
+          },
+          {
+            "id": "2.2",
+            "block": "B1",
+            "class": "Solid",
+            "sources": "P1/S1-3",
+            "status": "non_etudie",
+            "evidence": [],
+            "errors": [],
+            "next_review": null
+          },
+          {
+            "id": "2.3",
+            "block": "B1",
+            "class": "Solid",
+            "sources": "P2/S1",
+            "status": "non_etudie",
+            "evidence": [],
+            "errors": [],
+            "next_review": null
+          },
+          {
+            "id": "2.4",
+            "block": "B1",
+            "class": "Solid",
+            "sources": "P2/S2-3",
+            "status": "non_etudie",
+            "evidence": [],
+            "errors": [],
+            "next_review": null
+          },
+          {
+            "id": "2.5",
+            "block": "B1",
+            "class": "Solid",
+            "sources": "P2/S3-5",
+            "status": "non_etudie",
+            "evidence": [],
+            "errors": [],
+            "next_review": null
+          },
+          {
+            "id": "3.1",
+            "block": "B2",
+            "class": "Solid",
+            "sources": "P2/S5",
+            "status": "non_etudie",
+            "evidence": [],
+            "errors": [],
+            "next_review": null
+          },
+          {
+            "id": "3.2",
+            "block": "B2",
+            "class": "Solid",
+            "sources": "P3/S5-6",
+            "status": "non_etudie",
+            "evidence": [],
+            "errors": [],
+            "next_review": null
+          },
+          {
+            "id": "3.3",
+            "block": "B2",
+            "class": "Solid",
+            "sources": "P3/S6",
+            "status": "non_etudie",
+            "evidence": [],
+            "errors": [],
+            "next_review": null
+          },
+          {
+            "id": "3.4",
+            "block": "B2",
+            "class": "Solid",
+            "sources": "P3/S6-8",
+            "status": "non_etudie",
+            "evidence": [],
+            "errors": [],
+            "next_review": null
+          },
+          {
+            "id": "3.5",
+            "block": "B2",
+            "class": "Solid",
+            "sources": "P3-4/S8",
+            "status": "non_etudie",
+            "evidence": [],
+            "errors": [],
+            "next_review": null
+          },
+          {
+            "id": "3.E1",
+            "block": "B3",
+            "class": "Solid",
+            "sources": "P1/S9",
+            "status": "non_etudie",
+            "evidence": [],
+            "errors": [],
+            "next_review": null
+          },
+          {
+            "id": "3.E2",
+            "block": "B3",
+            "class": "Solid",
+            "sources": "P1/S10-12",
+            "status": "non_etudie",
+            "evidence": [],
+            "errors": [],
+            "next_review": null
+          },
+          {
+            "id": "4.1",
+            "block": "B4",
+            "class": "Semi-solid",
+            "sources": "P4/M1,8-9",
+            "status": "non_etudie",
+            "evidence": [],
+            "errors": [],
+            "next_review": null
+          },
+          {
+            "id": "4.2",
+            "block": "B4",
+            "class": "Semi-solid",
+            "sources": "P4/M2",
+            "status": "non_etudie",
+            "evidence": [],
+            "errors": [],
+            "next_review": null
+          },
+          {
+            "id": "4.3",
+            "block": "B4",
+            "class": "Semi-solid",
+            "sources": "P4/M2-3",
+            "status": "non_etudie",
+            "evidence": [],
+            "errors": [],
+            "next_review": null
+          },
+          {
+            "id": "4.4",
+            "block": "B4",
+            "class": "Semi-solid",
+            "sources": "P4-5/M3",
+            "status": "non_etudie",
+            "evidence": [],
+            "errors": [],
+            "next_review": null
+          },
+          {
+            "id": "4.5",
+            "block": "B4",
+            "class": "Semi-solid",
+            "sources": "P5/M1,3-5",
+            "status": "non_etudie",
+            "evidence": [],
+            "errors": [],
+            "next_review": null
+          },
+          {
+            "id": "4.6",
+            "block": "B4",
+            "class": "Semi-solid",
+            "sources": "P5/M1",
+            "status": "non_etudie",
+            "evidence": [],
+            "errors": [],
+            "next_review": null
+          },
+          {
+            "id": "4.7",
+            "block": "B4",
+            "class": "Semi-solid",
+            "sources": "P5/M1,3,8-9",
+            "status": "non_etudie",
+            "evidence": [],
+            "errors": [],
+            "next_review": null
+          },
+          {
+            "id": "4.8",
+            "block": "B5",
+            "class": "Semi-solid",
+            "sources": "P5/M6",
+            "status": "non_etudie",
+            "evidence": [],
+            "errors": [],
+            "next_review": null
+          },
+          {
+            "id": "4.9",
+            "block": "B5",
+            "class": "Semi-solid",
+            "sources": "P5-6/M3-5",
+            "status": "non_etudie",
+            "evidence": [],
+            "errors": [],
+            "next_review": null
+          },
+          {
+            "id": "4.E1",
+            "block": "B5",
+            "class": "Semi-solid",
+            "sources": "M6",
+            "status": "non_etudie",
+            "evidence": [],
+            "errors": [],
+            "next_review": null
+          },
+          {
+            "id": "4.E2",
+            "block": "B5",
+            "class": "Semi-solid",
+            "sources": "M8",
+            "status": "non_etudie",
+            "evidence": [],
+            "errors": [],
+            "next_review": null
+          },
+          {
+            "id": "4.10",
+            "block": "B6",
+            "class": "Semi-solid",
+            "sources": "P6/M7-8,L7",
+            "status": "non_etudie",
+            "evidence": [],
+            "errors": [],
+            "next_review": null
+          },
+          {
+            "id": "5.1",
+            "block": "B7",
+            "class": "Liquid",
+            "sources": "P6/L1",
+            "status": "non_etudie",
+            "evidence": [],
+            "errors": [],
+            "next_review": null
+          },
+          {
+            "id": "5.2",
+            "block": "B7",
+            "class": "Liquid",
+            "sources": "P6-7/L1-2",
+            "status": "non_etudie",
+            "evidence": [],
+            "errors": [],
+            "next_review": null
+          },
+          {
+            "id": "5.3",
+            "block": "B7",
+            "class": "Liquid",
+            "sources": "P7/L2",
+            "status": "non_etudie",
+            "evidence": [],
+            "errors": [],
+            "next_review": null
+          },
+          {
+            "id": "5.4",
+            "block": "B7",
+            "class": "Liquid",
+            "sources": "P7/L2-3",
+            "status": "non_etudie",
+            "evidence": [],
+            "errors": [],
+            "next_review": null
+          },
+          {
+            "id": "5.5",
+            "block": "B7",
+            "class": "Liquid",
+            "sources": "P7/L2",
+            "status": "non_etudie",
+            "evidence": [],
+            "errors": [],
+            "next_review": null
+          },
+          {
+            "id": "5.E1",
+            "block": "B7",
+            "class": "Liquid",
+            "sources": "L6",
+            "status": "non_etudie",
+            "evidence": [],
+            "errors": [],
+            "next_review": null
+          },
+          {
+            "id": "6.1",
+            "block": "B8",
+            "class": "Liquid",
+            "sources": "P7/L3",
+            "status": "non_etudie",
+            "evidence": [],
+            "errors": [],
+            "next_review": null
+          },
+          {
+            "id": "6.2",
+            "block": "B8",
+            "class": "Liquid",
+            "sources": "P7/L3",
+            "status": "non_etudie",
+            "evidence": [],
+            "errors": [],
+            "next_review": null
+          },
+          {
+            "id": "6.3",
+            "block": "B8",
+            "class": "Liquid",
+            "sources": "P7-8/L3",
+            "status": "non_etudie",
+            "evidence": [],
+            "errors": [],
+            "next_review": null
+          },
+          {
+            "id": "6.4",
+            "block": "B8",
+            "class": "Liquid",
+            "sources": "P8/L3",
+            "status": "non_etudie",
+            "evidence": [],
+            "errors": [],
+            "next_review": null
+          },
+          {
+            "id": "6.E1",
+            "block": "B8",
+            "class": "Liquid",
+            "sources": "L4",
+            "status": "non_etudie",
+            "evidence": [],
+            "errors": [],
+            "next_review": null
+          },
+          {
+            "id": "7.1",
+            "block": "B8",
+            "class": "Liquid",
+            "sources": "P8/L4",
+            "status": "non_etudie",
+            "evidence": [],
+            "errors": [],
+            "next_review": null
+          },
+          {
+            "id": "7.2",
+            "block": "B8",
+            "class": "Liquid",
+            "sources": "P8/L4",
+            "status": "non_etudie",
+            "evidence": [],
+            "errors": [],
+            "next_review": null
+          },
+          {
+            "id": "7.3",
+            "block": "B8",
+            "class": "Liquid",
+            "sources": "P8/L4",
+            "status": "non_etudie",
+            "evidence": [],
+            "errors": [],
+            "next_review": null
+          },
+          {
+            "id": "8.1",
+            "block": "B9",
+            "class": "Liquid",
+            "sources": "P8-9/L5",
+            "status": "non_etudie",
+            "evidence": [],
+            "errors": [],
+            "next_review": null
+          },
+          {
+            "id": "8.2",
+            "block": "B9",
+            "class": "Liquid",
+            "sources": "P9/L5",
+            "status": "non_etudie",
+            "evidence": [],
+            "errors": [],
+            "next_review": null
+          },
+          {
+            "id": "8.3",
+            "block": "B9",
+            "class": "Liquid",
+            "sources": "P9/L5",
+            "status": "non_etudie",
+            "evidence": [],
+            "errors": [],
+            "next_review": null
+          },
+          {
+            "id": "8.4",
+            "block": "B9",
+            "class": "Liquid",
+            "sources": "P9/L5",
+            "status": "non_etudie",
+            "evidence": [],
+            "errors": [],
+            "next_review": null
+          },
+          {
+            "id": "8.5",
+            "block": "B9",
+            "class": "Liquid",
+            "sources": "P9/L5",
+            "status": "non_etudie",
+            "evidence": [],
+            "errors": [],
+            "next_review": null
+          },
+          {
+            "id": "8.6",
+            "block": "B9",
+            "class": "Liquid",
+            "sources": "P9/L5",
+            "status": "non_etudie",
+            "evidence": [],
+            "errors": [],
+            "next_review": null
+          },
+          {
+            "id": "8.7",
+            "block": "B9",
+            "class": "Liquid",
+            "sources": "P9-10/L5",
+            "status": "non_etudie",
+            "evidence": [],
+            "errors": [],
+            "next_review": null
+          },
+          {
+            "id": "8.8",
+            "block": "B9",
+            "class": "Liquid",
+            "sources": "P10/L5",
+            "status": "non_etudie",
+            "evidence": [],
+            "errors": [],
+            "next_review": null
+          },
+          {
+            "id": "8.9",
+            "block": "B9",
+            "class": "Liquid",
+            "sources": "P10/L5",
+            "status": "non_etudie",
+            "evidence": [],
+            "errors": [],
+            "next_review": null
+          },
+          {
+            "id": "8.10",
+            "block": "B9",
+            "class": "Liquid",
+            "sources": "P10/L5",
+            "status": "non_etudie",
+            "evidence": [],
+            "errors": [],
+            "next_review": null
+          },
+          {
+            "id": "8.E1",
+            "block": "B10",
+            "class": "Liquid",
+            "sources": "L6",
+            "status": "non_etudie",
+            "evidence": [],
+            "errors": [],
+            "next_review": null
+          },
+          {
+            "id": "8.E2",
+            "block": "B10",
+            "class": "Liquid",
+            "sources": "L6",
+            "status": "non_etudie",
+            "evidence": [],
+            "errors": [],
+            "next_review": null
+          },
+          {
+            "id": "8.E3",
+            "block": "B10",
+            "class": "Liquid",
+            "sources": "L7",
+            "status": "non_etudie",
+            "evidence": [],
+            "errors": [],
+            "next_review": null
+          }
+        ]
+      },
+      "unit_aliases": {
+        "3.E1": [
+          "3.X1"
+        ],
+        "3.E2": [
+          "3.X2",
+          "3.X3",
+          "3.X4"
+        ],
+        "4.E1": [
+          "4.X1"
+        ],
+        "4.E2": [
+          "4.X2"
+        ],
+        "5.E1": [
+          "8.X2"
+        ],
+        "6.E1": [
+          "6.X"
+        ],
+        "8.E1": [
+          "8.X1"
+        ],
+        "8.E2": [
+          "8.X2"
+        ],
+        "8.E3": [
+          "8.X3"
+        ]
+      },
+      "units": 55,
+      "professor_sections": 44,
+      "extensions": 11,
+      "annales_mapped": 57,
+      "reason": "Align finer private reference with public state before any assessment; preserve prior audit and flags"
     }
-  ]
+  ],
+  "reference_file": "Pharmacy_coll4_Referentiel_maitre.md"
 }

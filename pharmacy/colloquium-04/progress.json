@@ -9,7 +9,7 @@
     "L": "Liquid class"
   },
   "current_block": "B05",
-  "awaiting_authorization": true,
+  "awaiting_authorization": false,
   "blocks": [
     {
       "id": "B01",
@@ -1186,10 +1186,25 @@
       "block": "B05",
       "class": "Semi-solid",
       "sources": "P5/M6",
-      "status": "non_etudie",
-      "evidence": [],
+      "status": "etudie",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "instruction_presented",
+          "assessment": false
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B05-U01",
+          "result": "correct",
+          "response": "C",
+          "topic": "grinding aid and mass deduction for water-soluble base",
+          "source": "P5/M6"
+        }
+      ],
       "errors": [],
-      "next_review": null
+      "next_review": "B05 end: dissolution, 5% and solid/liquid paraffin distinctions"
     },
     {
       "id": "4.X1",
@@ -1584,8 +1599,8 @@
     ]
   },
   "unseen": {
-    "attempted": 37,
-    "correct": 33
+    "attempted": 38,
+    "correct": 34
   },
   "mock": {
     "attempted": 0,
@@ -3065,6 +3080,21 @@
       ],
       "remaining_validation": "Errors B04-U05 and B04-U08 resolved by intrablock retests; delayed retests pending. Core base types and cream/gel categories validated, individual examples and other unit details remain for cumulative recall. No detailed medicated-plaster source. B03 volume feature consolidated by interblock recall.",
       "next_block": "B05"
+    },
+    {
+      "event": "block_started",
+      "date": "2026-12-16",
+      "block": "B05",
+      "authorization": true
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B05",
+      "unit": "4.8",
+      "id": "B05-U01",
+      "type": "unseen_qcu",
+      "result": "correct"
     }
   ],
   "reference_file": "Pharmacy_coll4_Referentiel_maitre.md"

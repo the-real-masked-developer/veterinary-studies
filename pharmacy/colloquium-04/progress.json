@@ -868,16 +868,36 @@
       "block": "B04",
       "class": "Semi-solid",
       "sources": "P4/M1,8-9",
-      "status": "etudie",
+      "status": "fragile",
       "evidence": [
         {
           "date": "2026-12-16",
           "type": "instruction_presented",
           "assessment": false
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B04-U05",
+          "result": "incorrect",
+          "response": "C",
+          "correct": "D",
+          "source": "P4/M1",
+          "topic": "six pharmacopoeial categories; gels vs emulsions"
         }
       ],
-      "errors": [],
-      "next_review": "B04 initial and cumulative validation"
+      "errors": [
+        {
+          "id": "B04-U05",
+          "type": "classification_confusion",
+          "topic": "gels are a separate pharmacopoeial category; emulsions are a physicochemical system",
+          "response": "C",
+          "expected": "D",
+          "resolved": false,
+          "durable_validation_pending": true
+        }
+      ],
+      "next_review": "B04 delayed retest after several other questions"
     },
     {
       "id": "4.2",
@@ -1482,7 +1502,7 @@
     ]
   },
   "unseen": {
-    "attempted": 29,
+    "attempted": 30,
     "correct": 27
   },
   "mock": {
@@ -2868,6 +2888,15 @@
       "id": "B04-U04",
       "type": "unseen_qcu",
       "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B04",
+      "unit": "4.1",
+      "id": "B04-U05",
+      "type": "unseen_qcu",
+      "result": "incorrect"
     }
   ],
   "reference_file": "Pharmacy_coll4_Referentiel_maitre.md"

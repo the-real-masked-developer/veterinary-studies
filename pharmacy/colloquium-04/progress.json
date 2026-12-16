@@ -1894,6 +1894,16 @@
           "date": "2026-12-16",
           "type": "instruction_presented",
           "assessment": false
+        },
+        {
+          "date": "2026-12-16",
+          "type": "annale",
+          "id": 54,
+          "response": "B",
+          "result": "non_evaluable",
+          "source": "P7/L3",
+          "topic": "nasal drop isotonicity and microbiological stability",
+          "reason": "Nasal drops listed, but specific isotonicity and microbial requirements absent from supplied documents."
         }
       ],
       "errors": [],
@@ -2160,7 +2170,8 @@
       2,
       37,
       3,
-      38
+      38,
+      54
     ],
     "correct": [
       10,
@@ -2239,7 +2250,8 @@
       36,
       33,
       45,
-      38
+      38,
+      54
     ]
   },
   "unseen": {
@@ -4256,6 +4268,15 @@
       "block": "B07",
       "unit": "6.1",
       "id": 38,
+      "type": "annale",
+      "result": "non_evaluable"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B07",
+      "unit": "6.2",
+      "id": 54,
       "type": "annale",
       "result": "non_evaluable"
     }

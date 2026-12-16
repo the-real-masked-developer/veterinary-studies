@@ -813,6 +813,17 @@
           "topic": "no reduction in volume during solidification",
           "retest_of": "B03-U03",
           "delayed": true
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B03-R02",
+          "result": "correct",
+          "response": "D",
+          "source": "S11",
+          "topic": "no reduction in volume during solidification",
+          "retest_of": "B03-U03",
+          "delayed": true
         }
       ],
       "errors": [
@@ -824,10 +835,11 @@
           "expected": "D",
           "resolved": true,
           "retest": "B03-R01",
-          "durable_validation_pending": true
+          "durable_validation_pending": false,
+          "delayed_retest": "B03-R02"
         }
       ],
-      "next_review": "later block: delayed retest of no volume reduction; remaining examples, triglycerides, beta, rancidity"
+      "next_review": "volume feature consolidated by interblock recall; full unit examples, beta polymorph and rancidity remain for cumulative check"
     },
     {
       "id": "3.X4",
@@ -1541,8 +1553,8 @@
     ]
   },
   "unseen": {
-    "attempted": 33,
-    "correct": 29
+    "attempted": 34,
+    "correct": 30
   },
   "mock": {
     "attempted": 0,
@@ -2963,6 +2975,16 @@
       "id": "B04-U08",
       "type": "unseen_qcu",
       "result": "incorrect"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B03",
+      "unit": "3.X3",
+      "id": "B03-R02",
+      "type": "delayed_recall",
+      "result": "correct",
+      "session_block": "B04"
     }
   ],
   "reference_file": "Pharmacy_coll4_Referentiel_maitre.md"

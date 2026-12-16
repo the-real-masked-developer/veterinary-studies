@@ -8,7 +8,7 @@
     "M": "Semi-solid class",
     "L": "Liquid class"
   },
-  "current_block": "B03",
+  "current_block": "B04",
   "awaiting_authorization": true,
   "blocks": [
     {
@@ -319,6 +319,17 @@
           "retest_of": "B01-U05",
           "delayed": true,
           "source": "P2/S1"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B01-R02",
+          "result": "correct",
+          "response": "D",
+          "source": "P2/S1",
+          "topic": "oral and external particle-size limits",
+          "retest_of": "B01-U05",
+          "delayed": true
         }
       ],
       "errors": [
@@ -331,10 +342,11 @@
           "resolved": true,
           "retest": "B01-U08",
           "durable_validation_pending": false,
-          "delayed_retest": "B01-R01"
+          "delayed_retest": "B01-R01",
+          "additional_delayed_retest": "B01-R02"
         }
       ],
-      "next_review": "cumulative recall: oral vs external limits"
+      "next_review": "particle limits consolidated; full route/application validation remaining"
     },
     {
       "id": "2.4",
@@ -648,50 +660,208 @@
           "response": "D",
           "topic": "implant administration and duration",
           "source": "S8"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B02-R01",
+          "result": "correct",
+          "response": "B",
+          "source": "S8",
+          "topic": "implantable tablets route and duration",
+          "delayed": true
         }
       ],
       "errors": [],
-      "next_review": "delayed recall: preparation of liquids versus implants"
+      "next_review": "cumulative recall of both ex tempore liquid tablets and implants; implant notion delayed recall correct"
     },
     {
       "id": "3.X1",
       "block": "B03",
       "class": "Solid",
       "sources": "P1/S9",
-      "status": "non_etudie",
-      "evidence": [],
+      "status": "etudie",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "instruction_presented",
+          "assessment": false
+        },
+        {
+          "date": "2026-12-16",
+          "type": "annale",
+          "id": 18,
+          "result": "correct",
+          "response": "C",
+          "source": "S9",
+          "topic": "oral route"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B03-U01",
+          "result": "correct",
+          "response": "B",
+          "source": "S9",
+          "topic": "pill diameter and mass"
+        }
+      ],
       "errors": [],
-      "next_review": null
+      "next_review": "B04 or cumulative: plastic mass, ichthyol prescription equivalence and per-dose vs total"
     },
     {
       "id": "3.X2",
       "block": "B03",
       "class": "Solid",
       "sources": "P1/S10",
-      "status": "non_etudie",
-      "evidence": [],
+      "status": "etudie",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "instruction_presented",
+          "assessment": false
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B03-U02",
+          "result": "correct",
+          "response": "C",
+          "source": "S10",
+          "topic": "rectal local/general action"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "annale",
+          "id": 23,
+          "result": "non_evaluable",
+          "response": "B",
+          "source": "S10",
+          "topic": "rectal first-pass effect not documented",
+          "reason": "rectal first-pass effect not documented"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "annale",
+          "id": 36,
+          "result": "non_evaluable",
+          "response": "B",
+          "source": "S10–11",
+          "topic": "universal melting point criterion unsupported; bases may dissolve",
+          "reason": "universal melting point criterion unsupported; bases may dissolve"
+        }
+      ],
       "errors": [],
-      "next_review": null
+      "next_review": "cumulative recall: shapes, Latin synonyms, mechanisms, storage 25 C, quality; annales 23 and 36 non-evaluable"
     },
     {
       "id": "3.X3",
       "block": "B03",
       "class": "Solid",
       "sources": "S10–11",
-      "status": "non_etudie",
-      "evidence": [],
-      "errors": [],
-      "next_review": null
+      "status": "etudie",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "instruction_presented",
+          "assessment": false
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B03-U03",
+          "result": "incorrect",
+          "response": "B",
+          "source": "S11",
+          "topic": "cocoa butter false statement: no reduction in volume",
+          "correct": "D"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B03-U04",
+          "result": "correct",
+          "response": "D",
+          "source": "S10–11",
+          "topic": "cocoa butter classification, melting and water value"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "annale",
+          "id": 19,
+          "result": "correct",
+          "response": "C",
+          "source": "S11",
+          "topic": "cocoa butter melting"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "annale",
+          "id": 51,
+          "result": "correct",
+          "response": "C",
+          "source": "S10",
+          "topic": "hydrophilic base"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B03-R01",
+          "result": "correct",
+          "response": "C",
+          "source": "S11",
+          "topic": "no reduction in volume during solidification",
+          "retest_of": "B03-U03",
+          "delayed": true
+        }
+      ],
+      "errors": [
+        {
+          "id": "B03-U03",
+          "type": "incorrect_false_statement_selection",
+          "topic": "cocoa butter: no reduction in volume during solidification; beta form most stable",
+          "response": "B",
+          "expected": "D",
+          "resolved": true,
+          "retest": "B03-R01",
+          "durable_validation_pending": true
+        }
+      ],
+      "next_review": "later block: delayed retest of no volume reduction; remaining examples, triglycerides, beta, rancidity"
     },
     {
       "id": "3.X4",
       "block": "B03",
       "class": "Solid",
       "sources": "S11–12",
-      "status": "non_etudie",
-      "evidence": [],
+      "status": "etudie",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "instruction_presented",
+          "assessment": false
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B03-U05",
+          "result": "correct",
+          "response": "B",
+          "source": "S11",
+          "topic": "multiplicata total mass"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "annale",
+          "id": 22,
+          "result": "correct",
+          "response": "B",
+          "source": "S11",
+          "topic": "pouring method"
+        }
+      ],
       "errors": [],
-      "next_review": null
+      "next_review": "cumulative: extrusion vs pouring, heating, cooling, both prescriptions and per-dose totals"
     },
     {
       "id": "4.1",
@@ -1087,7 +1257,13 @@
       17,
       21,
       46,
-      47
+      47,
+      18,
+      19,
+      22,
+      23,
+      36,
+      51
     ],
     "correct": [
       10,
@@ -1098,7 +1274,11 @@
       16,
       17,
       46,
-      47
+      47,
+      18,
+      19,
+      22,
+      51
     ],
     "incorrect": [],
     "documentary_flags": [
@@ -1136,12 +1316,14 @@
     ],
     "non_evaluable": [
       50,
-      21
+      21,
+      23,
+      36
     ]
   },
   "unseen": {
-    "attempted": 17,
-    "correct": 16
+    "attempted": 25,
+    "correct": 23
   },
   "mock": {
     "attempted": 0,
@@ -2241,6 +2423,164 @@
         "3.5"
       ],
       "next_block": "B03"
+    },
+    {
+      "event": "instruction_presented",
+      "date": "2026-12-16",
+      "block": "B03",
+      "units": [
+        "3.X1",
+        "3.X2",
+        "3.X3",
+        "3.X4"
+      ],
+      "assessment": "pending"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B03",
+      "unit": "3.X1",
+      "result": "correct",
+      "annale": 18
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B03",
+      "unit": "3.X1",
+      "result": "correct",
+      "id": "B03-U01",
+      "type": "unseen_qcu"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B03",
+      "unit": "3.X2",
+      "result": "correct",
+      "id": "B03-U02",
+      "type": "unseen_qcu"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B03",
+      "unit": "3.X3",
+      "result": "incorrect",
+      "id": "B03-U03",
+      "type": "unseen_qcu"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B03",
+      "unit": "3.X3",
+      "result": "correct",
+      "id": "B03-U04",
+      "type": "unseen_qcu"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B03",
+      "unit": "3.X4",
+      "result": "correct",
+      "id": "B03-U05",
+      "type": "unseen_qcu"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B03",
+      "unit": "3.X3",
+      "result": "correct",
+      "annale": 19
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B03",
+      "unit": "3.X4",
+      "result": "correct",
+      "annale": 22
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B03",
+      "unit": "3.X2",
+      "result": "non_evaluable",
+      "annale": 23
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B03",
+      "unit": "3.X2",
+      "result": "non_evaluable",
+      "annale": 36
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B03",
+      "unit": "3.X3",
+      "result": "correct",
+      "annale": 51
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B03",
+      "unit": "3.X3",
+      "result": "correct",
+      "id": "B03-R01",
+      "type": "delayed_recall"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B01",
+      "unit": "2.3",
+      "result": "correct",
+      "id": "B01-R02",
+      "type": "delayed_recall"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B02",
+      "unit": "3.5",
+      "result": "correct",
+      "id": "B02-R01",
+      "type": "delayed_recall"
+    },
+    {
+      "event": "source_transcription_correction",
+      "date": "2026-12-16",
+      "block": "B03",
+      "unit": "3.X1",
+      "source": "S9",
+      "details": "Visual reread confirms M. ut fiant pil. No 30 (not ut ant); prior extraction omitted fi."
+    },
+    {
+      "event": "block_learning_completed",
+      "date": "2026-12-16",
+      "block": "B03",
+      "coverage": "4/4",
+      "annales_evaluable": "4/4",
+      "annales_non_evaluable": [
+        23,
+        36
+      ],
+      "unseen": "5/6",
+      "interblock_recalls": "2/2",
+      "block_only_score": "9/10",
+      "session_score": "11/12",
+      "mastered_units": [],
+      "remaining_validation": "Coverage complete; full-unit mastery not inferred from partial tests; delayed review cocoa butter and untested details",
+      "next_block": "B04"
     }
   ],
   "reference_file": "Pharmacy_coll4_Referentiel_maitre.md"

@@ -929,7 +929,7 @@
       "block": "B04",
       "class": "Semi-solid",
       "sources": "P4/M2-3",
-      "status": "etudie",
+      "status": "fragile",
       "evidence": [
         {
           "date": "2026-12-16",
@@ -944,10 +944,30 @@
           "response": "B",
           "source": "P4/M3",
           "topic": "solution ointment"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B04-U08",
+          "result": "incorrect",
+          "response": "B",
+          "correct": "A",
+          "source": "M3",
+          "topic": "course-specific nominal emulsion water proportions 70/30"
         }
       ],
-      "errors": [],
-      "next_review": "B04 initial and cumulative validation"
+      "errors": [
+        {
+          "id": "B04-U08",
+          "type": "numerical_inversion",
+          "topic": "O/W 70% water, W/O 30% water in course",
+          "response": "O/W 30%, W/O 70%",
+          "expected": "O/W 70%, W/O 30%",
+          "resolved": false,
+          "durable_validation_pending": true
+        }
+      ],
+      "next_review": "B04 delayed retest after other questions"
     },
     {
       "id": "4.4",
@@ -1521,7 +1541,7 @@
     ]
   },
   "unseen": {
-    "attempted": 32,
+    "attempted": 33,
     "correct": 29
   },
   "mock": {
@@ -2934,6 +2954,15 @@
       "id": "B04-U07",
       "type": "unseen_qcu",
       "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B04",
+      "unit": "4.3",
+      "id": "B04-U08",
+      "type": "unseen_qcu",
+      "result": "incorrect"
     }
   ],
   "reference_file": "Pharmacy_coll4_Referentiel_maitre.md"

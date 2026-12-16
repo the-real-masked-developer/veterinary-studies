@@ -1723,6 +1723,15 @@
           "date": "2026-12-16",
           "type": "instruction_presented",
           "assessment": false
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B07-U01",
+          "response": "C",
+          "result": "correct",
+          "source": "P7/L2",
+          "topic": "default aqueous solvent"
         }
       ],
       "errors": [],
@@ -2127,8 +2136,8 @@
     ]
   },
   "unseen": {
-    "attempted": 63,
-    "correct": 56
+    "attempted": 64,
+    "correct": 57
   },
   "mock": {
     "attempted": 0,
@@ -4052,6 +4061,15 @@
       "unit": "5.3",
       "id": 37,
       "type": "annale",
+      "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B07",
+      "unit": "5.2",
+      "id": "B07-U01",
+      "type": "unseen_qcu",
       "result": "correct"
     }
   ],

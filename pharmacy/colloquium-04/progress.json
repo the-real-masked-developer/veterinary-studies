@@ -546,6 +546,14 @@
           "response": "B",
           "topic": "swelling disintegrants",
           "source": "S6"
+        },
+        {
+          "type": "predictive_qcu",
+          "id": "P02",
+          "date": "2026-12-17",
+          "result": "correct",
+          "topic": "magnesium oxide excipient classification",
+          "source": "P3/S5"
         }
       ],
       "errors": [],
@@ -5781,13 +5789,20 @@
       "unit": "4.2",
       "result": "correct",
       "date": "2026-12-17"
+    },
+    {
+      "event": "predictive_assessment",
+      "id": "P02",
+      "unit": "3.2",
+      "result": "correct",
+      "date": "2026-12-17"
     }
   ],
   "reference_file": "Pharmacy_coll4_Referentiel_maitre.md",
   "predictive_training": {
     "status": "active",
-    "attempted": 1,
-    "correct": 1,
+    "attempted": 2,
+    "correct": 2,
     "profile": {
       "version": 1,
       "analysis_date": "2026-12-17",
@@ -6032,6 +6047,14 @@
         "topic": "ointment depth of action: endodermal",
         "result": "correct",
         "source": "P4/M2",
+        "date": "2026-12-17"
+      },
+      {
+        "id": "P02",
+        "unit": "3.2",
+        "topic": "magnesium oxide excipient classification",
+        "result": "correct",
+        "source": "P3/S5",
         "date": "2026-12-17"
       }
     ]

@@ -8,7 +8,7 @@
     "M": "Semi-solid class",
     "L": "Liquid class"
   },
-  "current_block": "B06",
+  "current_block": "B07",
   "awaiting_authorization": true,
   "blocks": [
     {
@@ -1030,6 +1030,17 @@
           "topic": "W/O water content in course",
           "source": "M3",
           "retest_of": "B04-R04"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B04-R06",
+          "result": "correct",
+          "response": "B",
+          "source": "M3",
+          "topic": "course-specific nominal O/W and W/O water content",
+          "retest_of": "B04-R04",
+          "delayed": true
         }
       ],
       "errors": [
@@ -1043,7 +1054,9 @@
           "durable_validation_pending": true,
           "retest": "B04-R02",
           "failed_delayed_retest": "B04-R04",
-          "additional_retest": "B04-R05"
+          "additional_retest": "B04-R05",
+          "delayed_retest": "B04-R06",
+          "delayed_retest_result": "correct"
         },
         {
           "id": "B04-R04",
@@ -1053,10 +1066,12 @@
           "expected": "C",
           "resolved": true,
           "retest": "B04-R05",
-          "durable_validation_pending": true
+          "durable_validation_pending": true,
+          "delayed_retest": "B04-R06",
+          "delayed_retest_result": "correct"
         }
       ],
-      "next_review": "B06 or later: priority repeated O/W 70%, W/O 30% inversion, corrected but not durable; other physicochemical distinctions remain"
+      "next_review": "B06 delayed recall of O/W 70% and W/O 30% correct after recurrent inversions; no immediate remediation needed; later cumulative/next-session confirmation, other physicochemical distinctions remain."
     },
     {
       "id": "4.4",
@@ -1514,6 +1529,28 @@
           "topic": "Lassar formula modification",
           "source": "M8",
           "retest_of": "B05-R02"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B05-R04",
+          "result": "correct",
+          "response": "C",
+          "source": "M8",
+          "topic": "Lassar white petrolatum amount",
+          "retest_of": "B05-R02",
+          "delayed": true
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B05-R05",
+          "result": "correct",
+          "response": "D",
+          "source": "M8",
+          "topic": "Tormentillae extract and ammonium sulfobituminate quantities",
+          "retest_of": "B05-U05",
+          "delayed": true
         }
       ],
       "errors": [
@@ -1525,7 +1562,9 @@
           "expected": "3 g extract / 2 g ammonium sulfobituminate",
           "resolved": true,
           "durable_validation_pending": true,
-          "retest": "B05-R01"
+          "retest": "B05-R01",
+          "delayed_retest": "B05-R05",
+          "delayed_retest_result": "correct"
         },
         {
           "id": "B05-R02",
@@ -1535,20 +1574,118 @@
           "expected": "48 g",
           "resolved": true,
           "retest": "B05-R03",
-          "durable_validation_pending": true
+          "durable_validation_pending": true,
+          "delayed_retest": "B05-R04",
+          "delayed_retest_result": "correct"
         }
       ],
-      "next_review": "B06 or cumulative: Lassar 48 g white petrolatum, Tormentillae 3 g extract/2 g ammonium sulfobituminate; other recipes and methods"
+      "next_review": "B06 delayed recalls of Lassar 48 g petrolatum and Tormentillae 3 g/2 g correct; later cumulative/next-session confirmation and other recipe details."
     },
     {
       "id": "4.10",
       "block": "B06",
       "class": "Semi-solid",
       "sources": "P6/M7-8,L7",
-      "status": "non_etudie",
-      "evidence": [],
+      "status": "maitrise",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "instruction_presented",
+          "assessment": false
+        },
+        {
+          "date": "2026-12-16",
+          "type": "annale",
+          "id": 12,
+          "result": "correct",
+          "response": "B",
+          "source": "P6/M7",
+          "topic": "ex tempore"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "annale",
+          "id": 29,
+          "result": "correct",
+          "response": "C",
+          "source": "M7",
+          "topic": "lime liniment calcium soap"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B06-U01",
+          "result": "correct",
+          "response": "D",
+          "source": "M7",
+          "topic": "Vasolimenta preparation"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B06-U02",
+          "result": "correct",
+          "response": "A",
+          "source": "M7",
+          "topic": "alkaline phase and oil rancidity"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B06-U03",
+          "result": "correct",
+          "response": "B",
+          "source": "L7",
+          "topic": "Aqua Calicis ratio"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B06-U04",
+          "result": "correct",
+          "response": "C",
+          "source": "M7",
+          "topic": "disinfectant effects"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B06-U05",
+          "result": "correct",
+          "response": "D",
+          "source": "P6/M7",
+          "topic": "lime liniment composition and storage"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B06-U06",
+          "result": "correct",
+          "response": "A",
+          "source": "P6/M7",
+          "topic": "liniment forms"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B06-U07",
+          "result": "correct",
+          "response": "B",
+          "source": "M8",
+          "topic": "lime liniment dermatology uses"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B06-U08",
+          "result": "correct",
+          "response": "D",
+          "source": "M7",
+          "topic": "Saponimenta preparation"
+        }
+      ],
       "errors": [],
-      "next_review": null
+      "next_review": "Cumulative recall / next session: liniment local application, dispersing by vigorous shaking, oil bases and Olinimenta, stability and pharmacopoeial recipe; initial mastery validated, durable validation pending."
     },
     {
       "id": "5.1",
@@ -1847,7 +1984,9 @@
       56,
       31,
       32,
-      24
+      24,
+      12,
+      29
     ],
     "correct": [
       10,
@@ -1877,7 +2016,9 @@
       56,
       31,
       32,
-      24
+      24,
+      12,
+      29
     ],
     "incorrect": [],
     "documentary_flags": [
@@ -1923,8 +2064,8 @@
     ]
   },
   "unseen": {
-    "attempted": 52,
-    "correct": 45
+    "attempted": 63,
+    "correct": 56
   },
   "mock": {
     "attempted": 0,
@@ -3654,6 +3795,153 @@
       ],
       "remaining_validation": "Tormentillae and Lassar errors corrected after retest; delayed recall pending. B04 classification notion consolidated; repeated O/W/W/O water inversion corrected but delayed review needed. Individual base compositions and other recipe details remain for cumulative recall. Lanolin preparation wording unclear in M5.",
       "next_block": "B06"
+    },
+    {
+      "event": "block_started",
+      "date": "2026-12-16",
+      "block": "B06",
+      "authorized": true
+    },
+    {
+      "event": "instruction_presented",
+      "date": "2026-12-16",
+      "block": "B06",
+      "unit": "4.10"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B06",
+      "unit": "4.10",
+      "id": 12,
+      "type": "annale",
+      "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B06",
+      "unit": "4.10",
+      "id": 29,
+      "type": "annale",
+      "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B06",
+      "unit": "4.10",
+      "id": "B06-U01",
+      "type": "unseen_qcu",
+      "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B06",
+      "unit": "4.10",
+      "id": "B06-U02",
+      "type": "unseen_qcu",
+      "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B06",
+      "unit": "4.10",
+      "id": "B06-U03",
+      "type": "unseen_qcu",
+      "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B06",
+      "unit": "4.10",
+      "id": "B06-U04",
+      "type": "unseen_qcu",
+      "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B06",
+      "unit": "4.10",
+      "id": "B06-U05",
+      "type": "unseen_qcu",
+      "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B06",
+      "unit": "4.10",
+      "id": "B06-U06",
+      "type": "unseen_qcu",
+      "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B06",
+      "unit": "4.10",
+      "id": "B06-U07",
+      "type": "unseen_qcu",
+      "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B06",
+      "unit": "4.10",
+      "id": "B06-U08",
+      "type": "unseen_qcu",
+      "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B06",
+      "unit": "4.3",
+      "id": "B04-R06",
+      "type": "unseen_qcu",
+      "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B06",
+      "unit": "4.X2",
+      "id": "B05-R04",
+      "type": "unseen_qcu",
+      "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B06",
+      "unit": "4.X2",
+      "id": "B05-R05",
+      "type": "unseen_qcu",
+      "result": "correct"
+    },
+    {
+      "event": "block_learning_completed",
+      "date": "2026-12-16",
+      "block": "B06",
+      "coverage": "1/1",
+      "annales_evaluable": "2/2",
+      "annales_non_evaluable": [],
+      "unseen": "8/8",
+      "initial_block_score": "10/10",
+      "block_only_score": "10/10",
+      "interblock_recalls": "3/3",
+      "session_score": "13/13",
+      "mastered_units": [
+        "4.10"
+      ],
+      "remaining_validation": "Initial mastery of liniments validated, later recall required. B04 emulsion ratios and B05 Lassar/Tormentillae composition delayed recalls all correct; later confirmation of durability, no whole-unit consolidation. Solid and Semi-solid instruction complete; Liquid not started.",
+      "next_block": "B07"
     }
   ],
   "reference_file": "Pharmacy_coll4_Referentiel_maitre.md"

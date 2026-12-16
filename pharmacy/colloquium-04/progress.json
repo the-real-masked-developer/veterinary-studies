@@ -1994,6 +1994,14 @@
           "result": "correct",
           "source": "P7-8/L3",
           "topic": "complete external versus oral drops classification"
+        },
+        {
+          "type": "predictive_qcu",
+          "id": "P04",
+          "date": "2026-12-17",
+          "result": "correct",
+          "topic": "gargle drops substance classes",
+          "source": "L3"
         }
       ],
       "errors": [],
@@ -5822,13 +5830,20 @@
       "unit": "4.X2",
       "result": "incorrect",
       "date": "2026-12-17"
+    },
+    {
+      "event": "predictive_assessment",
+      "id": "P04",
+      "unit": "6.2",
+      "result": "correct",
+      "date": "2026-12-17"
     }
   ],
   "reference_file": "Pharmacy_coll4_Referentiel_maitre.md",
   "predictive_training": {
     "status": "active",
-    "attempted": 3,
-    "correct": 2,
+    "attempted": 4,
+    "correct": 3,
     "profile": {
       "version": 1,
       "analysis_date": "2026-12-17",
@@ -6099,6 +6114,14 @@
         "response": "C",
         "correct": "B",
         "source": "M8",
+        "date": "2026-12-17"
+      },
+      {
+        "id": "P04",
+        "unit": "6.2",
+        "topic": "gargle drops substance classes",
+        "result": "correct",
+        "source": "L3",
         "date": "2026-12-17"
       }
     ]

@@ -1211,10 +1211,34 @@
       "block": "B05",
       "class": "Semi-solid",
       "sources": "M6",
-      "status": "non_etudie",
-      "evidence": [],
+      "status": "etudie",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "instruction_presented",
+          "assessment": false
+        },
+        {
+          "date": "2026-12-16",
+          "type": "annale",
+          "id": 34,
+          "result": "correct",
+          "response": "C",
+          "topic": "aqueous eye ointment shelf life",
+          "source": "M6"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "annale",
+          "id": 53,
+          "result": "correct",
+          "response": "C",
+          "topic": "refrigerated aqueous preservative-free ointment shelf life",
+          "source": "M6"
+        }
+      ],
       "errors": [],
-      "next_review": null
+      "next_review": "B05 end: anhydrous eye ointments, standard aqueous preservative-free limit"
     },
     {
       "id": "4.9",
@@ -1533,7 +1557,9 @@
       45,
       48,
       26,
-      52
+      52,
+      34,
+      53
     ],
     "correct": [
       10,
@@ -1553,7 +1579,9 @@
       25,
       48,
       26,
-      52
+      52,
+      34,
+      53
     ],
     "incorrect": [],
     "documentary_flags": [
@@ -3094,6 +3122,24 @@
       "unit": "4.8",
       "id": "B05-U01",
       "type": "unseen_qcu",
+      "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B05",
+      "unit": "4.X1",
+      "id": 34,
+      "type": "annale",
+      "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B05",
+      "unit": "4.X1",
+      "id": 53,
+      "type": "annale",
       "result": "correct"
     }
   ],

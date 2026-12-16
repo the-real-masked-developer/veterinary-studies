@@ -9,7 +9,7 @@
     "L": "Liquid class"
   },
   "current_block": "B04",
-  "awaiting_authorization": true,
+  "awaiting_authorization": false,
   "blocks": [
     {
       "id": "B01",
@@ -868,30 +868,48 @@
       "block": "B04",
       "class": "Semi-solid",
       "sources": "P4/M1,8-9",
-      "status": "non_etudie",
-      "evidence": [],
+      "status": "etudie",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "instruction_presented",
+          "assessment": false
+        }
+      ],
       "errors": [],
-      "next_review": null
+      "next_review": "B04 initial and cumulative validation"
     },
     {
       "id": "4.2",
       "block": "B04",
       "class": "Semi-solid",
       "sources": "P4/M2",
-      "status": "non_etudie",
-      "evidence": [],
+      "status": "etudie",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "instruction_presented",
+          "assessment": false
+        }
+      ],
       "errors": [],
-      "next_review": null
+      "next_review": "B04 initial and cumulative validation"
     },
     {
       "id": "4.3",
       "block": "B04",
       "class": "Semi-solid",
       "sources": "P4/M2-3",
-      "status": "non_etudie",
-      "evidence": [],
+      "status": "etudie",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "instruction_presented",
+          "assessment": false
+        }
+      ],
       "errors": [],
-      "next_review": null
+      "next_review": "B04 initial and cumulative validation"
     },
     {
       "id": "4.4",
@@ -2581,6 +2599,18 @@
       "mastered_units": [],
       "remaining_validation": "Coverage complete; full-unit mastery not inferred from partial tests; delayed review cocoa butter and untested details",
       "next_block": "B04"
+    },
+    {
+      "event": "instruction_presented",
+      "date": "2026-12-16",
+      "block": "B04",
+      "units": [
+        "4.1",
+        "4.2",
+        "4.3"
+      ],
+      "assessment": "pending",
+      "next": "B04 first QCU; then 4.4–4.7"
     }
   ],
   "reference_file": "Pharmacy_coll4_Referentiel_maitre.md"

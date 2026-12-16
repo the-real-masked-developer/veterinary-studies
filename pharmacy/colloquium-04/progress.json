@@ -1913,6 +1913,15 @@
           "source": "P7/L3",
           "topic": "nasal drop isotonicity and microbiological stability",
           "reason": "Nasal drops listed, but specific isotonicity and microbial requirements absent from supplied documents."
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B07-U10",
+          "response": "B",
+          "result": "correct",
+          "source": "P7-8/L3",
+          "topic": "external gargles contrasted with oral drop classes"
         }
       ],
       "errors": [],
@@ -1929,6 +1938,15 @@
           "date": "2026-12-16",
           "type": "instruction_presented",
           "assessment": false
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B07-U10",
+          "response": "B",
+          "result": "correct",
+          "source": "P7-8/L3",
+          "topic": "external gargles contrasted with oral drop classes"
         }
       ],
       "errors": [],
@@ -2282,8 +2300,8 @@
     ]
   },
   "unseen": {
-    "attempted": 72,
-    "correct": 65
+    "attempted": 73,
+    "correct": 66
   },
   "mock": {
     "attempted": 0,
@@ -4331,6 +4349,18 @@
       "block": "B07",
       "unit": "6.1",
       "id": "B07-U09",
+      "type": "unseen_qcu",
+      "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B07",
+      "unit": "6.2",
+      "related_units": [
+        "6.3"
+      ],
+      "id": "B07-U10",
       "type": "unseen_qcu",
       "result": "correct"
     }

@@ -1035,10 +1035,20 @@
           "self_corrected_before_feedback": true,
           "source": "P5/M1,5",
           "topic": "macrogols as a hydrophilic base; starch as gelling component"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B04-U07",
+          "result": "correct",
+          "response": "D",
+          "source": "P5/M1,4–5",
+          "topic": "hydrophilic versus hydrophobic versus water-emulsifying bases",
+          "retest_of": 48
         }
       ],
       "errors": [],
-      "next_review": "B04 delayed check hydrophilic vs hydrophobic and gelling-agent distinction after self-correction"
+      "next_review": "B05 or cumulative: examples and distinction retained; Q33 remains ambiguous"
     },
     {
       "id": "4.6",
@@ -1511,8 +1521,8 @@
     ]
   },
   "unseen": {
-    "attempted": 31,
-    "correct": 28
+    "attempted": 32,
+    "correct": 29
   },
   "mock": {
     "attempted": 0,
@@ -2913,6 +2923,15 @@
       "block": "B04",
       "unit": "4.4",
       "id": "B04-U06",
+      "type": "unseen_qcu",
+      "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B04",
+      "unit": "4.5",
+      "id": "B04-U07",
       "type": "unseen_qcu",
       "result": "correct"
     }

@@ -1878,6 +1878,15 @@
           "source": "L3",
           "topic": "usual oral drop ingredients",
           "reason": "B is best-supported for plant extracts and essential oils, but the unqualified potent-substances wording is not fully supported; source excludes lists A/B/N. C is not established."
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B07-U09",
+          "response": "A",
+          "result": "correct",
+          "source": "P7/L3",
+          "topic": "oral drops characteristics, administration and exclusions"
         }
       ],
       "errors": [],
@@ -2273,8 +2282,8 @@
     ]
   },
   "unseen": {
-    "attempted": 71,
-    "correct": 64
+    "attempted": 72,
+    "correct": 65
   },
   "mock": {
     "attempted": 0,
@@ -4313,6 +4322,15 @@
       "block": "B07",
       "unit": "6.4",
       "id": "B07-U08",
+      "type": "unseen_qcu",
+      "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B07",
+      "unit": "6.1",
+      "id": "B07-U09",
       "type": "unseen_qcu",
       "result": "correct"
     }

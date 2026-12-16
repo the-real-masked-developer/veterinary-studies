@@ -1916,6 +1916,15 @@
           "date": "2026-12-16",
           "type": "instruction_presented",
           "assessment": false
+        },
+        {
+          "date": "2026-12-16",
+          "type": "annale",
+          "id": 3,
+          "response": "B",
+          "result": "correct",
+          "source": "P8/L3",
+          "topic": "usual single dose in drops"
         }
       ],
       "errors": [],
@@ -2139,7 +2148,8 @@
       29,
       1,
       2,
-      37
+      37,
+      3
     ],
     "correct": [
       10,
@@ -2174,7 +2184,8 @@
       29,
       1,
       2,
-      37
+      37,
+      3
     ],
     "incorrect": [],
     "documentary_flags": [
@@ -4217,6 +4228,15 @@
       ],
       "coverage": "10/10",
       "assessment": "in progress"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B07",
+      "unit": "6.4",
+      "id": 3,
+      "type": "annale",
+      "result": "correct"
     }
   ],
   "reference_file": "Pharmacy_coll4_Referentiel_maitre.md"

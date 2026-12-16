@@ -1274,10 +1274,47 @@
           "response": "B",
           "topic": "paraffin consistency adjustment",
           "source": "M4"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "partial_instruction_presented",
+          "topics": [
+            "Eucerin I/II, cholesterol ointment, Lekobaza"
+          ],
+          "remaining": [
+            "animal/vegetable fats, fat-free bases"
+          ]
+        },
+        {
+          "date": "2026-12-16",
+          "type": "annale",
+          "id": 30,
+          "result": "correct",
+          "response": "D",
+          "topic": "Lekobaza water binding",
+          "source": "M4"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "annale",
+          "id": 55,
+          "result": "correct",
+          "response": "C",
+          "topic": "Lekobaza emulsion types",
+          "source": "M4"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B05-U02",
+          "result": "correct",
+          "response": "B",
+          "topic": "Eucerin II formula compared with I and cholesterol ointment",
+          "source": "P6/M4"
         }
       ],
       "errors": [],
-      "next_review": "B05: remaining bases and formulations"
+      "next_review": "B05: animal/vegetable fats, fat-free bases; test formulas and interactions"
     },
     {
       "id": "4.X2",
@@ -1590,7 +1627,9 @@
       34,
       53,
       28,
-      35
+      35,
+      30,
+      55
     ],
     "correct": [
       10,
@@ -1614,7 +1653,9 @@
       34,
       53,
       28,
-      35
+      35,
+      30,
+      55
     ],
     "incorrect": [],
     "documentary_flags": [
@@ -1660,8 +1701,8 @@
     ]
   },
   "unseen": {
-    "attempted": 38,
-    "correct": 34
+    "attempted": 39,
+    "correct": 35
   },
   "mock": {
     "attempted": 0,
@@ -3191,6 +3232,33 @@
       "unit": "4.9",
       "id": 35,
       "type": "annale",
+      "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B05",
+      "unit": "4.9",
+      "id": 30,
+      "type": "annale",
+      "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B05",
+      "unit": "4.9",
+      "id": 55,
+      "type": "annale",
+      "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B05",
+      "unit": "4.9",
+      "id": "B05-U02",
+      "type": "unseen_qcu",
       "result": "correct"
     }
   ],

@@ -1868,6 +1868,16 @@
           "date": "2026-12-16",
           "type": "instruction_presented",
           "assessment": false
+        },
+        {
+          "date": "2026-12-16",
+          "type": "annale",
+          "id": 38,
+          "response": "C",
+          "result": "non_evaluable",
+          "source": "L3",
+          "topic": "usual oral drop ingredients",
+          "reason": "B is best-supported for plant extracts and essential oils, but the unqualified potent-substances wording is not fully supported; source excludes lists A/B/N. C is not established."
         }
       ],
       "errors": [],
@@ -2149,7 +2159,8 @@
       1,
       2,
       37,
-      3
+      3,
+      38
     ],
     "correct": [
       10,
@@ -2227,7 +2238,8 @@
       23,
       36,
       33,
-      45
+      45,
+      38
     ]
   },
   "unseen": {
@@ -4237,6 +4249,15 @@
       "id": 3,
       "type": "annale",
       "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B07",
+      "unit": "6.1",
+      "id": 38,
+      "type": "annale",
+      "result": "non_evaluable"
     }
   ],
   "reference_file": "Pharmacy_coll4_Referentiel_maitre.md"

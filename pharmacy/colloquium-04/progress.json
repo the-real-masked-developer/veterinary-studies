@@ -978,6 +978,15 @@
           "response": "A",
           "source": "M3",
           "topic": "water number definition 100g 24h"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B04-U06",
+          "result": "correct",
+          "response": "C",
+          "source": "M3",
+          "topic": "ideal ointment base compatibility durability adhesion and absence of independent pharmacological effect"
         }
       ],
       "errors": [],
@@ -1502,8 +1511,8 @@
     ]
   },
   "unseen": {
-    "attempted": 30,
-    "correct": 27
+    "attempted": 31,
+    "correct": 28
   },
   "mock": {
     "attempted": 0,
@@ -2897,6 +2906,15 @@
       "id": "B04-U05",
       "type": "unseen_qcu",
       "result": "incorrect"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B04",
+      "unit": "4.4",
+      "id": "B04-U06",
+      "type": "unseen_qcu",
+      "result": "correct"
     }
   ],
   "reference_file": "Pharmacy_coll4_Referentiel_maitre.md"

@@ -2006,6 +2006,15 @@
           "date": "2026-12-16",
           "type": "instruction_presented",
           "assessment": false
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B07-U11",
+          "response": "C",
+          "result": "correct",
+          "source": "L4",
+          "topic": "syrup high osmotic pressure and microbial development"
         }
       ],
       "errors": [],
@@ -2300,8 +2309,8 @@
     ]
   },
   "unseen": {
-    "attempted": 73,
-    "correct": 66
+    "attempted": 74,
+    "correct": 67
   },
   "mock": {
     "attempted": 0,
@@ -4361,6 +4370,15 @@
         "6.3"
       ],
       "id": "B07-U10",
+      "type": "unseen_qcu",
+      "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B07",
+      "unit": "6.X",
+      "id": "B07-U11",
       "type": "unseen_qcu",
       "result": "correct"
     }

@@ -1360,7 +1360,7 @@
       "block": "B05",
       "class": "Semi-solid",
       "sources": "P5-6/M3-5",
-      "status": "etudie",
+      "status": "fragile",
       "evidence": [
         {
           "date": "2026-12-16",
@@ -1479,10 +1479,30 @@
           "response": "A",
           "topic": "Lekobaza interactions",
           "source": "M4"
+        },
+        {
+          "type": "predictive_qcu",
+          "id": "P06",
+          "date": "2026-12-17",
+          "result": "incorrect",
+          "response": "B",
+          "correct": "D",
+          "topic": "Eucerin I alcohol component distinction",
+          "source": "P6/M4"
         }
       ],
-      "errors": [],
-      "next_review": "cumulative recall: Eucerin I, exact cholesterol composition, PEG ratio, glycerol recipe, waxes, lanolin ratio and adverse effects"
+      "errors": [
+        {
+          "id": "P06",
+          "type": "composition_confusion",
+          "topic": "Eucerin I vs II alcohol components",
+          "response": "cetyl alcohol",
+          "expected": "cetostearyl alcohol",
+          "resolved": false,
+          "durable_validation_pending": true
+        }
+      ],
+      "next_review": "predictive recall after Q10"
     },
     {
       "id": "4.X2",
@@ -5864,12 +5884,19 @@
       "unit": "3.X2",
       "result": "incorrect",
       "date": "2026-12-17"
+    },
+    {
+      "event": "predictive_assessment",
+      "id": "P06",
+      "unit": "4.9",
+      "result": "incorrect",
+      "date": "2026-12-17"
     }
   ],
   "reference_file": "Pharmacy_coll4_Referentiel_maitre.md",
   "predictive_training": {
     "status": "active",
-    "attempted": 5,
+    "attempted": 6,
     "correct": 3,
     "profile": {
       "version": 1,
@@ -6120,6 +6147,13 @@
         "topic": "suppository storage maximum temperature",
         "due_after_predictive_attempt": 9,
         "status": "pending"
+      },
+      {
+        "origin": "P06",
+        "unit": "4.9",
+        "topic": "Eucerin I vs II alcohol components",
+        "due_after_predictive_attempt": 10,
+        "status": "pending"
       }
     ],
     "prior_unseen_score_preserved": true,
@@ -6166,6 +6200,16 @@
         "response": "D",
         "correct": "B",
         "source": "S10",
+        "date": "2026-12-17"
+      },
+      {
+        "id": "P06",
+        "unit": "4.9",
+        "topic": "Eucerin I alcohol component distinction",
+        "result": "incorrect",
+        "response": "B",
+        "correct": "D",
+        "source": "P6/M4",
         "date": "2026-12-17"
       }
     ]

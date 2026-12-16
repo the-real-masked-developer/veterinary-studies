@@ -9,7 +9,7 @@
     "L": "Liquid class"
   },
   "current_block": "FINAL_CONSOLIDATION",
-  "awaiting_authorization": true,
+  "awaiting_authorization": false,
   "blocks": [
     {
       "id": "B01",
@@ -963,6 +963,14 @@
           "response": "B",
           "source": "M2",
           "topic": "epidermal ointment examples and actions"
+        },
+        {
+          "type": "predictive_qcu",
+          "id": "P01",
+          "date": "2026-12-17",
+          "result": "correct",
+          "topic": "ointment depth of action: endodermal",
+          "source": "P4/M2"
         }
       ],
       "errors": [],
@@ -5766,13 +5774,20 @@
       "validation": "descriptive internal split, not independent prediction",
       "assessment_started": false,
       "awaiting_authorization": true
+    },
+    {
+      "event": "predictive_assessment",
+      "id": "P01",
+      "unit": "4.2",
+      "result": "correct",
+      "date": "2026-12-17"
     }
   ],
   "reference_file": "Pharmacy_coll4_Referentiel_maitre.md",
   "predictive_training": {
-    "status": "profile_ready_awaiting_authorization",
-    "attempted": 0,
-    "correct": 0,
+    "status": "active",
+    "attempted": 1,
+    "correct": 1,
     "profile": {
       "version": 1,
       "analysis_date": "2026-12-17",
@@ -6009,6 +6024,16 @@
       }
     },
     "review_queue": [],
-    "prior_unseen_score_preserved": true
+    "prior_unseen_score_preserved": true,
+    "attempts": [
+      {
+        "id": "P01",
+        "unit": "4.2",
+        "topic": "ointment depth of action: endodermal",
+        "result": "correct",
+        "source": "P4/M2",
+        "date": "2026-12-17"
+      }
+    ]
   }
 }

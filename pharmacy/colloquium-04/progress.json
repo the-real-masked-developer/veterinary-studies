@@ -1038,6 +1038,15 @@
           "response": "B",
           "source": "P5/M1,9",
           "topic": "poultice heat-retaining hydrophilic base"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "annale",
+          "id": 52,
+          "result": "correct",
+          "response": "C",
+          "source": "M3",
+          "topic": "paste solid content threshold >=25%"
         }
       ],
       "errors": [],
@@ -1379,7 +1388,8 @@
       33,
       45,
       48,
-      26
+      26,
+      52
     ],
     "correct": [
       10,
@@ -1398,7 +1408,8 @@
       27,
       25,
       48,
-      26
+      26,
+      52
     ],
     "incorrect": [],
     "documentary_flags": [
@@ -2794,6 +2805,14 @@
       "block": "B04",
       "unit": "4.7",
       "annale": 26,
+      "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B04",
+      "unit": "4.7",
+      "annale": 52,
       "result": "correct"
     }
   ],

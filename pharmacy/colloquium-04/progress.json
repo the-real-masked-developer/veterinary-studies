@@ -1029,6 +1029,15 @@
           "date": "2026-12-16",
           "type": "instruction_presented",
           "assessment": false
+        },
+        {
+          "date": "2026-12-16",
+          "type": "annale",
+          "id": 26,
+          "result": "correct",
+          "response": "B",
+          "source": "P5/M1,9",
+          "topic": "poultice heat-retaining hydrophilic base"
         }
       ],
       "errors": [],
@@ -1369,7 +1378,8 @@
       25,
       33,
       45,
-      48
+      48,
+      26
     ],
     "correct": [
       10,
@@ -1387,7 +1397,8 @@
       51,
       27,
       25,
-      48
+      48,
+      26
     ],
     "incorrect": [],
     "documentary_flags": [
@@ -2776,6 +2787,14 @@
       ],
       "assessment": "pending",
       "next": "remaining annales and discriminating QCU with B03 delayed recall"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B04",
+      "unit": "4.7",
+      "annale": 26,
+      "result": "correct"
     }
   ],
   "reference_file": "Pharmacy_coll4_Referentiel_maitre.md"

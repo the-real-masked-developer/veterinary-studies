@@ -1828,7 +1828,7 @@
       "block": "B07",
       "class": "Liquid",
       "sources": "P7/L2",
-      "status": "etudie",
+      "status": "maitrise",
       "evidence": [
         {
           "date": "2026-12-16",
@@ -1852,10 +1852,19 @@
           "result": "correct",
           "source": "L2",
           "topic": "corrigens concentrations"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B07-U13",
+          "response": "B",
+          "result": "correct",
+          "source": "L2",
+          "topic": "reduce solvent by corrigens amount"
         }
       ],
       "errors": [],
-      "next_review": "B07 initial assessment"
+      "next_review": "later block / next session: household measures, corrigens concentration and solvent adjustment; examples to reactivate"
     },
     {
       "id": "6.1",
@@ -2318,8 +2327,8 @@
     ]
   },
   "unseen": {
-    "attempted": 75,
-    "correct": 68
+    "attempted": 76,
+    "correct": 69
   },
   "mock": {
     "attempted": 0,
@@ -4397,6 +4406,15 @@
       "block": "B07",
       "unit": "6.1",
       "id": "B07-U12",
+      "type": "unseen_qcu",
+      "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B07",
+      "unit": "5.5",
+      "id": "B07-U13",
       "type": "unseen_qcu",
       "result": "correct"
     }

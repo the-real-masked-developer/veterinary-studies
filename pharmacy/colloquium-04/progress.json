@@ -2076,6 +2076,24 @@
           "date": "2026-12-16",
           "type": "instruction_presented",
           "assessment": false
+        },
+        {
+          "date": "2026-12-16",
+          "type": "annale",
+          "id": 14,
+          "response": "B",
+          "result": "non_evaluable",
+          "topic": "surface film mechanism not documented",
+          "source": "P8/L4"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B08-U03",
+          "response": "B",
+          "result": "correct",
+          "topic": "internal use and redispersion",
+          "source": "P8/L4"
         }
       ],
       "errors": [],
@@ -2086,16 +2104,43 @@
       "block": "B08",
       "class": "Liquid",
       "sources": "P8/L4",
-      "status": "etudie",
+      "status": "maitrise",
       "evidence": [
         {
           "date": "2026-12-16",
           "type": "instruction_presented",
           "assessment": false
+        },
+        {
+          "date": "2026-12-16",
+          "type": "annale",
+          "id": 39,
+          "response": "B",
+          "result": "correct",
+          "topic": "mixture instability",
+          "source": "P8"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B08-U01",
+          "response": "C",
+          "result": "correct",
+          "topic": "filtration exception",
+          "source": "P8/P7"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B08-U02",
+          "response": "D",
+          "result": "correct",
+          "topic": "adjuvants and examples",
+          "source": "L4"
         }
       ],
       "errors": [],
-      "next_review": "B08 initial assessment / cumulative recall"
+      "next_review": "later block: storage, label, corrigentia/adjuvantia"
     },
     {
       "id": "7.3",
@@ -2108,6 +2153,15 @@
           "date": "2026-12-16",
           "type": "instruction_presented",
           "assessment": false
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B08-U04",
+          "response": "A",
+          "result": "correct",
+          "topic": "mixture spoon doses",
+          "source": "P7-8/L2/L4"
         }
       ],
       "errors": [],
@@ -2348,7 +2402,9 @@
       37,
       3,
       38,
-      54
+      54,
+      39,
+      14
     ],
     "correct": [
       10,
@@ -2384,7 +2440,8 @@
       1,
       2,
       37,
-      3
+      3,
+      39
     ],
     "incorrect": [],
     "documentary_flags": [
@@ -2428,12 +2485,13 @@
       33,
       45,
       38,
-      54
+      54,
+      14
     ]
   },
   "unseen": {
-    "attempted": 78,
-    "correct": 71
+    "attempted": 82,
+    "correct": 75
   },
   "mock": {
     "attempted": 0,
@@ -4574,6 +4632,60 @@
       "coverage": "13/13",
       "assessment": "pending",
       "source_check": "P8-10/L4-5; spoon values P7/L2"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B08",
+      "unit": "7.2",
+      "id": 39,
+      "type": "annale",
+      "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B08",
+      "unit": "7.1",
+      "id": 14,
+      "type": "annale",
+      "result": "non_evaluable"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B08",
+      "unit": "7.2",
+      "id": "B08-U01",
+      "type": "unseen_qcu",
+      "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B08",
+      "unit": "7.2",
+      "id": "B08-U02",
+      "type": "unseen_qcu",
+      "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B08",
+      "unit": "7.1",
+      "id": "B08-U03",
+      "type": "unseen_qcu",
+      "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B08",
+      "unit": "7.3",
+      "id": "B08-U04",
+      "type": "unseen_qcu",
+      "result": "correct"
     }
   ],
   "reference_file": "Pharmacy_coll4_Referentiel_maitre.md"

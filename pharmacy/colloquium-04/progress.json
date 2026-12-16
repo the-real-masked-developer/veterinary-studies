@@ -934,20 +934,32 @@
       "block": "B04",
       "class": "Semi-solid",
       "sources": "P4-5/M3",
-      "status": "non_etudie",
-      "evidence": [],
+      "status": "etudie",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "instruction_presented",
+          "assessment": false
+        }
+      ],
       "errors": [],
-      "next_review": null
+      "next_review": "B04 initial and cumulative validation"
     },
     {
       "id": "4.5",
       "block": "B04",
       "class": "Semi-solid",
       "sources": "P5/M1,3-5",
-      "status": "non_etudie",
-      "evidence": [],
+      "status": "etudie",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "instruction_presented",
+          "assessment": false
+        }
+      ],
       "errors": [],
-      "next_review": null
+      "next_review": "B04 initial and cumulative validation"
     },
     {
       "id": "4.6",
@@ -2648,6 +2660,17 @@
       "id": "B04-U01",
       "type": "unseen_qcu",
       "result": "correct"
+    },
+    {
+      "event": "instruction_presented",
+      "date": "2026-12-16",
+      "block": "B04",
+      "units": [
+        "4.4",
+        "4.5"
+      ],
+      "assessment": "pending",
+      "next": "B04 base-related annales and recall, then 4.6–4.7"
     }
   ],
   "reference_file": "Pharmacy_coll4_Referentiel_maitre.md"

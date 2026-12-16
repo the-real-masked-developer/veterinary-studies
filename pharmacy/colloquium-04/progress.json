@@ -1246,9 +1246,38 @@
       "class": "Semi-solid",
       "sources": "P5-6/M3-5",
       "status": "non_etudie",
-      "evidence": [],
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "partial_instruction_presented",
+          "topics": [
+            "petrolatum, paraffins, waxes"
+          ],
+          "remaining": [
+            "Eucerin, cholesterol ointment, Lekobaza, animal and vegetable fats, fat-free bases"
+          ]
+        },
+        {
+          "date": "2026-12-16",
+          "type": "annale",
+          "id": 28,
+          "result": "correct",
+          "response": "B",
+          "topic": "petrolatum chemical stability",
+          "source": "M4"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "annale",
+          "id": 35,
+          "result": "correct",
+          "response": "B",
+          "topic": "paraffin consistency adjustment",
+          "source": "M4"
+        }
+      ],
       "errors": [],
-      "next_review": null
+      "next_review": "B05: remaining bases and formulations"
     },
     {
       "id": "4.X2",
@@ -1559,7 +1588,9 @@
       26,
       52,
       34,
-      53
+      53,
+      28,
+      35
     ],
     "correct": [
       10,
@@ -1581,7 +1612,9 @@
       26,
       52,
       34,
-      53
+      53,
+      28,
+      35
     ],
     "incorrect": [],
     "documentary_flags": [
@@ -3139,6 +3172,24 @@
       "block": "B05",
       "unit": "4.X1",
       "id": 53,
+      "type": "annale",
+      "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B05",
+      "unit": "4.9",
+      "id": 28,
+      "type": "annale",
+      "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B05",
+      "unit": "4.9",
+      "id": 35,
       "type": "annale",
       "result": "correct"
     }

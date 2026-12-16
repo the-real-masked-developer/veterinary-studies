@@ -9,7 +9,7 @@
     "L": "Liquid class"
   },
   "current_block": "B09",
-  "awaiting_authorization": true,
+  "awaiting_authorization": false,
   "blocks": [
     {
       "id": "B01",
@@ -2558,6 +2558,17 @@
           "topic": "methyl hydroxybenzoate 10 parts",
           "source": "L5",
           "retest_of": "B08-U15"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B08-R01",
+          "response": "D",
+          "result": "correct",
+          "topic": "methyl:propyl preservative ratio",
+          "source": "L5",
+          "delayed": true,
+          "retest_of": "B08-U15"
         }
       ],
       "errors": [
@@ -2569,20 +2580,112 @@
           "expected": "10:1",
           "resolved": true,
           "retest": "B08-U19",
-          "durable_validation_pending": true
+          "durable_validation_pending": false,
+          "delayed_retest": "B08-R01"
         }
       ],
-      "next_review": "B09 / final cumulative recall: corrected same-session; delayed retest pending"
+      "next_review": "ratio recalled successfully at B09; full unit validation pending"
     },
     {
       "id": "8.X1",
       "block": "B09",
       "class": "Liquid",
       "sources": "L6",
-      "status": "non_etudie",
-      "evidence": [],
-      "errors": [],
-      "next_review": null
+      "status": "etudie",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "instruction_presented",
+          "assessment": false
+        },
+        {
+          "date": "2026-12-16",
+          "type": "annale",
+          "id": 6,
+          "response": "C",
+          "result": "correct",
+          "topic": "IV hypertonicity; best supported option; slightly specifies pH in L6",
+          "source": "L6"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "annale",
+          "id": 42,
+          "response": "B",
+          "result": "correct",
+          "topic": "aseptic conditions universal; ex tempore only for some",
+          "source": "L6"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "annale",
+          "id": 43,
+          "response": "B",
+          "result": "correct",
+          "topic": "hyperosmotic fluids, dehydration",
+          "source": "L6"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B09-U01",
+          "response": "C",
+          "result": "correct",
+          "topic": "injection solvents",
+          "source": "L6"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B09-U02",
+          "response": "C",
+          "result": "incorrect",
+          "topic": "SC/IM isotonic near neutral",
+          "source": "L6",
+          "correct": "D"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B09-U03",
+          "response": "C",
+          "result": "correct",
+          "topic": "Injectabilia presentations and types",
+          "source": "L6"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B09-U04",
+          "response": "A",
+          "result": "correct",
+          "topic": "IV hypertonicity and pH deviation",
+          "source": "L6"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B09-U05",
+          "response": "B",
+          "result": "correct",
+          "topic": "SC/IM isotonic near neutral",
+          "source": "L6",
+          "retest_of": "B09-U02"
+        }
+      ],
+      "errors": [
+        {
+          "id": "B09-U02",
+          "type": "route_requirement_confusion",
+          "topic": "SC/IM tonicity",
+          "response": "hypertonic",
+          "expected": "isotonic",
+          "resolved": true,
+          "retest": "B09-U05",
+          "durable_validation_pending": true
+        }
+      ],
+      "next_review": "final cumulative recall: SC/IM versus IV, other infusion and injection requirements"
     },
     {
       "id": "8.X2",
@@ -2657,7 +2760,10 @@
       41,
       57,
       5,
-      40
+      40,
+      6,
+      42,
+      43
     ],
     "correct": [
       10,
@@ -2699,7 +2805,10 @@
       41,
       57,
       5,
-      40
+      40,
+      6,
+      42,
+      43
     ],
     "incorrect": [],
     "documentary_flags": [
@@ -2749,8 +2858,8 @@
     ]
   },
   "unseen": {
-    "attempted": 100,
-    "correct": 91
+    "attempted": 106,
+    "correct": 96
   },
   "mock": {
     "attempted": 0,
@@ -5194,6 +5303,103 @@
       ],
       "remaining_validation": "Two errors corrected in same-session retests; delayed validation pending for mucilage preparation exception and preservative ratio. B07 two delayed retrievals correct; no whole-unit durable claims. Cumulative recall of untested details pending.",
       "next_block": "B09"
+    },
+    {
+      "event": "block_started",
+      "date": "2026-12-16",
+      "block": "B09",
+      "authorized": true
+    },
+    {
+      "event": "instruction_presented",
+      "date": "2026-12-16",
+      "block": "B09",
+      "units": [
+        "8.X1"
+      ]
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B09",
+      "unit": "8.X1",
+      "id": 6,
+      "type": "annale",
+      "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B09",
+      "unit": "8.X1",
+      "id": 42,
+      "type": "annale",
+      "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B09",
+      "unit": "8.X1",
+      "id": 43,
+      "type": "annale",
+      "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B09",
+      "unit": "8.X1",
+      "id": "B09-U01",
+      "type": "unseen_qcu",
+      "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B09",
+      "unit": "8.X1",
+      "id": "B09-U02",
+      "type": "unseen_qcu",
+      "result": "incorrect"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B09",
+      "unit": "8.10",
+      "id": "B08-R01",
+      "type": "unseen_qcu",
+      "result": "correct",
+      "delayed": true,
+      "origin_block": "B08"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B09",
+      "unit": "8.X1",
+      "id": "B09-U03",
+      "type": "unseen_qcu",
+      "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B09",
+      "unit": "8.X1",
+      "id": "B09-U04",
+      "type": "unseen_qcu",
+      "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B09",
+      "unit": "8.X1",
+      "id": "B09-U05",
+      "type": "unseen_qcu",
+      "result": "correct"
     }
   ],
   "reference_file": "Pharmacy_coll4_Referentiel_maitre.md"

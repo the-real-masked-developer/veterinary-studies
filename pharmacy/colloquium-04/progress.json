@@ -1887,6 +1887,15 @@
           "result": "correct",
           "source": "P7/L3",
           "topic": "oral drops characteristics, administration and exclusions"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B07-U12",
+          "response": "D",
+          "result": "correct",
+          "source": "L3",
+          "topic": "usual oral drop ingredients and list exclusions, clarification after annale 38"
         }
       ],
       "errors": [],
@@ -2309,8 +2318,8 @@
     ]
   },
   "unseen": {
-    "attempted": 74,
-    "correct": 67
+    "attempted": 75,
+    "correct": 68
   },
   "mock": {
     "attempted": 0,
@@ -4379,6 +4388,15 @@
       "block": "B07",
       "unit": "6.X",
       "id": "B07-U11",
+      "type": "unseen_qcu",
+      "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B07",
+      "unit": "6.1",
+      "id": "B07-U12",
       "type": "unseen_qcu",
       "result": "correct"
     }

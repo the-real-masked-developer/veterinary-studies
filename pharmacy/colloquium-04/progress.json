@@ -1930,7 +1930,7 @@
       "block": "B07",
       "class": "Liquid",
       "sources": "P8/L3",
-      "status": "etudie",
+      "status": "maitrise",
       "evidence": [
         {
           "date": "2026-12-16",
@@ -1954,10 +1954,19 @@
           "result": "correct",
           "source": "P8/L3",
           "topic": "single drop mass"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B07-U08",
+          "response": "D",
+          "result": "correct",
+          "source": "P8/L3",
+          "topic": "drop mass determining factors"
         }
       ],
       "errors": [],
-      "next_review": "B07 initial assessment"
+      "next_review": "later block / next session: dosing and drop mass"
     },
     {
       "id": "6.X",
@@ -2264,8 +2273,8 @@
     ]
   },
   "unseen": {
-    "attempted": 70,
-    "correct": 63
+    "attempted": 71,
+    "correct": 64
   },
   "mock": {
     "attempted": 0,
@@ -4295,6 +4304,15 @@
       "block": "B07",
       "unit": "6.4",
       "id": "B07-U07",
+      "type": "unseen_qcu",
+      "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B07",
+      "unit": "6.4",
+      "id": "B07-U08",
       "type": "unseen_qcu",
       "result": "correct"
     }

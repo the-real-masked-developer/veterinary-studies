@@ -2018,7 +2018,7 @@
       "block": "B07",
       "class": "Liquid",
       "sources": "L4",
-      "status": "etudie",
+      "status": "maitrise",
       "evidence": [
         {
           "date": "2026-12-16",
@@ -2033,10 +2033,19 @@
           "result": "correct",
           "source": "L4",
           "topic": "syrup high osmotic pressure and microbial development"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B07-U14",
+          "response": "C",
+          "result": "correct",
+          "source": "L4",
+          "topic": "syrup examples"
         }
       ],
       "errors": [],
-      "next_review": "B07 initial assessment"
+      "next_review": "later block / next session: sugar, osmotic pressure and syrup examples"
     },
     {
       "id": "7.1",
@@ -2327,8 +2336,8 @@
     ]
   },
   "unseen": {
-    "attempted": 76,
-    "correct": 69
+    "attempted": 77,
+    "correct": 70
   },
   "mock": {
     "attempted": 0,
@@ -4415,6 +4424,15 @@
       "block": "B07",
       "unit": "5.5",
       "id": "B07-U13",
+      "type": "unseen_qcu",
+      "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B07",
+      "unit": "6.X",
+      "id": "B07-U14",
       "type": "unseen_qcu",
       "result": "correct"
     }

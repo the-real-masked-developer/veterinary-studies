@@ -940,6 +940,15 @@
           "date": "2026-12-16",
           "type": "instruction_presented",
           "assessment": false
+        },
+        {
+          "date": "2026-12-16",
+          "type": "annale",
+          "id": 45,
+          "result": "non_evaluable",
+          "response": "C",
+          "source": "P5/M3–4",
+          "reason": "Expected C is not documented; mineral substrate limited water uptake is documented but molecular explanation not supplied."
         }
       ],
       "errors": [],
@@ -1332,7 +1341,8 @@
       51,
       27,
       25,
-      33
+      33,
+      45
     ],
     "correct": [
       10,
@@ -1390,7 +1400,8 @@
       21,
       23,
       36,
-      33
+      33,
+      45
     ]
   },
   "unseen": {
@@ -2708,6 +2719,14 @@
       "block": "B04",
       "unit": "4.5",
       "annale": 33,
+      "result": "non_evaluable"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B04",
+      "unit": "4.4",
+      "annale": 45,
       "result": "non_evaluable"
     }
   ],

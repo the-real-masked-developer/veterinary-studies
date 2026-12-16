@@ -1245,7 +1245,7 @@
       "block": "B05",
       "class": "Semi-solid",
       "sources": "P5-6/M3-5",
-      "status": "non_etudie",
+      "status": "etudie",
       "evidence": [
         {
           "date": "2026-12-16",
@@ -1311,10 +1311,45 @@
           "response": "B",
           "topic": "Eucerin II formula compared with I and cholesterol ointment",
           "source": "P6/M4"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "instruction_presented",
+          "topics": [
+            "animal/vegetable fats, fat-free bases"
+          ],
+          "assessment": false
+        },
+        {
+          "date": "2026-12-16",
+          "type": "annale",
+          "id": 56,
+          "result": "correct",
+          "response": "C",
+          "topic": "lard water binding",
+          "source": "M5"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "annale",
+          "id": 31,
+          "result": "correct",
+          "response": "B",
+          "topic": "PEG gel preparation",
+          "source": "M5"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "annale",
+          "id": 32,
+          "result": "correct",
+          "response": "B",
+          "topic": "glycerol base softening hyperkeratotic epidermis",
+          "source": "M5"
         }
       ],
       "errors": [],
-      "next_review": "B05: animal/vegetable fats, fat-free bases; test formulas and interactions"
+      "next_review": "B05 end: formula recall, lanolin, lard melting range, Lekobaza interactions"
     },
     {
       "id": "4.X2",
@@ -1629,7 +1664,10 @@
       28,
       35,
       30,
-      55
+      55,
+      56,
+      31,
+      32
     ],
     "correct": [
       10,
@@ -1655,7 +1693,10 @@
       28,
       35,
       30,
-      55
+      55,
+      56,
+      31,
+      32
     ],
     "incorrect": [],
     "documentary_flags": [
@@ -3259,6 +3300,33 @@
       "unit": "4.9",
       "id": "B05-U02",
       "type": "unseen_qcu",
+      "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B05",
+      "unit": "4.9",
+      "id": 56,
+      "type": "annale",
+      "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B05",
+      "unit": "4.9",
+      "id": 31,
+      "type": "annale",
+      "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B05",
+      "unit": "4.9",
+      "id": 32,
+      "type": "annale",
       "result": "correct"
     }
   ],

@@ -890,6 +890,15 @@
           "date": "2026-12-16",
           "type": "instruction_presented",
           "assessment": false
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B04-U01",
+          "result": "correct",
+          "response": "D",
+          "source": "P4/M2",
+          "topic": "diadermal local muscle or joint action"
         }
       ],
       "errors": [],
@@ -1351,8 +1360,8 @@
     ]
   },
   "unseen": {
-    "attempted": 25,
-    "correct": 23
+    "attempted": 26,
+    "correct": 24
   },
   "mock": {
     "attempted": 0,
@@ -2629,6 +2638,15 @@
       "block": "B04",
       "unit": "4.3",
       "annale": 27,
+      "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B04",
+      "unit": "4.2",
+      "id": "B04-U01",
+      "type": "unseen_qcu",
       "result": "correct"
     }
   ],

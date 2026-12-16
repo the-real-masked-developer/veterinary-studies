@@ -880,7 +880,7 @@
       "block": "B04",
       "class": "Semi-solid",
       "sources": "P4/M1,8-9",
-      "status": "fragile",
+      "status": "etudie",
       "evidence": [
         {
           "date": "2026-12-16",
@@ -896,6 +896,16 @@
           "correct": "D",
           "source": "P4/M1",
           "topic": "six pharmacopoeial categories; gels vs emulsions"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B04-R01",
+          "result": "correct",
+          "response": "C",
+          "source": "P4/M1",
+          "topic": "pharmacopoeial category vs physicochemical system",
+          "retest_of": "B04-U05"
         }
       ],
       "errors": [
@@ -905,11 +915,12 @@
           "topic": "gels are a separate pharmacopoeial category; emulsions are a physicochemical system",
           "response": "C",
           "expected": "D",
-          "resolved": false,
-          "durable_validation_pending": true
+          "resolved": true,
+          "durable_validation_pending": true,
+          "retest": "B04-R01"
         }
       ],
-      "next_review": "B04 delayed retest after several other questions"
+      "next_review": "B05 or later session: spaced retest of six pharmacopoeial groups"
     },
     {
       "id": "4.2",
@@ -1553,8 +1564,8 @@
     ]
   },
   "unseen": {
-    "attempted": 34,
-    "correct": 30
+    "attempted": 35,
+    "correct": 31
   },
   "mock": {
     "attempted": 0,
@@ -2985,6 +2996,15 @@
       "type": "delayed_recall",
       "result": "correct",
       "session_block": "B04"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B04",
+      "unit": "4.1",
+      "id": "B04-R01",
+      "type": "unseen_qcu",
+      "result": "correct"
     }
   ],
   "reference_file": "Pharmacy_coll4_Referentiel_maitre.md"

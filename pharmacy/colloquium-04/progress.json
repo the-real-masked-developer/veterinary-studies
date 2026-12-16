@@ -9,7 +9,7 @@
     "L": "Liquid class"
   },
   "current_block": "B08",
-  "awaiting_authorization": true,
+  "awaiting_authorization": false,
   "blocks": [
     {
       "id": "B01",
@@ -2070,130 +2070,208 @@
       "block": "B08",
       "class": "Liquid",
       "sources": "P8/L4",
-      "status": "non_etudie",
-      "evidence": [],
+      "status": "etudie",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "instruction_presented",
+          "assessment": false
+        }
+      ],
       "errors": [],
-      "next_review": null
+      "next_review": "B08 initial assessment / cumulative recall"
     },
     {
       "id": "7.2",
       "block": "B08",
       "class": "Liquid",
       "sources": "P8/L4",
-      "status": "non_etudie",
-      "evidence": [],
+      "status": "etudie",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "instruction_presented",
+          "assessment": false
+        }
+      ],
       "errors": [],
-      "next_review": null
+      "next_review": "B08 initial assessment / cumulative recall"
     },
     {
       "id": "7.3",
       "block": "B08",
       "class": "Liquid",
       "sources": "P8/L4",
-      "status": "non_etudie",
-      "evidence": [],
+      "status": "etudie",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "instruction_presented",
+          "assessment": false
+        }
+      ],
       "errors": [],
-      "next_review": null
+      "next_review": "B08 initial assessment / cumulative recall"
     },
     {
       "id": "8.1",
       "block": "B08",
       "class": "Liquid",
       "sources": "P8-9/L5",
-      "status": "non_etudie",
-      "evidence": [],
+      "status": "etudie",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "instruction_presented",
+          "assessment": false
+        }
+      ],
       "errors": [],
-      "next_review": null
+      "next_review": "B08 initial assessment / cumulative recall"
     },
     {
       "id": "8.2",
       "block": "B08",
       "class": "Liquid",
       "sources": "P9/L5",
-      "status": "non_etudie",
-      "evidence": [],
+      "status": "etudie",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "instruction_presented",
+          "assessment": false
+        }
+      ],
       "errors": [],
-      "next_review": null
+      "next_review": "B08 initial assessment / cumulative recall"
     },
     {
       "id": "8.3",
       "block": "B08",
       "class": "Liquid",
       "sources": "P9/L5",
-      "status": "non_etudie",
-      "evidence": [],
+      "status": "etudie",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "instruction_presented",
+          "assessment": false
+        }
+      ],
       "errors": [],
-      "next_review": null
+      "next_review": "B08 initial assessment / cumulative recall"
     },
     {
       "id": "8.4",
       "block": "B08",
       "class": "Liquid",
       "sources": "P9/L5",
-      "status": "non_etudie",
-      "evidence": [],
+      "status": "etudie",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "instruction_presented",
+          "assessment": false
+        }
+      ],
       "errors": [],
-      "next_review": null
+      "next_review": "B08 initial assessment / cumulative recall"
     },
     {
       "id": "8.5",
       "block": "B08",
       "class": "Liquid",
       "sources": "P9/L5",
-      "status": "non_etudie",
-      "evidence": [],
+      "status": "etudie",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "instruction_presented",
+          "assessment": false
+        }
+      ],
       "errors": [],
-      "next_review": null
+      "next_review": "B08 initial assessment / cumulative recall"
     },
     {
       "id": "8.6",
       "block": "B08",
       "class": "Liquid",
       "sources": "P9/L5",
-      "status": "non_etudie",
-      "evidence": [],
+      "status": "etudie",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "instruction_presented",
+          "assessment": false
+        }
+      ],
       "errors": [],
-      "next_review": null
+      "next_review": "B08 initial assessment / cumulative recall"
     },
     {
       "id": "8.7",
       "block": "B08",
       "class": "Liquid",
       "sources": "P9-10/L5",
-      "status": "non_etudie",
-      "evidence": [],
+      "status": "etudie",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "instruction_presented",
+          "assessment": false
+        }
+      ],
       "errors": [],
-      "next_review": null
+      "next_review": "B08 initial assessment / cumulative recall"
     },
     {
       "id": "8.8",
       "block": "B08",
       "class": "Liquid",
       "sources": "P10/L5",
-      "status": "non_etudie",
-      "evidence": [],
+      "status": "etudie",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "instruction_presented",
+          "assessment": false
+        }
+      ],
       "errors": [],
-      "next_review": null
+      "next_review": "B08 initial assessment / cumulative recall"
     },
     {
       "id": "8.9",
       "block": "B08",
       "class": "Liquid",
       "sources": "P10/L5",
-      "status": "non_etudie",
-      "evidence": [],
+      "status": "etudie",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "instruction_presented",
+          "assessment": false
+        }
+      ],
       "errors": [],
-      "next_review": null
+      "next_review": "B08 initial assessment / cumulative recall"
     },
     {
       "id": "8.10",
       "block": "B08",
       "class": "Liquid",
       "sources": "P10/L5",
-      "status": "non_etudie",
-      "evidence": [],
+      "status": "etudie",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "instruction_presented",
+          "assessment": false
+        }
+      ],
       "errors": [],
-      "next_review": null
+      "next_review": "B08 initial assessment / cumulative recall"
     },
     {
       "id": "8.X1",
@@ -4488,6 +4566,14 @@
       ],
       "remaining_validation": "No confirmed errors; oral drop composition independently verified after partial annale 38. Initial mastery of five units only; no durable whole-unit validation. Remaining detail-level review scheduled for cumulative recall. No earlier-block re-teaching.",
       "next_block": "B08"
+    },
+    {
+      "event": "block_instruction_presented",
+      "date": "2026-12-16",
+      "block": "B08",
+      "coverage": "13/13",
+      "assessment": "pending",
+      "source_check": "P8-10/L4-5; spoon values P7/L2"
     }
   ],
   "reference_file": "Pharmacy_coll4_Referentiel_maitre.md"

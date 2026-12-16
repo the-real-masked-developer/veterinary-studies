@@ -8,8 +8,8 @@
     "M": "Semi-solid class",
     "L": "Liquid class"
   },
-  "current_block": "B09",
-  "awaiting_authorization": false,
+  "current_block": "FINAL_CONSOLIDATION",
+  "awaiting_authorization": true,
   "blocks": [
     {
       "id": "B01",
@@ -2320,6 +2320,17 @@
           "topic": "maceration for flax seeds even if infusion prescribed",
           "source": "P9/L5",
           "retest_of": "B08-U17"
+        },
+        {
+          "date": "2026-12-17",
+          "type": "unseen_qcu",
+          "id": "B08-R02",
+          "response": "A",
+          "result": "correct",
+          "topic": "mucilage maceration regardless of prescribed method",
+          "source": "P9/L5",
+          "delayed": true,
+          "retest_of": "B08-U17"
         }
       ],
       "errors": [
@@ -2331,10 +2342,11 @@
           "expected": "maceration",
           "resolved": true,
           "retest": "B08-U20",
-          "durable_validation_pending": true
+          "durable_validation_pending": false,
+          "delayed_retest": "B08-R02"
         }
       ],
-      "next_review": "B09 / final cumulative recall: corrected same-session; delayed retest pending"
+      "next_review": "mucilage exception recalled successfully at B09; full unit validation pending"
     },
     {
       "id": "8.5",
@@ -2692,20 +2704,167 @@
       "block": "B09",
       "class": "Liquid",
       "sources": "L6",
-      "status": "non_etudie",
-      "evidence": [],
+      "status": "maitrise",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "instruction_presented",
+          "assessment": false
+        },
+        {
+          "date": "2026-12-17",
+          "type": "annale",
+          "id": 7,
+          "response": "B",
+          "result": "correct",
+          "topic": "lower stability relative to solids",
+          "source": "L6"
+        },
+        {
+          "date": "2026-12-17",
+          "type": "unseen_qcu",
+          "id": "B09-U06",
+          "response": "D",
+          "result": "correct",
+          "topic": "advantages of solutions",
+          "source": "L6"
+        }
+      ],
       "errors": [],
-      "next_review": null
+      "next_review": "final cumulative recall"
     },
     {
       "id": "8.X3",
       "block": "B09",
       "class": "Liquid",
       "sources": "L7",
-      "status": "non_etudie",
-      "evidence": [],
+      "status": "maitrise",
+      "evidence": [
+        {
+          "date": "2026-12-17",
+          "type": "instruction_presented",
+          "assessment": false
+        },
+        {
+          "date": "2026-12-17",
+          "type": "annale",
+          "id": 8,
+          "response": "B",
+          "result": "correct",
+          "topic": "Lugol iodine and KI proportions",
+          "source": "L7"
+        },
+        {
+          "date": "2026-12-17",
+          "type": "annale",
+          "id": 9,
+          "response": "B",
+          "result": "correct",
+          "topic": "iodine tincture storage",
+          "source": "L7"
+        },
+        {
+          "date": "2026-12-17",
+          "type": "annale",
+          "id": 44,
+          "response": "C",
+          "result": "correct",
+          "topic": "iodine tincture List B",
+          "source": "L7"
+        },
+        {
+          "date": "2026-12-17",
+          "type": "unseen_qcu",
+          "id": "B09-U07",
+          "response": "A",
+          "result": "correct",
+          "topic": "iodine tincture recipe",
+          "source": "L7"
+        },
+        {
+          "date": "2026-12-17",
+          "type": "unseen_qcu",
+          "id": "B09-U08",
+          "response": "D",
+          "result": "correct",
+          "topic": "Dakin stock I recipe",
+          "source": "L7"
+        },
+        {
+          "date": "2026-12-17",
+          "type": "unseen_qcu",
+          "id": "B09-U09",
+          "response": "B",
+          "result": "correct",
+          "topic": "Dakin equal stock mixing ex tempore",
+          "source": "L7"
+        },
+        {
+          "date": "2026-12-17",
+          "type": "unseen_qcu",
+          "id": "B09-U10",
+          "response": "C",
+          "result": "correct",
+          "topic": "Dakin active chlorine and shelf life",
+          "source": "L7"
+        },
+        {
+          "date": "2026-12-17",
+          "type": "unseen_qcu",
+          "id": "B09-U11",
+          "response": "D",
+          "result": "correct",
+          "topic": "Lugol characteristics and use",
+          "source": "L7"
+        },
+        {
+          "date": "2026-12-17",
+          "type": "unseen_qcu",
+          "id": "B09-U12",
+          "response": "B",
+          "result": "correct",
+          "topic": "Aqua Calicis recipe",
+          "source": "L7"
+        },
+        {
+          "date": "2026-12-17",
+          "type": "unseen_qcu",
+          "id": "B09-U13",
+          "response": "D",
+          "result": "correct",
+          "topic": "iodine tincture iodine content",
+          "source": "L7"
+        },
+        {
+          "date": "2026-12-17",
+          "type": "unseen_qcu",
+          "id": "B09-U14",
+          "response": "A",
+          "result": "correct",
+          "topic": "Dakin stock II recipe",
+          "source": "L7"
+        },
+        {
+          "date": "2026-12-17",
+          "type": "unseen_qcu",
+          "id": "B09-U15",
+          "response": "C",
+          "result": "correct",
+          "topic": "Dakin mucous membrane dilution",
+          "source": "L7"
+        },
+        {
+          "date": "2026-12-17",
+          "type": "unseen_qcu",
+          "id": "B09-U16",
+          "response": "B",
+          "result": "correct",
+          "topic": "lime liniment linseed oil",
+          "source": "L7/M7"
+        }
+      ],
       "errors": [],
-      "next_review": null
+      "next_review": "final cumulative recall: all recipes, uses, ranges, storage"
     }
   ],
   "annales": {
@@ -2763,7 +2922,11 @@
       40,
       6,
       42,
-      43
+      43,
+      7,
+      8,
+      9,
+      44
     ],
     "correct": [
       10,
@@ -2808,7 +2971,11 @@
       40,
       6,
       42,
-      43
+      43,
+      7,
+      8,
+      9,
+      44
     ],
     "incorrect": [],
     "documentary_flags": [
@@ -2858,8 +3025,8 @@
     ]
   },
   "unseen": {
-    "attempted": 106,
-    "correct": 96
+    "attempted": 118,
+    "correct": 108
   },
   "mock": {
     "attempted": 0,
@@ -5400,6 +5567,197 @@
       "id": "B09-U05",
       "type": "unseen_qcu",
       "result": "correct"
+    },
+    {
+      "event": "instruction_presented",
+      "date": "2026-12-16",
+      "block": "B09",
+      "units": [
+        "8.X2"
+      ]
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-17",
+      "block": "B09",
+      "unit": "8.X2",
+      "id": 7,
+      "type": "annale",
+      "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-17",
+      "block": "B09",
+      "unit": "8.X2",
+      "id": "B09-U06",
+      "type": "unseen_qcu",
+      "result": "correct"
+    },
+    {
+      "event": "instruction_presented",
+      "date": "2026-12-17",
+      "block": "B09",
+      "units": [
+        "8.X3"
+      ]
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-17",
+      "block": "B09",
+      "unit": "8.X3",
+      "id": 8,
+      "type": "annale",
+      "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-17",
+      "block": "B09",
+      "unit": "8.X3",
+      "id": 9,
+      "type": "annale",
+      "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-17",
+      "block": "B09",
+      "unit": "8.X3",
+      "id": 44,
+      "type": "annale",
+      "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-17",
+      "block": "B09",
+      "unit": "8.X3",
+      "id": "B09-U07",
+      "type": "unseen_qcu",
+      "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-17",
+      "block": "B09",
+      "unit": "8.X3",
+      "id": "B09-U08",
+      "type": "unseen_qcu",
+      "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-17",
+      "block": "B09",
+      "unit": "8.X3",
+      "id": "B09-U09",
+      "type": "unseen_qcu",
+      "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-17",
+      "block": "B09",
+      "unit": "8.X3",
+      "id": "B09-U10",
+      "type": "unseen_qcu",
+      "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-17",
+      "block": "B09",
+      "unit": "8.X3",
+      "id": "B09-U11",
+      "type": "unseen_qcu",
+      "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-17",
+      "block": "B09",
+      "unit": "8.4",
+      "id": "B08-R02",
+      "type": "unseen_qcu",
+      "result": "correct",
+      "delayed": true,
+      "origin_block": "B08"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-17",
+      "block": "B09",
+      "unit": "8.X3",
+      "id": "B09-U12",
+      "type": "unseen_qcu",
+      "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-17",
+      "block": "B09",
+      "unit": "8.X3",
+      "id": "B09-U13",
+      "type": "unseen_qcu",
+      "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-17",
+      "block": "B09",
+      "unit": "8.X3",
+      "id": "B09-U14",
+      "type": "unseen_qcu",
+      "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-17",
+      "block": "B09",
+      "unit": "8.X3",
+      "id": "B09-U15",
+      "type": "unseen_qcu",
+      "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-17",
+      "block": "B09",
+      "unit": "8.X3",
+      "id": "B09-U16",
+      "type": "unseen_qcu",
+      "result": "correct"
+    },
+    {
+      "event": "block_learning_completed",
+      "date": "2026-12-17",
+      "block": "B09",
+      "coverage": "3/3",
+      "annales_evaluable": "7/7",
+      "unseen": "15/16",
+      "initial_block_score": "21/22",
+      "block_only_score": "22/23",
+      "delayed_B08_recall": "2/2",
+      "mastered_units": [
+        "8.X2",
+        "8.X3"
+      ],
+      "remaining_validation": "SC/IM vs IV corrected in same-session retest; delayed validation pending. Both B08 delayed recalls successful, no whole-unit durable claims. L6 wording tension regarding emulsions and non-soluble; annales 6 and 42 accepted as best/general answers with qualifications.",
+      "next_block": "FINAL_CONSOLIDATION"
+    },
+    {
+      "event": "learning_phase_completed",
+      "date": "2026-12-17",
+      "coverage": "55/55",
+      "annales_attempted": 57,
+      "annales_correct": 47,
+      "annales_non_evaluable": 10,
+      "unseen": "108/118",
+      "global_score": "155/165",
+      "next_block": "FINAL_CONSOLIDATION",
+      "mock_status": "0/50"
     }
   ],
   "reference_file": "Pharmacy_coll4_Referentiel_maitre.md"

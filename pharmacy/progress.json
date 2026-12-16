@@ -497,6 +497,13 @@
           "date": "2026-12-15",
           "type": "instruction_presented",
           "assessment": false
+        },
+        {
+          "date": "2026-12-16",
+          "type": "annale",
+          "id": 16,
+          "result": "correct",
+          "response": "B"
         }
       ],
       "errors": [],
@@ -963,14 +970,16 @@
       49,
       50,
       15,
-      20
+      20,
+      16
     ],
     "correct": [
       10,
       13,
       49,
       15,
-      20
+      20,
+      16
     ],
     "incorrect": [],
     "documentary_flags": [
@@ -1976,6 +1985,14 @@
       ],
       "assessment": "pending",
       "next": "B02 original annales and targeted unseen QCU; delayed recall of 2.3"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B02",
+      "annale": 16,
+      "result": "correct",
+      "unit": "3.3"
     }
   ],
   "reference_file": "Pharmacy_coll4_Referentiel_maitre.md"

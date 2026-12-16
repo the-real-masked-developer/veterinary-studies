@@ -1022,6 +1022,15 @@
           "date": "2026-12-16",
           "type": "instruction_presented",
           "assessment": false
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B04-U03",
+          "result": "correct",
+          "response": "C",
+          "source": "M1",
+          "topic": "oleogel composition and hydrogel distractors"
         }
       ],
       "errors": [],
@@ -1464,8 +1473,8 @@
     ]
   },
   "unseen": {
-    "attempted": 27,
-    "correct": 25
+    "attempted": 28,
+    "correct": 26
   },
   "mock": {
     "attempted": 0,
@@ -2830,6 +2839,15 @@
       "block": "B04",
       "unit": "4.4",
       "id": "B04-U02",
+      "type": "unseen_qcu",
+      "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B04",
+      "unit": "4.6",
+      "id": "B04-U03",
       "type": "unseen_qcu",
       "result": "correct"
     }

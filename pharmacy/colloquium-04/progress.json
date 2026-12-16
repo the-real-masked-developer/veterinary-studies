@@ -949,6 +949,15 @@
           "response": "C",
           "source": "P5/M3–4",
           "reason": "Expected C is not documented; mineral substrate limited water uptake is documented but molecular explanation not supplied."
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B04-U02",
+          "result": "correct",
+          "response": "A",
+          "source": "M3",
+          "topic": "water number definition 100g 24h"
         }
       ],
       "errors": [],
@@ -1455,8 +1464,8 @@
     ]
   },
   "unseen": {
-    "attempted": 26,
-    "correct": 24
+    "attempted": 27,
+    "correct": 25
   },
   "mock": {
     "attempted": 0,
@@ -2813,6 +2822,15 @@
       "block": "B04",
       "unit": "4.7",
       "annale": 52,
+      "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B04",
+      "unit": "4.4",
+      "id": "B04-U02",
+      "type": "unseen_qcu",
       "result": "correct"
     }
   ],

@@ -1739,6 +1739,15 @@
           "date": "2026-12-16",
           "type": "instruction_presented",
           "assessment": false
+        },
+        {
+          "date": "2026-12-16",
+          "type": "annale",
+          "id": 2,
+          "response": "B",
+          "result": "correct",
+          "source": "P7",
+          "topic": "true solution filtration"
         }
       ],
       "errors": [],
@@ -2026,7 +2035,8 @@
       24,
       12,
       29,
-      1
+      1,
+      2
     ],
     "correct": [
       10,
@@ -2059,7 +2069,8 @@
       24,
       12,
       29,
-      1
+      1,
+      2
     ],
     "incorrect": [],
     "documentary_flags": [
@@ -4011,6 +4022,15 @@
       "block": "B07",
       "unit": "5.1",
       "id": 1,
+      "type": "annale",
+      "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B07",
+      "unit": "5.3",
+      "id": 2,
       "type": "annale",
       "result": "correct"
     }

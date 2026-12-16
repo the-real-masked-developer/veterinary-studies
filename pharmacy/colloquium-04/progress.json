@@ -1469,7 +1469,7 @@
       "block": "B05",
       "class": "Semi-solid",
       "sources": "M8",
-      "status": "etudie",
+      "status": "fragile",
       "evidence": [
         {
           "date": "2026-12-16",
@@ -1567,6 +1567,16 @@
           "topic": "Tormentillae extract and ammonium sulfobituminate quantities",
           "retest_of": "B05-U05",
           "delayed": true
+        },
+        {
+          "type": "predictive_qcu",
+          "id": "P03",
+          "date": "2026-12-17",
+          "result": "incorrect",
+          "response": "C",
+          "correct": "B",
+          "topic": "Tormentillae base proportions",
+          "source": "M8"
         }
       ],
       "errors": [
@@ -1593,9 +1603,18 @@
           "durable_validation_pending": true,
           "delayed_retest": "B05-R04",
           "delayed_retest_result": "correct"
+        },
+        {
+          "id": "P03",
+          "type": "composition_confusion",
+          "topic": "Tormentillae base proportions",
+          "response": "20 and 55 g",
+          "expected": "8 and 67 g",
+          "resolved": false,
+          "durable_validation_pending": true
         }
       ],
-      "next_review": "B06 delayed recalls of Lassar 48 g petrolatum and Tormentillae 3 g/2 g correct; later cumulative/next-session confirmation and other recipe details."
+      "next_review": "predictive recall after Q07"
     },
     {
       "id": "4.10",
@@ -5796,12 +5815,19 @@
       "unit": "3.2",
       "result": "correct",
       "date": "2026-12-17"
+    },
+    {
+      "event": "predictive_assessment",
+      "id": "P03",
+      "unit": "4.X2",
+      "result": "incorrect",
+      "date": "2026-12-17"
     }
   ],
   "reference_file": "Pharmacy_coll4_Referentiel_maitre.md",
   "predictive_training": {
     "status": "active",
-    "attempted": 2,
+    "attempted": 3,
     "correct": 2,
     "profile": {
       "version": 1,
@@ -6038,7 +6064,15 @@
         "note": "Rounded descriptive corpus mix, not forecast. Do not tailor mock to learner weaknesses."
       }
     },
-    "review_queue": [],
+    "review_queue": [
+      {
+        "origin": "P03",
+        "unit": "4.X2",
+        "topic": "Tormentillae base proportions",
+        "due_after_predictive_attempt": 7,
+        "status": "pending"
+      }
+    ],
     "prior_unseen_score_preserved": true,
     "attempts": [
       {
@@ -6055,6 +6089,16 @@
         "topic": "magnesium oxide excipient classification",
         "result": "correct",
         "source": "P3/S5",
+        "date": "2026-12-17"
+      },
+      {
+        "id": "P03",
+        "unit": "4.X2",
+        "topic": "Tormentillae base proportions",
+        "result": "incorrect",
+        "response": "C",
+        "correct": "B",
+        "source": "M8",
         "date": "2026-12-17"
       }
     ]

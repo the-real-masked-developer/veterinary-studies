@@ -1031,6 +1031,15 @@
           "response": "C",
           "source": "M1",
           "topic": "oleogel composition and hydrogel distractors"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B04-U04",
+          "result": "correct",
+          "response": "B",
+          "source": "P5/M1",
+          "topic": "cream phases and emulsifier types"
         }
       ],
       "errors": [],
@@ -1473,8 +1482,8 @@
     ]
   },
   "unseen": {
-    "attempted": 28,
-    "correct": 26
+    "attempted": 29,
+    "correct": 27
   },
   "mock": {
     "attempted": 0,
@@ -2848,6 +2857,15 @@
       "block": "B04",
       "unit": "4.6",
       "id": "B04-U03",
+      "type": "unseen_qcu",
+      "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B04",
+      "unit": "4.6",
+      "id": "B04-U04",
       "type": "unseen_qcu",
       "result": "correct"
     }

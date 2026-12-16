@@ -1742,7 +1742,7 @@
       "block": "B07",
       "class": "Liquid",
       "sources": "P7/L2",
-      "status": "etudie",
+      "status": "maitrise",
       "evidence": [
         {
           "date": "2026-12-16",
@@ -1766,10 +1766,19 @@
           "result": "correct",
           "source": "P7/L2",
           "topic": "colloidal particle size"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B07-U05",
+          "response": "A",
+          "result": "correct",
+          "source": "L2",
+          "topic": "suspension particle size"
         }
       ],
       "errors": [],
-      "next_review": "B07 initial assessment"
+      "next_review": "later block / next session: particle sizes and filtration"
     },
     {
       "id": "5.4",
@@ -2163,8 +2172,8 @@
     ]
   },
   "unseen": {
-    "attempted": 67,
-    "correct": 60
+    "attempted": 68,
+    "correct": 61
   },
   "mock": {
     "attempted": 0,
@@ -4123,6 +4132,15 @@
       "block": "B07",
       "unit": "5.4",
       "id": "B07-U04",
+      "type": "unseen_qcu",
+      "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B07",
+      "unit": "5.3",
+      "id": "B07-U05",
       "type": "unseen_qcu",
       "result": "correct"
     }

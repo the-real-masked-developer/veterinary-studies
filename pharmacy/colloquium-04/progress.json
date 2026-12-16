@@ -983,30 +983,56 @@
           "response": "C",
           "source": "P5/M1,8",
           "reason": "Expected C is compatible but the documents do not distinguish absorptive bases as an exclusively W/O category; water-emulsifying bases may form either W/O or O/W."
+        },
+        {
+          "date": "2026-12-16",
+          "type": "annale",
+          "id": 48,
+          "result": "correct",
+          "response": "B",
+          "response_sequence": [
+            "A",
+            "B"
+          ],
+          "self_corrected_before_feedback": true,
+          "source": "P5/M1,5",
+          "topic": "macrogols as a hydrophilic base; starch as gelling component"
         }
       ],
       "errors": [],
-      "next_review": "B04 initial and cumulative validation"
+      "next_review": "B04 delayed check hydrophilic vs hydrophobic and gelling-agent distinction after self-correction"
     },
     {
       "id": "4.6",
       "block": "B04",
       "class": "Semi-solid",
       "sources": "P5/M1",
-      "status": "non_etudie",
-      "evidence": [],
+      "status": "etudie",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "instruction_presented",
+          "assessment": false
+        }
+      ],
       "errors": [],
-      "next_review": null
+      "next_review": "B04 initial and cumulative validation"
     },
     {
       "id": "4.7",
       "block": "B04",
       "class": "Semi-solid",
       "sources": "P5/M1,3,8-9",
-      "status": "non_etudie",
-      "evidence": [],
+      "status": "etudie",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "instruction_presented",
+          "assessment": false
+        }
+      ],
       "errors": [],
-      "next_review": null
+      "next_review": "B04 initial and cumulative validation"
     },
     {
       "id": "4.8",
@@ -1342,7 +1368,8 @@
       27,
       25,
       33,
-      45
+      45,
+      48
     ],
     "correct": [
       10,
@@ -1359,7 +1386,8 @@
       22,
       51,
       27,
-      25
+      25,
+      48
     ],
     "incorrect": [],
     "documentary_flags": [
@@ -2728,6 +2756,26 @@
       "unit": "4.4",
       "annale": 45,
       "result": "non_evaluable"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B04",
+      "unit": "4.5",
+      "annale": 48,
+      "result": "correct",
+      "self_corrected_before_feedback": true
+    },
+    {
+      "event": "instruction_presented",
+      "date": "2026-12-16",
+      "block": "B04",
+      "units": [
+        "4.6",
+        "4.7"
+      ],
+      "assessment": "pending",
+      "next": "remaining annales and discriminating QCU with B03 delayed recall"
     }
   ],
   "reference_file": "Pharmacy_coll4_Referentiel_maitre.md"

@@ -1732,6 +1732,15 @@
           "result": "correct",
           "source": "P7/L2",
           "topic": "default aqueous solvent"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B07-U06",
+          "response": "D",
+          "result": "correct",
+          "source": "P7/L1-2",
+          "topic": "classification by composition and solvent"
         }
       ],
       "errors": [],
@@ -1800,6 +1809,15 @@
           "result": "correct",
           "source": "L3",
           "topic": "rectal solutions preparation and properties"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B07-U06",
+          "response": "D",
+          "result": "correct",
+          "source": "P7/L1-2",
+          "topic": "classification by composition and solvent"
         }
       ],
       "errors": [],
@@ -1844,50 +1862,80 @@
       "block": "B07",
       "class": "Liquid",
       "sources": "P7/L3",
-      "status": "non_etudie",
-      "evidence": [],
+      "status": "etudie",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "instruction_presented",
+          "assessment": false
+        }
+      ],
       "errors": [],
-      "next_review": null
+      "next_review": "B07 initial assessment"
     },
     {
       "id": "6.2",
       "block": "B07",
       "class": "Liquid",
       "sources": "P7/L3",
-      "status": "non_etudie",
-      "evidence": [],
+      "status": "etudie",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "instruction_presented",
+          "assessment": false
+        }
+      ],
       "errors": [],
-      "next_review": null
+      "next_review": "B07 initial assessment"
     },
     {
       "id": "6.3",
       "block": "B07",
       "class": "Liquid",
       "sources": "P7-8/L3",
-      "status": "non_etudie",
-      "evidence": [],
+      "status": "etudie",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "instruction_presented",
+          "assessment": false
+        }
+      ],
       "errors": [],
-      "next_review": null
+      "next_review": "B07 initial assessment"
     },
     {
       "id": "6.4",
       "block": "B07",
       "class": "Liquid",
       "sources": "P8/L3",
-      "status": "non_etudie",
-      "evidence": [],
+      "status": "etudie",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "instruction_presented",
+          "assessment": false
+        }
+      ],
       "errors": [],
-      "next_review": null
+      "next_review": "B07 initial assessment"
     },
     {
       "id": "6.X",
       "block": "B07",
       "class": "Liquid",
       "sources": "L4",
-      "status": "non_etudie",
-      "evidence": [],
+      "status": "etudie",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "instruction_presented",
+          "assessment": false
+        }
+      ],
       "errors": [],
-      "next_review": null
+      "next_review": "B07 initial assessment"
     },
     {
       "id": "7.1",
@@ -2172,8 +2220,8 @@
     ]
   },
   "unseen": {
-    "attempted": 68,
-    "correct": 61
+    "attempted": 69,
+    "correct": 62
   },
   "mock": {
     "attempted": 0,
@@ -4143,6 +4191,32 @@
       "id": "B07-U05",
       "type": "unseen_qcu",
       "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B07",
+      "unit": "5.4",
+      "related_units": [
+        "5.2"
+      ],
+      "id": "B07-U06",
+      "type": "unseen_qcu",
+      "result": "correct"
+    },
+    {
+      "event": "block_instruction_completed",
+      "date": "2026-12-16",
+      "block": "B07",
+      "units": [
+        "6.1",
+        "6.2",
+        "6.3",
+        "6.4",
+        "6.X"
+      ],
+      "coverage": "10/10",
+      "assessment": "in progress"
     }
   ],
   "reference_file": "Pharmacy_coll4_Referentiel_maitre.md"

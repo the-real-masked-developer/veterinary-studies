@@ -2766,6 +2766,16 @@
           "topic": "SC/IM isotonic near neutral",
           "source": "L6",
           "retest_of": "B09-U02"
+        },
+        {
+          "type": "predictive_qcu",
+          "id": "P07",
+          "date": "2026-12-17",
+          "result": "correct",
+          "topic": "IM and IV tonicity and pH contrast",
+          "source": "L6",
+          "retest_of": "B09-U02",
+          "delayed": true
         }
       ],
       "errors": [
@@ -2777,10 +2787,12 @@
           "expected": "isotonic",
           "resolved": true,
           "retest": "B09-U05",
-          "durable_validation_pending": true
+          "durable_validation_pending": false,
+          "delayed_retest": "P07",
+          "delayed_retest_result": "correct"
         }
       ],
-      "next_review": "final cumulative recall: SC/IM versus IV, other infusion and injection requirements"
+      "next_review": "Spaced review of remaining injection and infusion requirements; prior IM/IV contrast delayed retest passed"
     },
     {
       "id": "8.X2",
@@ -5891,13 +5903,21 @@
       "unit": "4.9",
       "result": "incorrect",
       "date": "2026-12-17"
+    },
+    {
+      "event": "predictive_assessment",
+      "id": "P07",
+      "unit": "8.X1",
+      "result": "correct",
+      "date": "2026-12-17",
+      "retest_of": "B09-U02"
     }
   ],
   "reference_file": "Pharmacy_coll4_Referentiel_maitre.md",
   "predictive_training": {
     "status": "active",
-    "attempted": 6,
-    "correct": 3,
+    "attempted": 7,
+    "correct": 4,
     "profile": {
       "version": 1,
       "analysis_date": "2026-12-17",
@@ -6211,6 +6231,16 @@
         "correct": "D",
         "source": "P6/M4",
         "date": "2026-12-17"
+      },
+      {
+        "id": "P07",
+        "unit": "8.X1",
+        "topic": "IM and IV tonicity and pH contrast",
+        "result": "correct",
+        "source": "L6",
+        "date": "2026-12-17",
+        "retest_of": "B09-U02",
+        "delayed": true
       }
     ]
   }

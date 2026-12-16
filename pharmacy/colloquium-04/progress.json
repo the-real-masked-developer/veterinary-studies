@@ -956,6 +956,15 @@
           "date": "2026-12-16",
           "type": "instruction_presented",
           "assessment": false
+        },
+        {
+          "date": "2026-12-16",
+          "type": "annale",
+          "id": 25,
+          "result": "correct",
+          "response": "B",
+          "source": "P5/M1,4–5",
+          "topic": "hydrophobic base examples"
         }
       ],
       "errors": [],
@@ -1312,7 +1321,8 @@
       23,
       36,
       51,
-      27
+      27,
+      25
     ],
     "correct": [
       10,
@@ -1328,7 +1338,8 @@
       19,
       22,
       51,
-      27
+      27,
+      25
     ],
     "incorrect": [],
     "documentary_flags": [
@@ -2671,6 +2682,14 @@
       ],
       "assessment": "pending",
       "next": "B04 base-related annales and recall, then 4.6–4.7"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B04",
+      "unit": "4.5",
+      "annale": 25,
+      "result": "correct"
     }
   ],
   "reference_file": "Pharmacy_coll4_Referentiel_maitre.md"

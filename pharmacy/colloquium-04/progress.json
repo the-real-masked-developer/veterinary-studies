@@ -1356,10 +1356,65 @@
       "block": "B05",
       "class": "Semi-solid",
       "sources": "M8",
-      "status": "non_etudie",
-      "evidence": [],
-      "errors": [],
-      "next_review": null
+      "status": "fragile",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "instruction_presented",
+          "assessment": false
+        },
+        {
+          "date": "2026-12-16",
+          "type": "annale",
+          "id": 24,
+          "result": "correct",
+          "response": "C",
+          "topic": "ichthammol absorption base",
+          "source": "M8"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B05-U03",
+          "result": "correct",
+          "response": "A",
+          "topic": "Lassar paste formula",
+          "source": "M8",
+          "initial_response": "D",
+          "self_corrected_before_feedback": true
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B05-U04",
+          "result": "correct",
+          "response": "D",
+          "topic": "simple ointment formula",
+          "source": "M8"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B05-U05",
+          "result": "incorrect",
+          "response": "C",
+          "topic": "Tormentillae extract and ammonium sulfobituminate quantities",
+          "source": "M8",
+          "correct": "B"
+        }
+      ],
+      "errors": [
+        {
+          "id": "B05-U05",
+          "type": "composition_confusion",
+          "topic": "Tormentillae first two ingredient masses",
+          "response": "2 g extract / 3 g ammonium sulfobituminate",
+          "expected": "3 g extract / 2 g ammonium sulfobituminate",
+          "resolved": false,
+          "durable_validation_pending": true
+        }
+      ],
+      "next_review": "B05 retest: Tormentillae and Lassar composition"
     },
     {
       "id": "4.10",
@@ -1667,7 +1722,8 @@
       55,
       56,
       31,
-      32
+      32,
+      24
     ],
     "correct": [
       10,
@@ -1696,7 +1752,8 @@
       55,
       56,
       31,
-      32
+      32,
+      24
     ],
     "incorrect": [],
     "documentary_flags": [
@@ -1742,8 +1799,8 @@
     ]
   },
   "unseen": {
-    "attempted": 39,
-    "correct": 35
+    "attempted": 42,
+    "correct": 37
   },
   "mock": {
     "attempted": 0,
@@ -3328,6 +3385,42 @@
       "id": 32,
       "type": "annale",
       "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B05",
+      "unit": "4.X2",
+      "id": 24,
+      "type": "annale",
+      "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B05",
+      "unit": "4.X2",
+      "id": "B05-U03",
+      "type": "unseen_qcu",
+      "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B05",
+      "unit": "4.X2",
+      "id": "B05-U04",
+      "type": "unseen_qcu",
+      "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B05",
+      "unit": "4.X2",
+      "id": "B05-U05",
+      "type": "unseen_qcu",
+      "result": "incorrect"
     }
   ],
   "reference_file": "Pharmacy_coll4_Referentiel_maitre.md"

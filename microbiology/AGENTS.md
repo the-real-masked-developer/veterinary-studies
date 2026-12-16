@@ -1,5 +1,8 @@
-# Microbiology — study protocol
-Follow root AGENTS.md. Exam-cram for 2026-12-10: teach each concept once, merge lecture and practical overlap, preserve unique source details and image recognition. Use French explanations and English terminology/questions; short cycles with independent active recall, targeted corrections, and optional short delayed retrieval rather than full rereading. Track source page ranges, unverified/missing sources, and unresolved contradictions. Never mark mastery without evidence. Source documents stay outside this public repository.
+# Microbiology — subject instructions
 
-## Voice + parallel recall workflow
-Prepare the entire current block in one response as ordered, self-contained, voice-readable sheets, with French explanations, English technical vocabulary, source page ranges, and unanswered active-recall questions after each sheet. Include a short previously assessed recap only when useful for branching; do not require re-learning it. Learner may listen in a separate chat branch while answering recall in the original chat. Provide a copyable next-block prompt at the end. Preparing sheets is not evidence that the learner has studied or mastered them. Keep independently assessed scores and gaps, and do not advance the validated current block without evidence; permit continuing in exam-cram with explicitly deferred gaps.
+Follow [root AGENTS.md](../AGENTS.md). Use [README.md](README.md) to select the correct colloquium, then read its AGENTS.md, README.md and progress.json before studying or updating data. Never mix progress from different assessments.
+
+- Explain in French using English microbiology terminology and English questions; connect organisms, mechanisms, diagnostic tests and visual readouts to clinical relevance.
+- Integrate overlapping lecture and practical content while retaining unique source details and unresolved contradictions. Track source ranges and distinguish prepared material from independently assessed recall.
+
+Assessment-specific sources, workflow, scoring, block IDs and deadlines belong to the selected colloquium. If an older project references `microbiology/progress.json`, resolve its new path via the subject index; do not recreate the old file.

@@ -1,3 +1,13 @@
 # Pharmacy
 
-Exam-cram continuity. Read root AGENTS.md, this directory's AGENTS.md and progress.json. Use the private ChatGPT Library master reference `Pharmacy_coll4_Referentiel_maitre.md`, then reopen the four original project PDFs and original prompt. Only minimal identifiers, source locators and anonymized progress are stored here. Initial state: 44 professor subsections, 11 grouped class extensions, 55 tracking units, 9 blocks, 57 annales. Prior initial mapping is preserved in progress history. For current learning status, consult `progress.json`; it is authoritative. Each subsequent block begins only with explicit learner authorization.
+Read [subject AGENTS.md](AGENTS.md) and [root AGENTS.md](../AGENTS.md). Select the colloquium corresponding to the ChatGPT project before reading or updating progress.
+
+## Colloquia
+
+| Assessment | Scope | Progress |
+|---|---|---|
+| [Colloquium 4](colloquium-04/README.md) | Solid, semi-solid and liquid drug forms | [progress.json](colloquium-04/progress.json) |
+
+Colloquium 4 identified by the existing master reference filename `Pharmacy_coll4_Referentiel_maitre.md`.
+
+The former subject-level `progress.json` and any `revision/` notes were migrated into the matching colloquium above. All future assessments must have separate progress. Add a row only when a new assessment is actually studied.

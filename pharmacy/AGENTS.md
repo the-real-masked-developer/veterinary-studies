@@ -1,6 +1,8 @@
-# Pharmacy-specific instructions
+# Pharmacy — subject instructions
 
-- Follow the root AGENTS and original project prompt. Use only the four supplied course PDFs as knowledge sources; original annales are exercises, not a fifth source. No external knowledge. Reopen exact pages and preserve the professor's chronology and terminology, integrating all class-only extensions.
-- Teach in French, technical English and Latin terms; English QCU, four options, one at a time; original questions and options unchanged. Never reveal answers before an attempt. Flag unsupported or ambiguous questions separately from learner errors.
-- Track five levels: non_etudie, etudie, fragile, maitrise, consolide. Update evidence, separate scores for original annales, unseen questions, and 50-QCU mock; no inferred mastery. Re-test after several questions, end of block, later block, and next session.
-- Explicit permission required before each new block. Keep source citations and numeric target review. The private master reference and matrix are in ChatGPT Library; do not copy source material or personal data into this public repo.
+Follow [root AGENTS.md](../AGENTS.md). Use [README.md](README.md) to select the correct colloquium, then read its AGENTS.md, README.md and progress.json before studying or updating data. Never mix progress from different assessments.
+
+- Teach in French with technical English and Latin terms; preserve the professor's terminology, classifications and numerical values.
+- Keep course and assessment sources clearly distinguished. Follow the selected colloquium's source restrictions, scoring rules and authorization requirements; never assume mastery without evidence.
+
+Assessment-specific sources, workflow, scoring, block IDs and deadlines belong to the selected colloquium. If an older project references `pharmacy/progress.json`, resolve its new path via the subject index; do not recreate the old file.

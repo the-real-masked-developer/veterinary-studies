@@ -1,31 +1,43 @@
 # Veterinary studies
 
-Personal veterinary revision workspace, organized by subject. Study notes are original summaries; source courses remain in their corresponding ChatGPT projects.
+Veterinary revision workspace organized by subject, then by colloquium or distinct assessment. Each colloquium usually corresponds to a ChatGPT project and retains its own curriculum and learning history. Original course files remain in their corresponding private projects.
 
 ## Subjects
 
-| Subject | Study entry point | Progress |
-|---|---|---|
-| Clinical Diagnosis | [Clinical Diagnosis](clinical-diagnosis/README.md) | [Curriculum and assessment history](clinical-diagnosis/progress.json) |
-| Microbiology | [Microbiology](microbiology/README.md) | [Curriculum and assessment history](microbiology/progress.json) |
-| Pharmacy | [Pharmacy](pharmacy/README.md) | [Curriculum and assessment history](pharmacy/progress.json) |
+| Subject | Colloquium index |
+|---|---|
+| Clinical Diagnosis | [Clinical Diagnosis](clinical-diagnosis/README.md) |
+| Microbiology | [Microbiology](microbiology/README.md) |
+| Pharmacy | [Pharmacy](pharmacy/README.md) |
 
-## How to resume in a new conversation
+## Resume or start a project
 
-Ask the tutor to consult [AGENTS.md](AGENTS.md), then the relevant subject directory's AGENTS.md, README.md and progress.json. It should resume the saved current block, follow the active study mode and retain all unresolved topics. Original project materials remain authoritative.
+1. Read [AGENTS.md](AGENTS.md), then the subject's README.md and AGENTS.md.
+2. Select the matching colloquium using the project title and course scope; ask if ambiguous.
+3. Read its AGENTS.md, README.md and progress.json, then resume the saved block with the original project materials.
+4. For a genuinely new assessment, create a new colloquium directory; retain existing assessments unchanged.
 
-## Shared layout
+If an older project points to `<subject>/progress.json`, use the subject's README to locate its migrated colloquium. The former path is no longer an authoritative file.
+
+## Layout
 
 ```text
 veterinary-studies/
-├── README.md
 ├── AGENTS.md
-└── <subject-slug>/
-    ├── README.md
+├── README.md
+└── <subject>/
     ├── AGENTS.md
-    ├── progress.json
-    └── revision/
-        └── <chapter>.md
+    ├── README.md
+    ├── colloquium-01/
+    │   ├── AGENTS.md
+    │   ├── README.md
+    │   ├── progress.json
+    │   └── revision/
+    │       └── <chapter>.md
+    └── colloquium-02/
+        └── ...
 ```
 
-New subject directories are created when needed. Each subject maintains its own notes, curriculum, assessments and revision schedule. No course files or sensitive personal data should be uploaded to this public repository.
+Unknown official numbers use a provisional `colloquium-unconfirmed-YYYY-MM-DD` directory, dated from the first recorded study session. Do not invent numbering. Revision directories are optional and created when useful; no empty placeholders.
+
+Progress JSON is authoritative within each colloquium. Subject indexes contain links rather than duplicated scores or histories. No original course files or sensitive personal data should be uploaded to this public repository.

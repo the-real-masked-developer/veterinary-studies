@@ -8,8 +8,8 @@
     "M": "Semi-solid class",
     "L": "Liquid class"
   },
-  "current_block": "B05",
-  "awaiting_authorization": false,
+  "current_block": "B06",
+  "awaiting_authorization": true,
   "blocks": [
     {
       "id": "B01",
@@ -906,6 +906,17 @@
           "source": "P4/M1",
           "topic": "pharmacopoeial category vs physicochemical system",
           "retest_of": "B04-U05"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B04-R03",
+          "result": "correct",
+          "response": "D",
+          "topic": "gels vs emulsions classification",
+          "source": "P4/M1,3",
+          "retest_of": "B04-U05",
+          "delayed": true
         }
       ],
       "errors": [
@@ -916,11 +927,12 @@
           "response": "C",
           "expected": "D",
           "resolved": true,
-          "durable_validation_pending": true,
-          "retest": "B04-R01"
+          "durable_validation_pending": false,
+          "retest": "B04-R01",
+          "delayed_retest": "B04-R03"
         }
       ],
-      "next_review": "B05 or later session: spaced retest of six pharmacopoeial groups"
+      "next_review": "Classification error consolidated by interblock recall; full six groups for cumulative review"
     },
     {
       "id": "4.2",
@@ -996,6 +1008,28 @@
           "source": "M3",
           "topic": "30% water indicates W/O in course examples",
           "retest_of": "B04-U08"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B04-R04",
+          "result": "incorrect",
+          "response": "A",
+          "topic": "O/W versus W/O numerical inversion",
+          "source": "M3",
+          "retest_of": "B04-U08",
+          "delayed": true,
+          "correct": "C"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B04-R05",
+          "result": "correct",
+          "response": "A",
+          "topic": "W/O water content in course",
+          "source": "M3",
+          "retest_of": "B04-R04"
         }
       ],
       "errors": [
@@ -1007,10 +1041,22 @@
           "expected": "O/W 70%, W/O 30%",
           "resolved": true,
           "durable_validation_pending": true,
-          "retest": "B04-R02"
+          "retest": "B04-R02",
+          "failed_delayed_retest": "B04-R04",
+          "additional_retest": "B04-R05"
+        },
+        {
+          "id": "B04-R04",
+          "type": "recurrent_numerical_inversion",
+          "topic": "course-specific O/W 70 and W/O 30 water",
+          "response": "A",
+          "expected": "C",
+          "resolved": true,
+          "retest": "B04-R05",
+          "durable_validation_pending": true
         }
       ],
-      "next_review": "B05 or later session: spaced retest O/W 70 and W/O 30, course-specific values; remaining precipitation/suspension distinctions"
+      "next_review": "B06 or later: priority repeated O/W 70%, W/O 30% inversion, corrected but not durable; other physicochemical distinctions remain"
     },
     {
       "id": "4.4",
@@ -1186,7 +1232,7 @@
       "block": "B05",
       "class": "Semi-solid",
       "sources": "P5/M6",
-      "status": "etudie",
+      "status": "maitrise",
       "evidence": [
         {
           "date": "2026-12-16",
@@ -1201,17 +1247,26 @@
           "response": "C",
           "topic": "grinding aid and mass deduction for water-soluble base",
           "source": "P5/M6"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B05-U07",
+          "result": "correct",
+          "response": "A",
+          "topic": "dissolution water addition and mass deduction",
+          "source": "P5/M6"
         }
       ],
       "errors": [],
-      "next_review": "B05 end: dissolution, 5% and solid/liquid paraffin distinctions"
+      "next_review": "later block: grinding vs dissolution, 5% added liquid limit and compatibility"
     },
     {
       "id": "4.X1",
       "block": "B05",
       "class": "Semi-solid",
       "sources": "M6",
-      "status": "etudie",
+      "status": "maitrise",
       "evidence": [
         {
           "date": "2026-12-16",
@@ -1235,10 +1290,19 @@
           "response": "C",
           "topic": "refrigerated aqueous preservative-free ointment shelf life",
           "source": "M6"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B05-U06",
+          "result": "correct",
+          "response": "D",
+          "topic": "anhydrous eye and standard aqueous preservative-free shelf lives",
+          "source": "M6"
         }
       ],
       "errors": [],
-      "next_review": "B05 end: anhydrous eye ointments, standard aqueous preservative-free limit"
+      "next_review": "later block: all four shelf-life limits"
     },
     {
       "id": "4.9",
@@ -1346,17 +1410,35 @@
           "response": "B",
           "topic": "glycerol base softening hyperkeratotic epidermis",
           "source": "M5"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B05-U08",
+          "result": "correct",
+          "response": "C",
+          "topic": "lanolin water binding and lard melting range",
+          "source": "M5"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B05-U09",
+          "result": "correct",
+          "response": "A",
+          "topic": "Lekobaza interactions",
+          "source": "M4"
         }
       ],
       "errors": [],
-      "next_review": "B05 end: formula recall, lanolin, lard melting range, Lekobaza interactions"
+      "next_review": "cumulative recall: Eucerin I, exact cholesterol composition, PEG ratio, glycerol recipe, waxes, lanolin ratio and adverse effects"
     },
     {
       "id": "4.X2",
       "block": "B05",
       "class": "Semi-solid",
       "sources": "M8",
-      "status": "fragile",
+      "status": "etudie",
       "evidence": [
         {
           "date": "2026-12-16",
@@ -1401,6 +1483,37 @@
           "topic": "Tormentillae extract and ammonium sulfobituminate quantities",
           "source": "M8",
           "correct": "B"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B05-R01",
+          "result": "correct",
+          "response": "C",
+          "topic": "Tormentillae extract and ammonium sulfobituminate amounts",
+          "source": "M8",
+          "retest_of": "B05-U05"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B05-R02",
+          "result": "incorrect",
+          "response": "C",
+          "topic": "Lassar white petrolatum quantity",
+          "source": "M8",
+          "correct": "D",
+          "retest_of": "B05-U03"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B05-R03",
+          "result": "correct",
+          "response": "B",
+          "topic": "Lassar formula modification",
+          "source": "M8",
+          "retest_of": "B05-R02"
         }
       ],
       "errors": [
@@ -1410,11 +1523,22 @@
           "topic": "Tormentillae first two ingredient masses",
           "response": "2 g extract / 3 g ammonium sulfobituminate",
           "expected": "3 g extract / 2 g ammonium sulfobituminate",
-          "resolved": false,
+          "resolved": true,
+          "durable_validation_pending": true,
+          "retest": "B05-R01"
+        },
+        {
+          "id": "B05-R02",
+          "type": "composition_confusion",
+          "topic": "Lassar white petrolatum quantity",
+          "response": "45 g",
+          "expected": "48 g",
+          "resolved": true,
+          "retest": "B05-R03",
           "durable_validation_pending": true
         }
       ],
-      "next_review": "B05 retest: Tormentillae and Lassar composition"
+      "next_review": "B06 or cumulative: Lassar 48 g white petrolatum, Tormentillae 3 g extract/2 g ammonium sulfobituminate; other recipes and methods"
     },
     {
       "id": "4.10",
@@ -1799,8 +1923,8 @@
     ]
   },
   "unseen": {
-    "attempted": 42,
-    "correct": 37
+    "attempted": 52,
+    "correct": 45
   },
   "mock": {
     "attempted": 0,
@@ -3421,6 +3545,115 @@
       "id": "B05-U05",
       "type": "unseen_qcu",
       "result": "incorrect"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B05",
+      "unit": "4.1",
+      "id": "B04-R03",
+      "type": "unseen_qcu",
+      "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B05",
+      "unit": "4.3",
+      "id": "B04-R04",
+      "type": "unseen_qcu",
+      "result": "incorrect"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B05",
+      "unit": "4.X2",
+      "id": "B05-R01",
+      "type": "unseen_qcu",
+      "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B05",
+      "unit": "4.X1",
+      "id": "B05-U06",
+      "type": "unseen_qcu",
+      "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B05",
+      "unit": "4.8",
+      "id": "B05-U07",
+      "type": "unseen_qcu",
+      "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B05",
+      "unit": "4.9",
+      "id": "B05-U08",
+      "type": "unseen_qcu",
+      "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B05",
+      "unit": "4.X2",
+      "id": "B05-R02",
+      "type": "unseen_qcu",
+      "result": "incorrect"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B05",
+      "unit": "4.3",
+      "id": "B04-R05",
+      "type": "unseen_qcu",
+      "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B05",
+      "unit": "4.9",
+      "id": "B05-U09",
+      "type": "unseen_qcu",
+      "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B05",
+      "unit": "4.X2",
+      "id": "B05-R03",
+      "type": "unseen_qcu",
+      "result": "correct"
+    },
+    {
+      "event": "block_learning_completed",
+      "date": "2026-12-16",
+      "block": "B05",
+      "coverage": "4/4",
+      "annales_evaluable": "10/10",
+      "annales_non_evaluable": [],
+      "unseen": "10/12",
+      "initial_block_score": "18/19",
+      "block_only_score": "20/22",
+      "interblock_recalls": "2/3",
+      "session_score": "22/25",
+      "mastered_units": [
+        "4.8",
+        "4.X1"
+      ],
+      "remaining_validation": "Tormentillae and Lassar errors corrected after retest; delayed recall pending. B04 classification notion consolidated; repeated O/W/W/O water inversion corrected but delayed review needed. Individual base compositions and other recipe details remain for cumulative recall. Lanolin preparation wording unclear in M5.",
+      "next_block": "B06"
     }
   ],
   "reference_file": "Pharmacy_coll4_Referentiel_maitre.md"

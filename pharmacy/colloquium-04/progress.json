@@ -1698,6 +1698,15 @@
           "date": "2026-12-16",
           "type": "instruction_presented",
           "assessment": false
+        },
+        {
+          "date": "2026-12-16",
+          "type": "annale",
+          "id": 1,
+          "response": "C",
+          "result": "correct",
+          "source": "P6/L1",
+          "topic": "oral liquid preparations"
         }
       ],
       "errors": [],
@@ -2016,7 +2025,8 @@
       32,
       24,
       12,
-      29
+      29,
+      1
     ],
     "correct": [
       10,
@@ -2048,7 +2058,8 @@
       32,
       24,
       12,
-      29
+      29,
+      1
     ],
     "incorrect": [],
     "documentary_flags": [
@@ -3993,6 +4004,15 @@
         "6.X"
       ],
       "assessment": "pending"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B07",
+      "unit": "5.1",
+      "id": 1,
+      "type": "annale",
+      "result": "correct"
     }
   ],
   "reference_file": "Pharmacy_coll4_Referentiel_maitre.md"

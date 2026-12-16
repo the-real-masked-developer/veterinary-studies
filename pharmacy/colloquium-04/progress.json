@@ -2194,6 +2194,15 @@
           "date": "2026-12-16",
           "type": "instruction_presented",
           "assessment": false
+        },
+        {
+          "date": "2026-12-16",
+          "type": "annale",
+          "id": 4,
+          "response": "B",
+          "result": "correct",
+          "topic": "decoction raw materials",
+          "source": "P9/L5"
         }
       ],
       "errors": [],
@@ -2204,16 +2213,43 @@
       "block": "B08",
       "class": "Liquid",
       "sources": "P9/L5",
-      "status": "etudie",
+      "status": "maitrise",
       "evidence": [
         {
           "date": "2026-12-16",
           "type": "instruction_presented",
           "assessment": false
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B08-U05",
+          "response": "C",
+          "result": "correct",
+          "topic": "enzyme inactivation",
+          "source": "P9/L5"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B08-U06",
+          "response": "D",
+          "result": "correct",
+          "topic": "saccharin and avoidance of sugar",
+          "source": "L5"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B08-U07",
+          "response": "B",
+          "result": "correct",
+          "topic": "infusion plant material examples",
+          "source": "P9/L5"
         }
       ],
       "errors": [],
-      "next_review": "B08 initial assessment / cumulative recall"
+      "next_review": "later block / cumulative recall"
     },
     {
       "id": "8.4",
@@ -2226,6 +2262,15 @@
           "date": "2026-12-16",
           "type": "instruction_presented",
           "assessment": false
+        },
+        {
+          "date": "2026-12-16",
+          "type": "annale",
+          "id": 11,
+          "response": "B",
+          "result": "non_evaluable",
+          "topic": "macerate choice supported; mucilage destruction rationale not documented",
+          "source": "P9/L5"
         }
       ],
       "errors": [],
@@ -2236,16 +2281,43 @@
       "block": "B08",
       "class": "Liquid",
       "sources": "P9/L5",
-      "status": "etudie",
+      "status": "maitrise",
       "evidence": [
         {
           "date": "2026-12-16",
           "type": "instruction_presented",
           "assessment": false
+        },
+        {
+          "date": "2026-12-16",
+          "type": "annale",
+          "id": 41,
+          "response": "B",
+          "result": "correct",
+          "topic": "3.15 mm sieve",
+          "source": "P9/L5"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "annale",
+          "id": 57,
+          "response": "B",
+          "result": "correct",
+          "topic": "1.6 mm sieve",
+          "source": "P9/L5"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B08-U08",
+          "response": "D",
+          "result": "correct",
+          "topic": "0.5 mm sieve and flax exception",
+          "source": "P9/L5"
         }
       ],
       "errors": [],
-      "next_review": "B08 initial assessment / cumulative recall"
+      "next_review": "later block / cumulative recall"
     },
     {
       "id": "8.6",
@@ -2404,7 +2476,11 @@
       38,
       54,
       39,
-      14
+      14,
+      4,
+      11,
+      41,
+      57
     ],
     "correct": [
       10,
@@ -2441,7 +2517,10 @@
       2,
       37,
       3,
-      39
+      39,
+      4,
+      41,
+      57
     ],
     "incorrect": [],
     "documentary_flags": [
@@ -2486,12 +2565,13 @@
       45,
       38,
       54,
-      14
+      14,
+      11
     ]
   },
   "unseen": {
-    "attempted": 82,
-    "correct": 75
+    "attempted": 86,
+    "correct": 79
   },
   "mock": {
     "attempted": 0,
@@ -4684,6 +4764,78 @@
       "block": "B08",
       "unit": "7.3",
       "id": "B08-U04",
+      "type": "unseen_qcu",
+      "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B08",
+      "unit": "8.2",
+      "id": 4,
+      "type": "annale",
+      "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B08",
+      "unit": "8.4",
+      "id": 11,
+      "type": "annale",
+      "result": "non_evaluable"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B08",
+      "unit": "8.3",
+      "id": "B08-U05",
+      "type": "unseen_qcu",
+      "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B08",
+      "unit": "8.3",
+      "id": "B08-U06",
+      "type": "unseen_qcu",
+      "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B08",
+      "unit": "8.3",
+      "id": "B08-U07",
+      "type": "unseen_qcu",
+      "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B08",
+      "unit": "8.5",
+      "id": 41,
+      "type": "annale",
+      "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B08",
+      "unit": "8.5",
+      "id": 57,
+      "type": "annale",
+      "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B08",
+      "unit": "8.5",
+      "id": "B08-U08",
       "type": "unseen_qcu",
       "result": "correct"
     }

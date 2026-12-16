@@ -722,7 +722,7 @@
       "block": "B03",
       "class": "Solid",
       "sources": "P1/S10",
-      "status": "etudie",
+      "status": "fragile",
       "evidence": [
         {
           "date": "2026-12-16",
@@ -757,10 +757,30 @@
           "source": "S10–11",
           "topic": "universal melting point criterion unsupported; bases may dissolve",
           "reason": "universal melting point criterion unsupported; bases may dissolve"
+        },
+        {
+          "type": "predictive_qcu",
+          "id": "P05",
+          "date": "2026-12-17",
+          "result": "incorrect",
+          "response": "D",
+          "correct": "B",
+          "topic": "suppository storage maximum temperature",
+          "source": "S10"
         }
       ],
-      "errors": [],
-      "next_review": "cumulative recall: shapes, Latin synonyms, mechanisms, storage 25 C, quality; annales 23 and 36 non-evaluable"
+      "errors": [
+        {
+          "id": "P05",
+          "type": "numerical_confusion",
+          "topic": "suppository storage maximum temperature",
+          "response": "35°C",
+          "expected": "25°C",
+          "resolved": false,
+          "durable_validation_pending": true
+        }
+      ],
+      "next_review": "predictive recall after Q09"
     },
     {
       "id": "3.X3",
@@ -5837,12 +5857,19 @@
       "unit": "6.2",
       "result": "correct",
       "date": "2026-12-17"
+    },
+    {
+      "event": "predictive_assessment",
+      "id": "P05",
+      "unit": "3.X2",
+      "result": "incorrect",
+      "date": "2026-12-17"
     }
   ],
   "reference_file": "Pharmacy_coll4_Referentiel_maitre.md",
   "predictive_training": {
     "status": "active",
-    "attempted": 4,
+    "attempted": 5,
     "correct": 3,
     "profile": {
       "version": 1,
@@ -6086,6 +6113,13 @@
         "topic": "Tormentillae base proportions",
         "due_after_predictive_attempt": 7,
         "status": "pending"
+      },
+      {
+        "origin": "P05",
+        "unit": "3.X2",
+        "topic": "suppository storage maximum temperature",
+        "due_after_predictive_attempt": 9,
+        "status": "pending"
       }
     ],
     "prior_unseen_score_preserved": true,
@@ -6122,6 +6156,16 @@
         "topic": "gargle drops substance classes",
         "result": "correct",
         "source": "L3",
+        "date": "2026-12-17"
+      },
+      {
+        "id": "P05",
+        "unit": "3.X2",
+        "topic": "suppository storage maximum temperature",
+        "result": "incorrect",
+        "response": "D",
+        "correct": "B",
+        "source": "S10",
         "date": "2026-12-17"
       }
     ]

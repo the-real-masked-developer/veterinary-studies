@@ -1945,6 +1945,15 @@
           "result": "correct",
           "source": "P8/L3",
           "topic": "usual single dose in drops"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B07-U07",
+          "response": "C",
+          "result": "correct",
+          "source": "P8/L3",
+          "topic": "single drop mass"
         }
       ],
       "errors": [],
@@ -2255,8 +2264,8 @@
     ]
   },
   "unseen": {
-    "attempted": 69,
-    "correct": 62
+    "attempted": 70,
+    "correct": 63
   },
   "mock": {
     "attempted": 0,
@@ -4279,6 +4288,15 @@
       "id": 54,
       "type": "annale",
       "result": "non_evaluable"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B07",
+      "unit": "6.4",
+      "id": "B07-U07",
+      "type": "unseen_qcu",
+      "result": "correct"
     }
   ],
   "reference_file": "Pharmacy_coll4_Referentiel_maitre.md"

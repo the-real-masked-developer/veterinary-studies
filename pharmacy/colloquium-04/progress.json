@@ -1798,6 +1798,15 @@
           "date": "2026-12-16",
           "type": "instruction_presented",
           "assessment": false
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B07-U02",
+          "response": "D",
+          "result": "correct",
+          "source": "P7/L2",
+          "topic": "oral solution household measures"
         }
       ],
       "errors": [],
@@ -2136,8 +2145,8 @@
     ]
   },
   "unseen": {
-    "attempted": 64,
-    "correct": 57
+    "attempted": 65,
+    "correct": 58
   },
   "mock": {
     "attempted": 0,
@@ -4069,6 +4078,15 @@
       "block": "B07",
       "unit": "5.2",
       "id": "B07-U01",
+      "type": "unseen_qcu",
+      "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B07",
+      "unit": "5.5",
+      "id": "B07-U02",
       "type": "unseen_qcu",
       "result": "correct"
     }

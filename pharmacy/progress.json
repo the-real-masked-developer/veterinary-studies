@@ -488,6 +488,13 @@
           "id": 21,
           "result": "non_evaluable",
           "response": "B"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "annale",
+          "id": 46,
+          "result": "correct",
+          "response": "C"
         }
       ],
       "errors": [],
@@ -987,7 +994,8 @@
       20,
       16,
       17,
-      21
+      21,
+      46
     ],
     "correct": [
       10,
@@ -996,7 +1004,8 @@
       15,
       20,
       16,
-      17
+      17,
+      46
     ],
     "incorrect": [],
     "documentary_flags": [
@@ -2026,6 +2035,14 @@
       "block": "B02",
       "annale": 21,
       "result": "non_evaluable",
+      "unit": "3.2"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B02",
+      "annale": 46,
+      "result": "correct",
       "unit": "3.2"
     }
   ],

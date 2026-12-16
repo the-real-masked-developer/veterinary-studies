@@ -8,8 +8,8 @@
     "M": "Semi-solid class",
     "L": "Liquid class"
   },
-  "current_block": "B07",
-  "awaiting_authorization": false,
+  "current_block": "B08",
+  "awaiting_authorization": true,
   "blocks": [
     {
       "id": "B01",
@@ -1710,7 +1710,7 @@
         }
       ],
       "errors": [],
-      "next_review": "B07 initial assessment"
+      "next_review": "cumulative recall: cutaneous vs oral, excipients and reconstitution"
     },
     {
       "id": "5.2",
@@ -1744,7 +1744,7 @@
         }
       ],
       "errors": [],
-      "next_review": "B07 initial assessment"
+      "next_review": "cumulative recall: all solvents and Latin names; ethanol values and unclear calculation basis"
     },
     {
       "id": "5.3",
@@ -1821,7 +1821,7 @@
         }
       ],
       "errors": [],
-      "next_review": "B07 initial assessment"
+      "next_review": "cumulative recall: external indications/solvents, routes and micro-enema example"
     },
     {
       "id": "5.5",
@@ -1908,7 +1908,7 @@
         }
       ],
       "errors": [],
-      "next_review": "B07 initial assessment"
+      "next_review": "cumulative recall: preparation methods and solvent options; oral composition and exclusions now confirmed"
     },
     {
       "id": "6.2",
@@ -1940,17 +1940,26 @@
           "result": "correct",
           "source": "P7-8/L3",
           "topic": "external gargles contrasted with oral drop classes"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B07-U15",
+          "response": "A",
+          "result": "correct",
+          "source": "P7-8/L3",
+          "topic": "complete external versus oral drops classification"
         }
       ],
       "errors": [],
-      "next_review": "B07 initial assessment"
+      "next_review": "cumulative recall: ear/nasal agents, local effect and glycerol; nasal isotonicity and microbial requirements not documented"
     },
     {
       "id": "6.3",
       "block": "B07",
       "class": "Liquid",
       "sources": "P7-8/L3",
-      "status": "etudie",
+      "status": "maitrise",
       "evidence": [
         {
           "date": "2026-12-16",
@@ -1965,10 +1974,19 @@
           "result": "correct",
           "source": "P7-8/L3",
           "topic": "external gargles contrasted with oral drop classes"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B07-U15",
+          "response": "A",
+          "result": "correct",
+          "source": "P7-8/L3",
+          "topic": "complete external versus oral drops classification"
         }
       ],
       "errors": [],
-      "next_review": "B07 initial assessment"
+      "next_review": "later block / next session: three oral drop categories and Latin names"
     },
     {
       "id": "6.4",
@@ -2336,8 +2354,8 @@
     ]
   },
   "unseen": {
-    "attempted": 77,
-    "correct": 70
+    "attempted": 78,
+    "correct": 71
   },
   "mock": {
     "attempted": 0,
@@ -4435,6 +4453,41 @@
       "id": "B07-U14",
       "type": "unseen_qcu",
       "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B07",
+      "unit": "6.3",
+      "related_units": [
+        "6.2"
+      ],
+      "id": "B07-U15",
+      "type": "unseen_qcu",
+      "result": "correct"
+    },
+    {
+      "event": "block_learning_completed",
+      "date": "2026-12-16",
+      "block": "B07",
+      "coverage": "10/10",
+      "annales_evaluable": "4/4",
+      "annales_non_evaluable": [
+        38,
+        54
+      ],
+      "unseen": "15/15",
+      "initial_block_score": "19/19",
+      "block_only_score": "19/19",
+      "mastered_units": [
+        "5.3",
+        "5.5",
+        "6.3",
+        "6.4",
+        "6.X"
+      ],
+      "remaining_validation": "No confirmed errors; oral drop composition independently verified after partial annale 38. Initial mastery of five units only; no durable whole-unit validation. Remaining detail-level review scheduled for cumulative recall. No earlier-block re-teaching.",
+      "next_block": "B08"
     }
   ],
   "reference_file": "Pharmacy_coll4_Referentiel_maitre.md"

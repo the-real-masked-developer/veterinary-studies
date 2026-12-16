@@ -534,6 +534,13 @@
           "date": "2026-12-15",
           "type": "instruction_presented",
           "assessment": false
+        },
+        {
+          "date": "2026-12-16",
+          "type": "annale",
+          "id": 47,
+          "result": "correct",
+          "response": "A"
         }
       ],
       "errors": [],
@@ -995,7 +1002,8 @@
       16,
       17,
       21,
-      46
+      46,
+      47
     ],
     "correct": [
       10,
@@ -1005,7 +1013,8 @@
       20,
       16,
       17,
-      46
+      46,
+      47
     ],
     "incorrect": [],
     "documentary_flags": [
@@ -2044,6 +2053,14 @@
       "annale": 46,
       "result": "correct",
       "unit": "3.2"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B02",
+      "annale": 47,
+      "result": "correct",
+      "unit": "3.4"
     }
   ],
   "reference_file": "Pharmacy_coll4_Referentiel_maitre.md"

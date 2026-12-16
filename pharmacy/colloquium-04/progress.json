@@ -5758,7 +5758,257 @@
       "global_score": "155/165",
       "next_block": "FINAL_CONSOLIDATION",
       "mock_status": "0/50"
+    },
+    {
+      "event": "predictive_assessment_profile_established",
+      "date": "2026-12-17",
+      "corpus_count": 57,
+      "validation": "descriptive internal split, not independent prediction",
+      "assessment_started": false,
+      "awaiting_authorization": true
     }
   ],
-  "reference_file": "Pharmacy_coll4_Referentiel_maitre.md"
+  "reference_file": "Pharmacy_coll4_Referentiel_maitre.md",
+  "predictive_training": {
+    "status": "profile_ready_awaiting_authorization",
+    "attempted": 0,
+    "correct": 0,
+    "profile": {
+      "version": 1,
+      "analysis_date": "2026-12-17",
+      "corpus_count": 57,
+      "source_scope": "Only the four supplied course PDFs for knowledge; the compiled prior questions are style evidence only. No provenance allowing separation into independently dated exam papers.",
+      "theme_counts": {
+        "Solid": 17,
+        "Semi-solid": 19,
+        "Liquid": 21
+      },
+      "block_counts": {
+        "B01": 6,
+        "B02": 5,
+        "B03": 6,
+        "B04": 7,
+        "B05": 10,
+        "B06": 2,
+        "B07": 6,
+        "B08": 8,
+        "B09": 7
+      },
+      "primary_family_counts": {
+        "taxonomy": 11,
+        "composition_function": 7,
+        "numeric": 12,
+        "preparation_storage": 10,
+        "use_application": 7,
+        "property_cause": 10
+      },
+      "family_coding_note": "One primary pedagogical family assigned per question; overlaps are possible, especially for quantitative compositions and procedures. Counts include documentary-neutralized items for style only.",
+      "secondary_style_counts": {
+        "completion_stems": 55,
+        "direct_interrogative": 2,
+        "conditional_or_context_stems": 4,
+        "items_with_digits": 18,
+        "items_with_absolute_option_word": 11,
+        "median_stem_whitespace_words": 5,
+        "median_option_whitespace_words": 2,
+        "stem_word_range": [
+          2,
+          21
+        ],
+        "option_word_range": [
+          1,
+          12
+        ],
+        "explicit_negative_question_stems": 0,
+        "calculation_items": 0
+      },
+      "evaluable_option_bias": {
+        "n": 47,
+        "position_counts": {
+          "A": 2,
+          "B": 27,
+          "C": 17,
+          "D": 1
+        },
+        "correct_uniquely_longest_by_word_count": 22,
+        "correct_longest_or_tied": 41,
+        "note": "Do not imitate positional or length-based cues."
+      },
+      "unit_coverage": {
+        "direct_annale_units": 35,
+        "no_direct_annale_units": [
+          "1.1",
+          "1.2",
+          "2.1",
+          "2.3",
+          "3.1",
+          "4.1",
+          "4.2",
+          "4.6",
+          "4.8",
+          "5.2",
+          "5.4",
+          "5.5",
+          "6.3",
+          "6.X",
+          "7.3",
+          "8.1",
+          "8.3",
+          "8.6",
+          "8.8",
+          "8.10"
+        ],
+        "no_evaluable_annale_units": [
+          "1.1",
+          "1.2",
+          "2.1",
+          "2.3",
+          "3.1",
+          "3.X2",
+          "4.1",
+          "4.2",
+          "4.4",
+          "4.6",
+          "4.8",
+          "5.2",
+          "5.4",
+          "5.5",
+          "6.1",
+          "6.2",
+          "6.3",
+          "6.X",
+          "7.1",
+          "7.3",
+          "8.1",
+          "8.3",
+          "8.4",
+          "8.6",
+          "8.8",
+          "8.10"
+        ]
+      },
+      "candidate_unit_priority_maximum": {
+        "high": [
+          "1.2",
+          "2.2",
+          "2.3",
+          "2.4",
+          "2.5",
+          "3.2",
+          "3.4",
+          "3.X3",
+          "4.2",
+          "4.4",
+          "4.5",
+          "4.6",
+          "4.8",
+          "4.X1",
+          "4.9",
+          "4.X2",
+          "5.2",
+          "5.5",
+          "6.4",
+          "7.1",
+          "8.2",
+          "8.3",
+          "8.4",
+          "8.5",
+          "8.6",
+          "8.7",
+          "8.8",
+          "8.9",
+          "8.10",
+          "8.X1",
+          "8.X3"
+        ],
+        "medium": [
+          "1.1",
+          "2.X",
+          "3.1",
+          "3.3",
+          "3.5",
+          "3.X1",
+          "3.X2",
+          "3.X4",
+          "4.1",
+          "4.3",
+          "4.7",
+          "4.10",
+          "5.1",
+          "5.3",
+          "5.4",
+          "6.1",
+          "6.2",
+          "6.3",
+          "6.X",
+          "7.2",
+          "7.3",
+          "8.1",
+          "8.X2"
+        ],
+        "coverage": [
+          "2.1"
+        ]
+      },
+      "priority_note": "Unit-level highest priority candidate only; assign each new item individually. High requires explicit emphasis or multiple analogues; medium coherent pattern; coverage covers untested but source-supported residual details. None excluded from scope.",
+      "generation_policy": [
+        "Identify a precise source-backed fact, then change the direction or tested sibling in a classification, composition, numeric range, property, exception or preparation sequence.",
+        "Use four homogeneous English options with distinct and plausible alternatives; ensure single source-supported answer; screen contradictions, numeric units, accidental cues and repetition.",
+        "Never present answer, priority, or page before response. Explain each option and cite exact PDF page after response.",
+        "Use targeted practice separately from the representative mock. Mix answer positions without predictable sequence."
+      ],
+      "validation": {
+        "method": "retrospective descriptive internal split by every fifth item number; not genuine blind holdout because entire compilation had been read for audit and provenance unknown",
+        "train_n": 46,
+        "holdout_n": 11,
+        "train_class_counts": {
+          "Solid": 13,
+          "Semi-solid": 14,
+          "Liquid": 19
+        },
+        "holdout_class_counts": {
+          "Solid": 4,
+          "Semi-solid": 5,
+          "Liquid": 2
+        },
+        "train_family_counts": {
+          "taxonomy": 10,
+          "composition_function": 5,
+          "numeric": 9,
+          "preparation_storage": 8,
+          "use_application": 7,
+          "property_cause": 7
+        },
+        "holdout_family_counts": {
+          "taxonomy": 1,
+          "composition_function": 2,
+          "numeric": 3,
+          "preparation_storage": 2,
+          "use_application": 0,
+          "property_cause": 3
+        },
+        "heldout_families_present_in_training": 5,
+        "heldout_distinct_families": 5,
+        "heldout_items_sharing_exact_training_unit": 5,
+        "train_median_stem_words": 5,
+        "holdout_median_stem_words": 5,
+        "train_median_option_words": 2,
+        "holdout_median_option_words": 3,
+        "train_items_with_digits": 14,
+        "holdout_items_with_digits": 4,
+        "conclusion": "Broad style and families recur; exact unit and class proportions generalize poorly on this small split; difficulty cannot be calibrated without independent outcomes; no demonstrated exam-prediction probability."
+      },
+      "mock_blueprint": {
+        "question_count": 50,
+        "theme_counts": {
+          "Solid": 15,
+          "Semi-solid": 17,
+          "Liquid": 18
+        },
+        "note": "Rounded descriptive corpus mix, not forecast. Do not tailor mock to learner weaknesses."
+      }
+    },
+    "review_queue": [],
+    "prior_unseen_score_preserved": true
+  }
 }

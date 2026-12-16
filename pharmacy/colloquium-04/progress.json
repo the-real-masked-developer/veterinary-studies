@@ -8,8 +8,8 @@
     "M": "Semi-solid class",
     "L": "Liquid class"
   },
-  "current_block": "B08",
-  "awaiting_authorization": false,
+  "current_block": "B09",
+  "awaiting_authorization": true,
   "blocks": [
     {
       "id": "B01",
@@ -1784,10 +1784,20 @@
           "result": "correct",
           "source": "L2",
           "topic": "suspension particle size"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B07-R02",
+          "response": "C",
+          "result": "correct",
+          "topic": "three solution particle size ranges",
+          "source": "L2/P7",
+          "delayed": true
         }
       ],
       "errors": [],
-      "next_review": "later block / next session: particle sizes and filtration"
+      "next_review": "Delayed three particle size ranges successful; full unit filtration delayed validation pending"
     },
     {
       "id": "5.4",
@@ -2026,10 +2036,20 @@
           "result": "correct",
           "source": "P8/L3",
           "topic": "drop mass determining factors"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B07-R01",
+          "response": "B",
+          "result": "correct",
+          "topic": "usual drops dose and mass",
+          "source": "P8/L3",
+          "delayed": true
         }
       ],
       "errors": [],
-      "next_review": "later block / next session: dosing and drop mass"
+      "next_review": "Delayed recall of dose and mass successful; four mass factors still need delayed validation"
     },
     {
       "id": "6.X",
@@ -2097,7 +2117,7 @@
         }
       ],
       "errors": [],
-      "next_review": "B08 initial assessment / cumulative recall"
+      "next_review": "Cumulative: mixture examples, cloudiness and redispersion; annale 14 unsupported"
     },
     {
       "id": "7.2",
@@ -2165,7 +2185,7 @@
         }
       ],
       "errors": [],
-      "next_review": "B08 initial assessment / cumulative recall"
+      "next_review": "Cumulative: spoon quantities; one direct assessment"
     },
     {
       "id": "8.1",
@@ -2178,10 +2198,19 @@
           "date": "2026-12-16",
           "type": "instruction_presented",
           "assessment": false
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B08-U16",
+          "response": "B",
+          "result": "correct",
+          "topic": "fresh aqueous extracts of dried plant materials",
+          "source": "P8/L5"
         }
       ],
       "errors": [],
-      "next_review": "B08 initial assessment / cumulative recall"
+      "next_review": "Cumulative: shared definition and Latin terms; one direct assessment"
     },
     {
       "id": "8.2",
@@ -2206,7 +2235,7 @@
         }
       ],
       "errors": [],
-      "next_review": "B08 initial assessment / cumulative recall"
+      "next_review": "Cumulative: eligible/excluded raw materials and examples"
     },
     {
       "id": "8.3",
@@ -2271,10 +2300,41 @@
           "result": "non_evaluable",
           "topic": "macerate choice supported; mucilage destruction rationale not documented",
           "source": "P9/L5"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B08-U17",
+          "response": "A",
+          "result": "incorrect",
+          "topic": "maceration required even when decoction prescribed",
+          "source": "P9/L5",
+          "correct": "C"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B08-U20",
+          "response": "A",
+          "result": "correct",
+          "topic": "maceration for flax seeds even if infusion prescribed",
+          "source": "P9/L5",
+          "retest_of": "B08-U17"
         }
       ],
-      "errors": [],
-      "next_review": "B08 initial assessment / cumulative recall"
+      "errors": [
+        {
+          "id": "B08-U17",
+          "type": "incorrect_preparation_selection",
+          "topic": "mucilage material prescribed as decoction",
+          "response": "decoction",
+          "expected": "maceration",
+          "resolved": true,
+          "retest": "B08-U20",
+          "durable_validation_pending": true
+        }
+      ],
+      "next_review": "B09 / final cumulative recall: corrected same-session; delayed retest pending"
     },
     {
       "id": "8.5",
@@ -2324,64 +2384,139 @@
       "block": "B08",
       "class": "Liquid",
       "sources": "P9/L5",
-      "status": "etudie",
+      "status": "maitrise",
       "evidence": [
         {
           "date": "2026-12-16",
           "type": "instruction_presented",
           "assessment": false
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B08-U09",
+          "response": "C",
+          "result": "correct",
+          "topic": "ordinary plant material-to-extract ratios",
+          "source": "P9/L5"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B08-U10",
+          "response": "A",
+          "result": "correct",
+          "topic": "highly active plant material ratio",
+          "source": "L5/P9"
         }
       ],
       "errors": [],
-      "next_review": "B08 initial assessment / cumulative recall"
+      "next_review": "later block / cumulative recall"
     },
     {
       "id": "8.7",
       "block": "B08",
       "class": "Liquid",
       "sources": "P9-10/L5",
-      "status": "etudie",
+      "status": "maitrise",
       "evidence": [
         {
           "date": "2026-12-16",
           "type": "instruction_presented",
           "assessment": false
+        },
+        {
+          "date": "2026-12-16",
+          "type": "annale",
+          "id": 5,
+          "response": "C",
+          "result": "correct",
+          "topic": "decoction heat time and temperature",
+          "source": "P10"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B08-U11",
+          "response": "B",
+          "result": "correct",
+          "topic": "decoction preparation sequence",
+          "source": "P9-10"
         }
       ],
       "errors": [],
-      "next_review": "B08 initial assessment / cumulative recall"
+      "next_review": "later block / cumulative recall"
     },
     {
       "id": "8.8",
       "block": "B08",
       "class": "Liquid",
       "sources": "P10/L5",
-      "status": "etudie",
+      "status": "maitrise",
       "evidence": [
         {
           "date": "2026-12-16",
           "type": "instruction_presented",
           "assessment": false
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B08-U12",
+          "response": "D",
+          "result": "correct",
+          "topic": "infusion heat and rest sequence",
+          "source": "P10"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B08-U18",
+          "response": "D",
+          "result": "correct",
+          "topic": "shared final sequence decoction and infusion",
+          "source": "P10",
+          "related_units": [
+            "8.7"
+          ]
         }
       ],
       "errors": [],
-      "next_review": "B08 initial assessment / cumulative recall"
+      "next_review": "later block / cumulative recall"
     },
     {
       "id": "8.9",
       "block": "B08",
       "class": "Liquid",
       "sources": "P10/L5",
-      "status": "etudie",
+      "status": "maitrise",
       "evidence": [
         {
           "date": "2026-12-16",
           "type": "instruction_presented",
           "assessment": false
+        },
+        {
+          "date": "2026-12-16",
+          "type": "annale",
+          "id": 40,
+          "response": "C",
+          "result": "correct",
+          "topic": "maceration time and temperature",
+          "source": "P10"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B08-U13",
+          "response": "B",
+          "result": "correct",
+          "topic": "maceration final rinse",
+          "source": "P10"
         }
       ],
       "errors": [],
-      "next_review": "B08 initial assessment / cumulative recall"
+      "next_review": "later block / cumulative recall"
     },
     {
       "id": "8.10",
@@ -2394,10 +2529,50 @@
           "date": "2026-12-16",
           "type": "instruction_presented",
           "assessment": false
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B08-U14",
+          "response": "D",
+          "result": "correct",
+          "topic": "extract storage time and temperature",
+          "source": "P10/L5"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B08-U15",
+          "response": "C",
+          "result": "incorrect",
+          "topic": "preservative methyl:propyl ratio",
+          "source": "L5",
+          "correct": "A"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B08-U19",
+          "response": "B",
+          "result": "correct",
+          "topic": "methyl hydroxybenzoate 10 parts",
+          "source": "L5",
+          "retest_of": "B08-U15"
         }
       ],
-      "errors": [],
-      "next_review": "B08 initial assessment / cumulative recall"
+      "errors": [
+        {
+          "id": "B08-U15",
+          "type": "ratio_reversal",
+          "topic": "methyl:propyl preservative ratio",
+          "response": "1:10",
+          "expected": "10:1",
+          "resolved": true,
+          "retest": "B08-U19",
+          "durable_validation_pending": true
+        }
+      ],
+      "next_review": "B09 / final cumulative recall: corrected same-session; delayed retest pending"
     },
     {
       "id": "8.X1",
@@ -2480,7 +2655,9 @@
       4,
       11,
       41,
-      57
+      57,
+      5,
+      40
     ],
     "correct": [
       10,
@@ -2520,7 +2697,9 @@
       39,
       4,
       41,
-      57
+      57,
+      5,
+      40
     ],
     "incorrect": [],
     "documentary_flags": [
@@ -2570,8 +2749,8 @@
     ]
   },
   "unseen": {
-    "attempted": 86,
-    "correct": 79
+    "attempted": 100,
+    "correct": 91
   },
   "mock": {
     "attempted": 0,
@@ -4838,6 +5017,183 @@
       "id": "B08-U08",
       "type": "unseen_qcu",
       "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B08",
+      "unit": "8.6",
+      "id": "B08-U09",
+      "type": "unseen_qcu",
+      "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B08",
+      "unit": "8.6",
+      "id": "B08-U10",
+      "type": "unseen_qcu",
+      "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B08",
+      "unit": "8.7",
+      "id": 5,
+      "type": "annale",
+      "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B08",
+      "unit": "8.7",
+      "id": "B08-U11",
+      "type": "unseen_qcu",
+      "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B08",
+      "unit": "8.8",
+      "id": "B08-U12",
+      "type": "unseen_qcu",
+      "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B08",
+      "unit": "8.9",
+      "id": 40,
+      "type": "annale",
+      "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B08",
+      "unit": "8.9",
+      "id": "B08-U13",
+      "type": "unseen_qcu",
+      "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B08",
+      "unit": "8.10",
+      "id": "B08-U14",
+      "type": "unseen_qcu",
+      "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B08",
+      "unit": "8.10",
+      "id": "B08-U15",
+      "type": "unseen_qcu",
+      "result": "incorrect"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B08",
+      "unit": "8.1",
+      "id": "B08-U16",
+      "type": "unseen_qcu",
+      "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B08",
+      "unit": "8.4",
+      "id": "B08-U17",
+      "type": "unseen_qcu",
+      "result": "incorrect"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B08",
+      "unit": "8.8",
+      "id": "B08-U18",
+      "type": "unseen_qcu",
+      "result": "correct",
+      "related_units": [
+        "8.7"
+      ]
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B08",
+      "unit": "8.10",
+      "id": "B08-U19",
+      "type": "unseen_qcu",
+      "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B08",
+      "unit": "8.4",
+      "id": "B08-U20",
+      "type": "unseen_qcu",
+      "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B08",
+      "unit": "6.4",
+      "id": "B07-R01",
+      "type": "unseen_qcu",
+      "result": "correct",
+      "delayed": true,
+      "origin_block": "B07"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B08",
+      "unit": "5.3",
+      "id": "B07-R02",
+      "type": "unseen_qcu",
+      "result": "correct",
+      "delayed": true,
+      "origin_block": "B07"
+    },
+    {
+      "event": "block_learning_completed",
+      "date": "2026-12-16",
+      "block": "B08",
+      "coverage": "13/13",
+      "annales_evaluable": "6/6",
+      "annales_non_evaluable": [
+        11,
+        14
+      ],
+      "unseen": "18/20",
+      "initial_block_score": "22/24",
+      "block_only_score": "24/26",
+      "delayed_B07_recall": "2/2",
+      "mastered_units": [
+        "7.2",
+        "8.3",
+        "8.5",
+        "8.6",
+        "8.7",
+        "8.8",
+        "8.9"
+      ],
+      "remaining_validation": "Two errors corrected in same-session retests; delayed validation pending for mucilage preparation exception and preservative ratio. B07 two delayed retrievals correct; no whole-unit durable claims. Cumulative recall of untested details pending.",
+      "next_block": "B09"
     }
   ],
   "reference_file": "Pharmacy_coll4_Referentiel_maitre.md"

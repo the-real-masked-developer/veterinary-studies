@@ -9,7 +9,7 @@
     "L": "Liquid class"
   },
   "current_block": "B07",
-  "awaiting_authorization": true,
+  "awaiting_authorization": false,
   "blocks": [
     {
       "id": "B01",
@@ -1692,50 +1692,80 @@
       "block": "B07",
       "class": "Liquid",
       "sources": "P6/L1",
-      "status": "non_etudie",
-      "evidence": [],
+      "status": "etudie",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "instruction_presented",
+          "assessment": false
+        }
+      ],
       "errors": [],
-      "next_review": null
+      "next_review": "B07 initial assessment"
     },
     {
       "id": "5.2",
       "block": "B07",
       "class": "Liquid",
       "sources": "P6-7/L1-2",
-      "status": "non_etudie",
-      "evidence": [],
+      "status": "etudie",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "instruction_presented",
+          "assessment": false
+        }
+      ],
       "errors": [],
-      "next_review": null
+      "next_review": "B07 initial assessment"
     },
     {
       "id": "5.3",
       "block": "B07",
       "class": "Liquid",
       "sources": "P7/L2",
-      "status": "non_etudie",
-      "evidence": [],
+      "status": "etudie",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "instruction_presented",
+          "assessment": false
+        }
+      ],
       "errors": [],
-      "next_review": null
+      "next_review": "B07 initial assessment"
     },
     {
       "id": "5.4",
       "block": "B07",
       "class": "Liquid",
       "sources": "P7/L2-3",
-      "status": "non_etudie",
-      "evidence": [],
+      "status": "etudie",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "instruction_presented",
+          "assessment": false
+        }
+      ],
       "errors": [],
-      "next_review": null
+      "next_review": "B07 initial assessment"
     },
     {
       "id": "5.5",
       "block": "B07",
       "class": "Liquid",
       "sources": "P7/L2",
-      "status": "non_etudie",
-      "evidence": [],
+      "status": "etudie",
+      "evidence": [
+        {
+          "date": "2026-12-16",
+          "type": "instruction_presented",
+          "assessment": false
+        }
+      ],
       "errors": [],
-      "next_review": null
+      "next_review": "B07 initial assessment"
     },
     {
       "id": "6.1",
@@ -3942,6 +3972,27 @@
       ],
       "remaining_validation": "Initial mastery of liniments validated, later recall required. B04 emulsion ratios and B05 Lassar/Tormentillae composition delayed recalls all correct; later confirmation of durability, no whole-unit consolidation. Solid and Semi-solid instruction complete; Liquid not started.",
       "next_block": "B07"
+    },
+    {
+      "event": "block_instruction_started",
+      "date": "2026-12-16",
+      "block": "B07",
+      "units": [
+        "5.1",
+        "5.2",
+        "5.3",
+        "5.4",
+        "5.5"
+      ],
+      "coverage": "5/10",
+      "remaining_units": [
+        "6.1",
+        "6.2",
+        "6.3",
+        "6.4",
+        "6.X"
+      ],
+      "assessment": "pending"
     }
   ],
   "reference_file": "Pharmacy_coll4_Referentiel_maitre.md"

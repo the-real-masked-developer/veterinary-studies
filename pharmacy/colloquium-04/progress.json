@@ -1807,6 +1807,15 @@
           "result": "correct",
           "source": "P7/L2",
           "topic": "oral solution household measures"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B07-U03",
+          "response": "B",
+          "result": "correct",
+          "source": "L2",
+          "topic": "corrigens concentrations"
         }
       ],
       "errors": [],
@@ -2145,8 +2154,8 @@
     ]
   },
   "unseen": {
-    "attempted": 65,
-    "correct": 58
+    "attempted": 66,
+    "correct": 59
   },
   "mock": {
     "attempted": 0,
@@ -4087,6 +4096,15 @@
       "block": "B07",
       "unit": "5.5",
       "id": "B07-U02",
+      "type": "unseen_qcu",
+      "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B07",
+      "unit": "5.5",
+      "id": "B07-U03",
       "type": "unseen_qcu",
       "result": "correct"
     }

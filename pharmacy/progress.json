@@ -8,8 +8,8 @@
     "M": "Semi-solid class",
     "L": "Liquid class"
   },
-  "current_block": "B02",
-  "awaiting_authorization": false,
+  "current_block": "B03",
+  "awaiting_authorization": true,
   "blocks": [
     {
       "id": "B01",
@@ -308,6 +308,17 @@
           "result": "correct",
           "topic": "external powder maximum particle size",
           "retest_of": "B01-U05"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B01-R01",
+          "result": "correct",
+          "response": "D",
+          "topic": "external powder maximum particle size",
+          "retest_of": "B01-U05",
+          "delayed": true,
+          "source": "P2/S1"
         }
       ],
       "errors": [
@@ -319,10 +330,11 @@
           "expected": "0.16 mm",
           "resolved": true,
           "retest": "B01-U08",
-          "durable_validation_pending": true
+          "durable_validation_pending": false,
+          "delayed_retest": "B01-R01"
         }
       ],
-      "next_review": "later block / next session"
+      "next_review": "cumulative recall: oral vs external limits"
     },
     {
       "id": "2.4",
@@ -465,10 +477,19 @@
           "date": "2026-12-15",
           "type": "instruction_presented",
           "assessment": false
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B02-U08",
+          "result": "correct",
+          "response": "A",
+          "topic": "Brockedon 1843",
+          "source": "S5"
         }
       ],
       "errors": [],
-      "next_review": "B02 assessment / later cumulative recall"
+      "next_review": "cumulative recall: definition, dose, routes, shape"
     },
     {
       "id": "3.2",
@@ -495,10 +516,28 @@
           "id": 46,
           "result": "correct",
           "response": "C"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B02-U01",
+          "result": "correct",
+          "response": "C",
+          "topic": "glidant functions",
+          "source": "S6"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B02-U02",
+          "result": "correct",
+          "response": "B",
+          "topic": "swelling disintegrants",
+          "source": "S6"
         }
       ],
       "errors": [],
-      "next_review": "B02 assessment / later cumulative recall"
+      "next_review": "cumulative recall: all excipient categories and examples, especially fillers and adsorbents"
     },
     {
       "id": "3.3",
@@ -521,7 +560,7 @@
         }
       ],
       "errors": [],
-      "next_review": "B02 assessment / later cumulative recall"
+      "next_review": "cumulative recall: remaining coating functions"
     },
     {
       "id": "3.4",
@@ -541,17 +580,53 @@
           "id": 47,
           "result": "correct",
           "response": "A"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B02-U03",
+          "result": "correct",
+          "response": "D",
+          "topic": "buccal location and first-pass avoidance",
+          "source": "S7"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B02-U04",
+          "result": "correct",
+          "response": "C",
+          "topic": "enteric coating purposes",
+          "source": "S7"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B02-U06",
+          "result": "correct",
+          "response": "B",
+          "topic": "prolonged release duration and crushing risk",
+          "source": "S7"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B02-U07",
+          "result": "correct",
+          "response": "D",
+          "topic": "combined immediate and sustained release construction",
+          "source": "S8"
         }
       ],
       "errors": [],
-      "next_review": "B02 assessment / later cumulative recall"
+      "next_review": "cumulative recall: oral-release comparisons, immediate release and remaining release mechanisms"
     },
     {
       "id": "3.5",
       "block": "B02",
       "class": "Solid",
       "sources": "P3-4/S8",
-      "status": "etudie",
+      "status": "maitrise",
       "evidence": [
         {
           "date": "2026-12-15",
@@ -564,10 +639,19 @@
           "id": 17,
           "result": "correct",
           "response": "B"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "unseen_qcu",
+          "id": "B02-U05",
+          "result": "correct",
+          "response": "D",
+          "topic": "implant administration and duration",
+          "source": "S8"
         }
       ],
       "errors": [],
-      "next_review": "B02 assessment / later cumulative recall"
+      "next_review": "delayed recall: preparation of liquids versus implants"
     },
     {
       "id": "3.X1",
@@ -1056,8 +1140,8 @@
     ]
   },
   "unseen": {
-    "attempted": 8,
-    "correct": 7
+    "attempted": 17,
+    "correct": 16
   },
   "mock": {
     "attempted": 0,
@@ -2061,6 +2145,102 @@
       "annale": 47,
       "result": "correct",
       "unit": "3.4"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B02",
+      "unit": "3.2",
+      "id": "B02-U01",
+      "result": "correct",
+      "type": "unseen_qcu"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B02",
+      "unit": "3.2",
+      "id": "B02-U02",
+      "result": "correct",
+      "type": "unseen_qcu"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B02",
+      "unit": "3.4",
+      "id": "B02-U03",
+      "result": "correct",
+      "type": "unseen_qcu"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B02",
+      "unit": "3.4",
+      "id": "B02-U04",
+      "result": "correct",
+      "type": "unseen_qcu"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B02",
+      "unit": "3.5",
+      "id": "B02-U05",
+      "result": "correct",
+      "type": "unseen_qcu"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B02",
+      "unit": "3.4",
+      "id": "B02-U06",
+      "result": "correct",
+      "type": "unseen_qcu"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B02",
+      "unit": "3.4",
+      "id": "B02-U07",
+      "result": "correct",
+      "type": "unseen_qcu"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B02",
+      "unit": "3.1",
+      "id": "B02-U08",
+      "result": "correct",
+      "type": "unseen_qcu"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B01",
+      "unit": "2.3",
+      "id": "B01-R01",
+      "type": "delayed_recall",
+      "result": "correct"
+    },
+    {
+      "event": "block_learning_completed",
+      "date": "2026-12-16",
+      "block": "B02",
+      "coverage": "5/5",
+      "annales_evaluable": "4/4",
+      "annales_non_evaluable": [
+        21
+      ],
+      "unseen": "8/8",
+      "mastered_units": [
+        "3.5"
+      ],
+      "next_block": "B03"
     }
   ],
   "reference_file": "Pharmacy_coll4_Referentiel_maitre.md"

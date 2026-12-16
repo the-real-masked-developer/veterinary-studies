@@ -965,6 +965,15 @@
           "response": "B",
           "source": "P5/M1,4–5",
           "topic": "hydrophobic base examples"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "annale",
+          "id": 33,
+          "result": "non_evaluable",
+          "response": "C",
+          "source": "P5/M1,8",
+          "reason": "Expected C is compatible but the documents do not distinguish absorptive bases as an exclusively W/O category; water-emulsifying bases may form either W/O or O/W."
         }
       ],
       "errors": [],
@@ -1322,7 +1331,8 @@
       36,
       51,
       27,
-      25
+      25,
+      33
     ],
     "correct": [
       10,
@@ -1379,7 +1389,8 @@
       50,
       21,
       23,
-      36
+      36,
+      33
     ]
   },
   "unseen": {
@@ -2690,6 +2701,14 @@
       "unit": "4.5",
       "annale": 25,
       "result": "correct"
+    },
+    {
+      "event": "assessment",
+      "date": "2026-12-16",
+      "block": "B04",
+      "unit": "4.5",
+      "annale": 33,
+      "result": "non_evaluable"
     }
   ],
   "reference_file": "Pharmacy_coll4_Referentiel_maitre.md"

@@ -2109,6 +2109,14 @@
           "result": "correct",
           "source": "L3",
           "topic": "usual oral drop ingredients and list exclusions, clarification after annale 38"
+        },
+        {
+          "type": "predictive_qcu",
+          "id": "P22",
+          "date": "2026-12-17",
+          "result": "correct",
+          "topic": "substance list exclusions shared by oral drops and mixtures",
+          "source": "L3-4"
         }
       ],
       "errors": [],
@@ -6156,13 +6164,20 @@
       "unit": "4.9",
       "result": "correct",
       "date": "2026-12-17"
+    },
+    {
+      "event": "predictive_assessment",
+      "id": "P22",
+      "unit": "6.1",
+      "result": "correct",
+      "date": "2026-12-17"
     }
   ],
   "reference_file": "Pharmacy_coll4_Referentiel_maitre.md",
   "predictive_training": {
     "status": "active",
-    "attempted": 21,
-    "correct": 16,
+    "attempted": 22,
+    "correct": 17,
     "profile": {
       "version": 1,
       "analysis_date": "2026-12-17",
@@ -6627,6 +6642,17 @@
         "topic": "glycerol ointment composition",
         "result": "correct",
         "source": "M5",
+        "date": "2026-12-17"
+      },
+      {
+        "id": "P22",
+        "unit": "6.1",
+        "topic": "substance list exclusions shared by oral drops and mixtures",
+        "result": "correct",
+        "source": "L3-4",
+        "related_units": [
+          "7.2"
+        ],
         "date": "2026-12-17"
       }
     ]

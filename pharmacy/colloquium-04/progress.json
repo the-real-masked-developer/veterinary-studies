@@ -2062,6 +2062,14 @@
           "result": "correct",
           "source": "P7/L1-2",
           "topic": "classification by composition and solvent"
+        },
+        {
+          "type": "predictive_qcu",
+          "id": "P27",
+          "date": "2026-12-17",
+          "result": "correct",
+          "topic": "magnesium sulfate laxative rectal solution",
+          "source": "L3"
         }
       ],
       "errors": [],
@@ -6249,13 +6257,20 @@
       "result": "correct",
       "date": "2026-12-17",
       "retest_of": "B05-R02"
+    },
+    {
+      "event": "predictive_assessment",
+      "id": "P27",
+      "unit": "5.4",
+      "result": "correct",
+      "date": "2026-12-17"
     }
   ],
   "reference_file": "Pharmacy_coll4_Referentiel_maitre.md",
   "predictive_training": {
     "status": "active",
-    "attempted": 26,
-    "correct": 20,
+    "attempted": 27,
+    "correct": 21,
     "profile": {
       "version": 1,
       "analysis_date": "2026-12-17",
@@ -6778,6 +6793,14 @@
         "date": "2026-12-17",
         "retest_of": "B05-R02",
         "delayed": true
+      },
+      {
+        "id": "P27",
+        "unit": "5.4",
+        "topic": "magnesium sulfate laxative rectal solution",
+        "result": "correct",
+        "source": "L3",
+        "date": "2026-12-17"
       }
     ]
   }

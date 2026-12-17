@@ -276,6 +276,14 @@
           "type": "annale",
           "id": 10,
           "result": "correct"
+        },
+        {
+          "type": "predictive_qcu",
+          "id": "P32",
+          "date": "2026-12-17",
+          "result": "correct",
+          "topic": "very fine powders Latin name and sieve diameter",
+          "source": "P1/S1"
         }
       ],
       "errors": [],
@@ -6341,13 +6349,20 @@
       "unit": "8.2",
       "result": "incorrect",
       "date": "2026-12-17"
+    },
+    {
+      "event": "predictive_assessment",
+      "id": "P32",
+      "unit": "2.2",
+      "result": "correct",
+      "date": "2026-12-17"
     }
   ],
   "reference_file": "Pharmacy_coll4_Referentiel_maitre.md",
   "predictive_training": {
     "status": "active",
-    "attempted": 31,
-    "correct": 24,
+    "attempted": 32,
+    "correct": 25,
     "profile": {
       "version": 1,
       "analysis_date": "2026-12-17",
@@ -6924,6 +6939,14 @@
         "previous_response": "C",
         "correct": "B",
         "source": "P9/L5",
+        "date": "2026-12-17"
+      },
+      {
+        "id": "P32",
+        "unit": "2.2",
+        "topic": "very fine powders Latin name and sieve diameter",
+        "result": "correct",
+        "source": "P1/S1",
         "date": "2026-12-17"
       }
     ]

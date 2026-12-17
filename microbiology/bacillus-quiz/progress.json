@@ -1,0 +1,60 @@
+{
+  "source": "Quiz sheet p.1",
+  "block": "B01",
+  "statuses": {
+    "observed": "Correct once",
+    "fragile": "Incorrect",
+    "untested": "Blank"
+  },
+  "topics": [
+    [
+      "T01",
+      "Bacillus morphology and species",
+      "1–6",
+      "observed"
+    ],
+    [
+      "T02",
+      "Priestia megaterium biotechnology",
+      "7",
+      "untested"
+    ],
+    [
+      "T03",
+      "American foulbrood host",
+      "8",
+      "fragile"
+    ],
+    [
+      "T04",
+      "Media terminology",
+      "9–10",
+      "observed"
+    ]
+  ],
+  "history": [
+    {
+      "date": "2026-12-17",
+      "marked": "ADDDCD-BBA",
+      "provisional_key": "ADDDCDBDBA",
+      "correct": 8,
+      "blank": [
+        7
+      ],
+      "incorrect": [
+        8
+      ]
+    }
+  ],
+  "next_review": {
+    "topics": [
+      "T03",
+      "T02"
+    ],
+    "dates": [
+      "2026-12-18",
+      "2026-12-20",
+      "2026-12-24"
+    ]
+  }
+}

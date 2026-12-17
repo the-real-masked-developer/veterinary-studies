@@ -1393,6 +1393,14 @@
           "response": "C",
           "source": "M3",
           "topic": "paste solid content threshold >=25%"
+        },
+        {
+          "type": "predictive_qcu",
+          "id": "P35",
+          "date": "2026-12-17",
+          "result": "correct",
+          "topic": "pastes typical epidermal depth of action",
+          "source": "M3"
         }
       ],
       "errors": [],
@@ -6410,13 +6418,20 @@
       "unit": "3.X4",
       "result": "incorrect",
       "date": "2026-12-17"
+    },
+    {
+      "event": "predictive_assessment",
+      "id": "P35",
+      "unit": "4.7",
+      "result": "correct",
+      "date": "2026-12-17"
     }
   ],
   "reference_file": "Pharmacy_coll4_Referentiel_maitre.md",
   "predictive_training": {
     "status": "active",
-    "attempted": 34,
-    "correct": 25,
+    "attempted": 35,
+    "correct": 26,
     "profile": {
       "version": 1,
       "analysis_date": "2026-12-17",
@@ -7035,6 +7050,14 @@
         "response": "A",
         "correct": "C",
         "source": "S11-12",
+        "date": "2026-12-17"
+      },
+      {
+        "id": "P35",
+        "unit": "4.7",
+        "topic": "pastes typical epidermal depth of action",
+        "result": "correct",
+        "source": "M3",
         "date": "2026-12-17"
       }
     ]

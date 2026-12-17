@@ -1336,7 +1336,7 @@
       "block": "B04",
       "class": "Semi-solid",
       "sources": "P5/M1",
-      "status": "fragile",
+      "status": "etudie",
       "evidence": [
         {
           "date": "2026-12-16",
@@ -1370,6 +1370,15 @@
           "correct": "B",
           "topic": "hydrogel vs oleogel gelling agents",
           "source": "M1"
+        },
+        {
+          "type": "predictive_qcu",
+          "id": "P38",
+          "date": "2026-12-17",
+          "result": "correct",
+          "topic": "oleogel gelling-agent contrast recall",
+          "source": "M1",
+          "retest_of": "P33"
         }
       ],
       "errors": [
@@ -1379,11 +1388,12 @@
           "topic": "hydrogel vs oleogel gelling agents",
           "response": "colloidal silica",
           "expected": "carbomers",
-          "resolved": false,
-          "durable_validation_pending": true
+          "resolved": true,
+          "durable_validation_pending": true,
+          "retest": "P38"
         }
       ],
-      "next_review": "predictive recall after Q37"
+      "next_review": "Delayed cross-session review of oleogel and hydrogel gelling agents"
     },
     {
       "id": "4.7",
@@ -6472,13 +6482,21 @@
       "result": "incorrect",
       "date": "2026-12-17",
       "note": "final response replaced initially correct response before feedback"
+    },
+    {
+      "event": "predictive_assessment",
+      "id": "P38",
+      "unit": "4.6",
+      "result": "correct",
+      "date": "2026-12-17",
+      "retest_of": "P33"
     }
   ],
   "reference_file": "Pharmacy_coll4_Referentiel_maitre.md",
   "predictive_training": {
     "status": "active",
-    "attempted": 37,
-    "correct": 27,
+    "attempted": 38,
+    "correct": 28,
     "profile": {
       "version": 1,
       "analysis_date": "2026-12-17",
@@ -6784,7 +6802,9 @@
         "unit": "4.6",
         "topic": "hydrogel vs oleogel gelling agents",
         "due_after_predictive_attempt": 37,
-        "status": "pending"
+        "status": "retest_correct",
+        "retest": "P38",
+        "durable_validation_pending": true
       },
       {
         "origin": "P34",
@@ -7135,6 +7155,15 @@
         "correct": "C",
         "source": "S2",
         "date": "2026-12-17"
+      },
+      {
+        "id": "P38",
+        "unit": "4.6",
+        "topic": "oleogel gelling-agent contrast recall",
+        "result": "correct",
+        "source": "M1",
+        "date": "2026-12-17",
+        "retest_of": "P33"
       }
     ]
   }

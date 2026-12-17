@@ -682,6 +682,14 @@
           "response": "D",
           "topic": "combined immediate and sustained release construction",
           "source": "S8"
+        },
+        {
+          "type": "predictive_qcu",
+          "id": "P25",
+          "date": "2026-12-17",
+          "result": "correct",
+          "topic": "lozenge Latin name and release pattern",
+          "source": "P3/S6"
         }
       ],
       "errors": [],
@@ -6215,13 +6223,20 @@
       "unit": "8.X1",
       "result": "correct",
       "date": "2026-12-17"
+    },
+    {
+      "event": "predictive_assessment",
+      "id": "P25",
+      "unit": "3.4",
+      "result": "correct",
+      "date": "2026-12-17"
     }
   ],
   "reference_file": "Pharmacy_coll4_Referentiel_maitre.md",
   "predictive_training": {
     "status": "active",
-    "attempted": 24,
-    "correct": 18,
+    "attempted": 25,
+    "correct": 19,
     "profile": {
       "version": 1,
       "analysis_date": "2026-12-17",
@@ -6725,6 +6740,14 @@
         "topic": "hypoosmotic infusion fluid use",
         "result": "correct",
         "source": "L6",
+        "date": "2026-12-17"
+      },
+      {
+        "id": "P25",
+        "unit": "3.4",
+        "topic": "lozenge Latin name and release pattern",
+        "result": "correct",
+        "source": "P3/S6",
         "date": "2026-12-17"
       }
     ]

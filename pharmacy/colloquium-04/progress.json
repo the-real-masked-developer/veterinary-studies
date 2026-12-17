@@ -2565,6 +2565,16 @@
           "expected": "B",
           "topic": "mixture instability",
           "source": "P8"
+        },
+        {
+          "date": "2026-12-17",
+          "type": "annale_replay_retest",
+          "id": 39,
+          "response": "B",
+          "result": "correct",
+          "topic": "mixture instability",
+          "source": "P8",
+          "delayed": false
         }
       ],
       "errors": [
@@ -2577,7 +2587,7 @@
           "topic": "mixture instability"
         }
       ],
-      "next_review": "Immediate replay of error, then next session / D+1."
+      "next_review": "Next session / D+1: delayed retrieval to validate mastery; immediate retest correct."
     },
     {
       "id": "7.3",
@@ -2844,6 +2854,16 @@
           "expected": "B",
           "topic": "1.6 mm sieve: roots, rhizomes, bark",
           "source": "P9/L5"
+        },
+        {
+          "date": "2026-12-17",
+          "type": "annale_replay_retest",
+          "id": 57,
+          "response": "B",
+          "result": "correct",
+          "topic": "1.6 mm sieve: roots, rhizomes, bark",
+          "source": "P9/L5",
+          "delayed": false
         }
       ],
       "errors": [
@@ -2856,7 +2876,7 @@
           "topic": "1.6 mm sieve: roots, rhizomes, bark"
         }
       ],
-      "next_review": "Immediate replay of error, then next session / D+1."
+      "next_review": "Next session / D+1: delayed retrieval to validate mastery; immediate retest correct."
     },
     {
       "id": "8.6",
@@ -6893,6 +6913,28 @@
       },
       "complete": true,
       "note": "Repeat session scored according to existing non_evaluable list; prior original annales, predictive and unseen scores unchanged. In-session displayed result excluded only Q21; strict documented result supersedes display score."
+    },
+    {
+      "event": "annales_replay_retest",
+      "date": "2026-12-17",
+      "session": "annales-replay-2026-12-17",
+      "attempts": [
+        {
+          "id": 39,
+          "response": "B",
+          "result": "correct"
+        },
+        {
+          "id": 57,
+          "response": "B",
+          "result": "correct"
+        }
+      ],
+      "score": {
+        "attempted": 2,
+        "correct": 2
+      },
+      "note": "Immediate correction; original replay score 45/47 unchanged; deferred retrieval needed for durable mastery."
     }
   ],
   "reference_file": "Pharmacy_coll4_Referentiel_maitre.md",

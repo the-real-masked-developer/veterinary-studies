@@ -1624,6 +1624,14 @@
           "topic": "cholesterol ointment full formula recall",
           "source": "M4",
           "retest_of": "P23"
+        },
+        {
+          "type": "predictive_qcu",
+          "id": "P30",
+          "date": "2026-12-17",
+          "result": "correct",
+          "topic": "Lekobaza recommendation for vitamin ointments",
+          "source": "M4"
         }
       ],
       "errors": [
@@ -6298,13 +6306,20 @@
       "unit": "3.X3",
       "result": "correct",
       "date": "2026-12-17"
+    },
+    {
+      "event": "predictive_assessment",
+      "id": "P30",
+      "unit": "4.9",
+      "result": "correct",
+      "date": "2026-12-17"
     }
   ],
   "reference_file": "Pharmacy_coll4_Referentiel_maitre.md",
   "predictive_training": {
     "status": "active",
-    "attempted": 29,
-    "correct": 23,
+    "attempted": 30,
+    "correct": 24,
     "profile": {
       "version": 1,
       "analysis_date": "2026-12-17",
@@ -6855,6 +6870,14 @@
         "topic": "semi-synthetic lipophilic suppository base classification",
         "result": "correct",
         "source": "S10",
+        "date": "2026-12-17"
+      },
+      {
+        "id": "P30",
+        "unit": "4.9",
+        "topic": "Lekobaza recommendation for vitamin ointments",
+        "result": "correct",
+        "source": "M4",
         "date": "2026-12-17"
       }
     ]

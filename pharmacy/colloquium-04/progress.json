@@ -975,7 +975,7 @@
       "block": "B03",
       "class": "Solid",
       "sources": "S11–12",
-      "status": "fragile",
+      "status": "etudie",
       "evidence": [
         {
           "date": "2026-12-16",
@@ -1009,6 +1009,15 @@
           "correct": "C",
           "topic": "suppository extrusion vs pouring preparation",
           "source": "S11-12"
+        },
+        {
+          "type": "predictive_qcu",
+          "id": "P39",
+          "date": "2026-12-17",
+          "result": "correct",
+          "topic": "suppository extrusion method inverse recall",
+          "source": "S12",
+          "retest_of": "P34"
         }
       ],
       "errors": [
@@ -1018,11 +1027,12 @@
           "topic": "suppository extrusion vs pouring",
           "response": "pouring molten base into molds",
           "expected": "ground base and finely divided medicinal substances formed in press",
-          "resolved": false,
-          "durable_validation_pending": true
+          "resolved": true,
+          "durable_validation_pending": true,
+          "retest": "P39"
         }
       ],
-      "next_review": "predictive recall after Q38"
+      "next_review": "Delayed cross-session review of suppository manufacture"
     },
     {
       "id": "4.1",
@@ -6490,13 +6500,21 @@
       "result": "correct",
       "date": "2026-12-17",
       "retest_of": "P33"
+    },
+    {
+      "event": "predictive_assessment",
+      "id": "P39",
+      "unit": "3.X4",
+      "result": "correct",
+      "date": "2026-12-17",
+      "retest_of": "P34"
     }
   ],
   "reference_file": "Pharmacy_coll4_Referentiel_maitre.md",
   "predictive_training": {
     "status": "active",
-    "attempted": 38,
-    "correct": 28,
+    "attempted": 39,
+    "correct": 29,
     "profile": {
       "version": 1,
       "analysis_date": "2026-12-17",
@@ -6811,7 +6829,9 @@
         "unit": "3.X4",
         "topic": "suppository extrusion vs pouring preparation",
         "due_after_predictive_attempt": 38,
-        "status": "pending"
+        "status": "retest_correct",
+        "retest": "P39",
+        "durable_validation_pending": true
       },
       {
         "origin": "P37",
@@ -7164,6 +7184,15 @@
         "source": "M1",
         "date": "2026-12-17",
         "retest_of": "P33"
+      },
+      {
+        "id": "P39",
+        "unit": "3.X4",
+        "topic": "suppository extrusion method inverse recall",
+        "result": "correct",
+        "source": "S12",
+        "date": "2026-12-17",
+        "retest_of": "P34"
       }
     ]
   }

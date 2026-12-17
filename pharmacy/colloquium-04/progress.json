@@ -2510,7 +2510,7 @@
       "block": "B08",
       "class": "Liquid",
       "sources": "P9/L5",
-      "status": "etudie",
+      "status": "fragile",
       "evidence": [
         {
           "date": "2026-12-16",
@@ -2525,10 +2525,31 @@
           "result": "correct",
           "topic": "decoction raw materials",
           "source": "P9/L5"
+        },
+        {
+          "type": "predictive_qcu",
+          "id": "P31",
+          "date": "2026-12-17",
+          "result": "incorrect",
+          "response": "A",
+          "previous_response": "C",
+          "correct": "B",
+          "topic": "decoction botanical material examples",
+          "source": "P9/L5"
         }
       ],
-      "errors": [],
-      "next_review": "Cumulative: eligible/excluded raw materials and examples"
+      "errors": [
+        {
+          "id": "P31",
+          "type": "classification_confusion",
+          "topic": "decoction botanical material examples",
+          "response": "infusion examples (A), previously macerate examples (C)",
+          "expected": "valerian root and oak bark",
+          "resolved": false,
+          "durable_validation_pending": true
+        }
+      ],
+      "next_review": "predictive recall after Q35"
     },
     {
       "id": "8.3",
@@ -6313,12 +6334,19 @@
       "unit": "4.9",
       "result": "correct",
       "date": "2026-12-17"
+    },
+    {
+      "event": "predictive_assessment",
+      "id": "P31",
+      "unit": "8.2",
+      "result": "incorrect",
+      "date": "2026-12-17"
     }
   ],
   "reference_file": "Pharmacy_coll4_Referentiel_maitre.md",
   "predictive_training": {
     "status": "active",
-    "attempted": 30,
+    "attempted": 31,
     "correct": 24,
     "profile": {
       "version": 1,
@@ -6610,6 +6638,13 @@
         "status": "retest_correct",
         "successful_retest": "P28",
         "durable_validation_pending": true
+      },
+      {
+        "origin": "P31",
+        "unit": "8.2",
+        "topic": "botanical material examples for decoctions vs infusions and macerates",
+        "due_after_predictive_attempt": 35,
+        "status": "pending"
       }
     ],
     "prior_unseen_score_preserved": true,
@@ -6878,6 +6913,17 @@
         "topic": "Lekobaza recommendation for vitamin ointments",
         "result": "correct",
         "source": "M4",
+        "date": "2026-12-17"
+      },
+      {
+        "id": "P31",
+        "unit": "8.2",
+        "topic": "decoction botanical material examples",
+        "result": "incorrect",
+        "response": "A",
+        "previous_response": "C",
+        "correct": "B",
+        "source": "P9/L5",
         "date": "2026-12-17"
       }
     ]

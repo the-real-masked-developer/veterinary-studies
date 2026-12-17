@@ -1390,7 +1390,7 @@
       "block": "B05",
       "class": "Semi-solid",
       "sources": "P5-6/M3-5",
-      "status": "fragile",
+      "status": "etudie",
       "evidence": [
         {
           "date": "2026-12-16",
@@ -1519,6 +1519,15 @@
           "correct": "D",
           "topic": "Eucerin I alcohol component distinction",
           "source": "P6/M4"
+        },
+        {
+          "type": "predictive_qcu",
+          "id": "P11",
+          "date": "2026-12-17",
+          "result": "correct",
+          "topic": "Eucerin alcohol and proportion differential recall",
+          "source": "P6/M4",
+          "retest_of": "P06"
         }
       ],
       "errors": [
@@ -1528,11 +1537,12 @@
           "topic": "Eucerin I vs II alcohol components",
           "response": "cetyl alcohol",
           "expected": "cetostearyl alcohol",
-          "resolved": false,
-          "durable_validation_pending": true
+          "resolved": true,
+          "durable_validation_pending": true,
+          "retest": "P11"
         }
       ],
-      "next_review": "predictive recall after Q10"
+      "next_review": "Delayed cross-session review of Eucerin I and II"
     },
     {
       "id": "4.X2",
@@ -5974,13 +5984,21 @@
       "result": "correct",
       "date": "2026-12-17",
       "retest_of": "P05"
+    },
+    {
+      "event": "predictive_assessment",
+      "id": "P11",
+      "unit": "4.9",
+      "result": "correct",
+      "date": "2026-12-17",
+      "retest_of": "P06"
     }
   ],
   "reference_file": "Pharmacy_coll4_Referentiel_maitre.md",
   "predictive_training": {
     "status": "active",
-    "attempted": 10,
-    "correct": 6,
+    "attempted": 11,
+    "correct": 7,
     "profile": {
       "version": 1,
       "analysis_date": "2026-12-17",
@@ -6240,7 +6258,9 @@
         "unit": "4.9",
         "topic": "Eucerin I vs II alcohol components",
         "due_after_predictive_attempt": 10,
-        "status": "pending"
+        "status": "retest_correct",
+        "retest": "P11",
+        "durable_validation_pending": true
       },
       {
         "origin": "P09",
@@ -6343,6 +6363,15 @@
         "source": "S10/P10",
         "date": "2026-12-17",
         "retest_of": "P05"
+      },
+      {
+        "id": "P11",
+        "unit": "4.9",
+        "topic": "Eucerin alcohol and proportion differential recall",
+        "result": "correct",
+        "source": "P6/M4",
+        "date": "2026-12-17",
+        "retest_of": "P06"
       }
     ]
   }

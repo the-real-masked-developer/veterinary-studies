@@ -436,7 +436,7 @@
       "block": "B01",
       "class": "Solid",
       "sources": "S2–3",
-      "status": "etudie",
+      "status": "fragile",
       "evidence": [
         {
           "date": "2026-12-15",
@@ -457,10 +457,31 @@
           "response": "C",
           "result": "non_evaluable",
           "reason": "Specific dual function of potato starch in powders not established in sources"
+        },
+        {
+          "type": "predictive_qcu",
+          "id": "P37",
+          "date": "2026-12-17",
+          "result": "incorrect",
+          "response": "B",
+          "previous_response": "C",
+          "correct": "C",
+          "topic": "substances powdered ex tempore due to sensitivity",
+          "source": "S2"
         }
       ],
-      "errors": [],
-      "next_review": "B01 end / later block"
+      "errors": [
+        {
+          "id": "P37",
+          "type": "example_selection_confusion",
+          "topic": "substances powdered ex tempore due to sensitivity",
+          "response": "talc, revised from correct acetylsalicylic acid",
+          "expected": "acetylsalicylic acid",
+          "resolved": false,
+          "durable_validation_pending": true
+        }
+      ],
+      "next_review": "predictive recall after Q41"
     },
     {
       "id": "2.5",
@@ -6443,12 +6464,20 @@
       "result": "correct",
       "date": "2026-12-17",
       "retest_of": "P31"
+    },
+    {
+      "event": "predictive_assessment",
+      "id": "P37",
+      "unit": "2.X",
+      "result": "incorrect",
+      "date": "2026-12-17",
+      "note": "final response replaced initially correct response before feedback"
     }
   ],
   "reference_file": "Pharmacy_coll4_Referentiel_maitre.md",
   "predictive_training": {
     "status": "active",
-    "attempted": 36,
+    "attempted": 37,
     "correct": 27,
     "profile": {
       "version": 1,
@@ -6762,6 +6791,13 @@
         "unit": "3.X4",
         "topic": "suppository extrusion vs pouring preparation",
         "due_after_predictive_attempt": 38,
+        "status": "pending"
+      },
+      {
+        "origin": "P37",
+        "unit": "2.X",
+        "topic": "substances powdered ex tempore due to sensitivity",
+        "due_after_predictive_attempt": 41,
         "status": "pending"
       }
     ],
@@ -7088,6 +7124,17 @@
         "source": "P9/L5",
         "date": "2026-12-17",
         "retest_of": "P31"
+      },
+      {
+        "id": "P37",
+        "unit": "2.X",
+        "topic": "substances powdered ex tempore due to external sensitivity",
+        "result": "incorrect",
+        "response": "B",
+        "previous_response": "C",
+        "correct": "C",
+        "source": "S2",
+        "date": "2026-12-17"
       }
     ]
   }

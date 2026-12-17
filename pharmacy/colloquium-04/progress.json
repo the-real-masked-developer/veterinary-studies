@@ -742,7 +742,7 @@
       "block": "B03",
       "class": "Solid",
       "sources": "P1/S10",
-      "status": "fragile",
+      "status": "etudie",
       "evidence": [
         {
           "date": "2026-12-16",
@@ -787,6 +787,15 @@
           "correct": "B",
           "topic": "suppository storage maximum temperature",
           "source": "S10"
+        },
+        {
+          "type": "predictive_qcu",
+          "id": "P10",
+          "date": "2026-12-17",
+          "result": "correct",
+          "topic": "suppository maximum storage temperature inverse recall",
+          "source": "S10",
+          "retest_of": "P05"
         }
       ],
       "errors": [
@@ -796,11 +805,12 @@
           "topic": "suppository storage maximum temperature",
           "response": "35°C",
           "expected": "25°C",
-          "resolved": false,
-          "durable_validation_pending": true
+          "resolved": true,
+          "durable_validation_pending": true,
+          "retest": "P10"
         }
       ],
-      "next_review": "predictive recall after Q09"
+      "next_review": "Delayed cross-session review of suppository storage"
     },
     {
       "id": "3.X3",
@@ -5956,13 +5966,21 @@
       "unit": "2.4",
       "result": "incorrect",
       "date": "2026-12-17"
+    },
+    {
+      "event": "predictive_assessment",
+      "id": "P10",
+      "unit": "3.X2",
+      "result": "correct",
+      "date": "2026-12-17",
+      "retest_of": "P05"
     }
   ],
   "reference_file": "Pharmacy_coll4_Referentiel_maitre.md",
   "predictive_training": {
     "status": "active",
-    "attempted": 9,
-    "correct": 5,
+    "attempted": 10,
+    "correct": 6,
     "profile": {
       "version": 1,
       "analysis_date": "2026-12-17",
@@ -6213,7 +6231,9 @@
         "unit": "3.X2",
         "topic": "suppository storage maximum temperature",
         "due_after_predictive_attempt": 9,
-        "status": "pending"
+        "status": "retest_correct",
+        "retest": "P10",
+        "durable_validation_pending": true
       },
       {
         "origin": "P06",
@@ -6314,6 +6334,15 @@
         "correct": "C",
         "source": "S3/P2",
         "date": "2026-12-17"
+      },
+      {
+        "id": "P10",
+        "unit": "3.X2",
+        "topic": "suppository maximum storage temperature inverse recall",
+        "result": "correct",
+        "source": "S10/P10",
+        "date": "2026-12-17",
+        "retest_of": "P05"
       }
     ]
   }

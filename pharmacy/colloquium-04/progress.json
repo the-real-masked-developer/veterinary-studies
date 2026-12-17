@@ -2316,6 +2316,14 @@
           "result": "correct",
           "topic": "adjuvants and examples",
           "source": "L4"
+        },
+        {
+          "type": "predictive_qcu",
+          "id": "P16",
+          "date": "2026-12-17",
+          "result": "correct",
+          "topic": "digestive tract mixture solvents",
+          "source": "L4"
         }
       ],
       "errors": [],
@@ -6055,13 +6063,20 @@
       "unit": "4.8",
       "result": "correct",
       "date": "2026-12-17"
+    },
+    {
+      "event": "predictive_assessment",
+      "id": "P16",
+      "unit": "7.2",
+      "result": "correct",
+      "date": "2026-12-17"
     }
   ],
   "reference_file": "Pharmacy_coll4_Referentiel_maitre.md",
   "predictive_training": {
     "status": "active",
-    "attempted": 15,
-    "correct": 11,
+    "attempted": 16,
+    "correct": 12,
     "profile": {
       "version": 1,
       "analysis_date": "2026-12-17",
@@ -6469,6 +6484,14 @@
         "topic": "maximum liquid addition for ointment grinding",
         "result": "correct",
         "source": "P5/M6",
+        "date": "2026-12-17"
+      },
+      {
+        "id": "P16",
+        "unit": "7.2",
+        "topic": "digestive tract mixture solvents",
+        "result": "correct",
+        "source": "L4",
         "date": "2026-12-17"
       }
     ]

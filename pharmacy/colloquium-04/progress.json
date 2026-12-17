@@ -1528,6 +1528,14 @@
           "topic": "Eucerin alcohol and proportion differential recall",
           "source": "P6/M4",
           "retest_of": "P06"
+        },
+        {
+          "type": "predictive_qcu",
+          "id": "P13",
+          "date": "2026-12-17",
+          "result": "correct",
+          "topic": "ceresin use to harden soft ointment bases",
+          "source": "M4"
         }
       ],
       "errors": [
@@ -6007,13 +6015,20 @@
       "unit": "8.10",
       "result": "correct",
       "date": "2026-12-17"
+    },
+    {
+      "event": "predictive_assessment",
+      "id": "P13",
+      "unit": "4.9",
+      "result": "correct",
+      "date": "2026-12-17"
     }
   ],
   "reference_file": "Pharmacy_coll4_Referentiel_maitre.md",
   "predictive_training": {
     "status": "active",
-    "attempted": 12,
-    "correct": 8,
+    "attempted": 13,
+    "correct": 9,
     "profile": {
       "version": 1,
       "analysis_date": "2026-12-17",
@@ -6394,6 +6409,14 @@
         "topic": "aqueous extract preservative total concentration",
         "result": "correct",
         "source": "L5",
+        "date": "2026-12-17"
+      },
+      {
+        "id": "P13",
+        "unit": "4.9",
+        "topic": "ceresin use to harden soft ointment bases",
+        "result": "correct",
+        "source": "M4",
         "date": "2026-12-17"
       }
     ]

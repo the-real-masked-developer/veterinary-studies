@@ -353,7 +353,7 @@
       "block": "B01",
       "class": "Solid",
       "sources": "P2/S2-3",
-      "status": "fragile",
+      "status": "etudie",
       "evidence": [
         {
           "date": "2026-12-15",
@@ -390,6 +390,15 @@
           "correct": "C",
           "topic": "oleosaccharum essential oil to sucrose quantity",
           "source": "S3/P2"
+        },
+        {
+          "type": "predictive_qcu",
+          "id": "P14",
+          "date": "2026-12-17",
+          "result": "correct",
+          "topic": "oleosaccharum quantity transfer recall",
+          "source": "S3",
+          "retest_of": "P09"
         }
       ],
       "errors": [
@@ -399,11 +408,12 @@
           "topic": "oleosaccharum essential oil to sucrose quantity",
           "response": "1 g sucrose per drop",
           "expected": "2 g sucrose per drop",
-          "resolved": false,
-          "durable_validation_pending": true
+          "resolved": true,
+          "durable_validation_pending": true,
+          "retest": "P14"
         }
       ],
-      "next_review": "predictive recall after Q13"
+      "next_review": "Delayed cross-session review of oleosaccharum ratio"
     },
     {
       "id": "2.X",
@@ -6022,13 +6032,21 @@
       "unit": "4.9",
       "result": "correct",
       "date": "2026-12-17"
+    },
+    {
+      "event": "predictive_assessment",
+      "id": "P14",
+      "unit": "2.4",
+      "result": "correct",
+      "date": "2026-12-17",
+      "retest_of": "P09"
     }
   ],
   "reference_file": "Pharmacy_coll4_Referentiel_maitre.md",
   "predictive_training": {
     "status": "active",
-    "attempted": 13,
-    "correct": 9,
+    "attempted": 14,
+    "correct": 10,
     "profile": {
       "version": 1,
       "analysis_date": "2026-12-17",
@@ -6297,7 +6315,9 @@
         "unit": "2.4",
         "topic": "oleosaccharum essential oil to sucrose quantity",
         "due_after_predictive_attempt": 13,
-        "status": "pending"
+        "status": "retest_correct",
+        "retest": "P14",
+        "durable_validation_pending": true
       }
     ],
     "prior_unseen_score_preserved": true,
@@ -6418,6 +6438,15 @@
         "result": "correct",
         "source": "M4",
         "date": "2026-12-17"
+      },
+      {
+        "id": "P14",
+        "unit": "2.4",
+        "topic": "oleosaccharum quantity transfer recall",
+        "result": "correct",
+        "source": "S3",
+        "date": "2026-12-17",
+        "retest_of": "P09"
       }
     ]
   }

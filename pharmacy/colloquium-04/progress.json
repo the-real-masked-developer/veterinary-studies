@@ -2566,7 +2566,7 @@
       "block": "B08",
       "class": "Liquid",
       "sources": "P9/L5",
-      "status": "fragile",
+      "status": "etudie",
       "evidence": [
         {
           "date": "2026-12-16",
@@ -2592,6 +2592,15 @@
           "correct": "B",
           "topic": "decoction botanical material examples",
           "source": "P9/L5"
+        },
+        {
+          "type": "predictive_qcu",
+          "id": "P36",
+          "date": "2026-12-17",
+          "result": "correct",
+          "topic": "decoction botanical material inverse recall",
+          "source": "P9/L5",
+          "retest_of": "P31"
         }
       ],
       "errors": [
@@ -2601,11 +2610,12 @@
           "topic": "decoction botanical material examples",
           "response": "infusion examples (A), previously macerate examples (C)",
           "expected": "valerian root and oak bark",
-          "resolved": false,
-          "durable_validation_pending": true
+          "resolved": true,
+          "durable_validation_pending": true,
+          "retest": "P36"
         }
       ],
-      "next_review": "predictive recall after Q35"
+      "next_review": "Delayed cross-session review of botanical raw material classification"
     },
     {
       "id": "8.3",
@@ -6425,13 +6435,21 @@
       "unit": "4.7",
       "result": "correct",
       "date": "2026-12-17"
+    },
+    {
+      "event": "predictive_assessment",
+      "id": "P36",
+      "unit": "8.2",
+      "result": "correct",
+      "date": "2026-12-17",
+      "retest_of": "P31"
     }
   ],
   "reference_file": "Pharmacy_coll4_Referentiel_maitre.md",
   "predictive_training": {
     "status": "active",
-    "attempted": 35,
-    "correct": 26,
+    "attempted": 36,
+    "correct": 27,
     "profile": {
       "version": 1,
       "analysis_date": "2026-12-17",
@@ -6728,7 +6746,9 @@
         "unit": "8.2",
         "topic": "botanical material examples for decoctions vs infusions and macerates",
         "due_after_predictive_attempt": 35,
-        "status": "pending"
+        "status": "retest_correct",
+        "retest": "P36",
+        "durable_validation_pending": true
       },
       {
         "origin": "P33",
@@ -7059,6 +7079,15 @@
         "result": "correct",
         "source": "M3",
         "date": "2026-12-17"
+      },
+      {
+        "id": "P36",
+        "unit": "8.2",
+        "topic": "decoction botanical material inverse recall",
+        "result": "correct",
+        "source": "P9/L5",
+        "date": "2026-12-17",
+        "retest_of": "P31"
       }
     ]
   }

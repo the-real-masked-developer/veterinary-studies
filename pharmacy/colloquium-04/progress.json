@@ -1295,7 +1295,7 @@
       "block": "B04",
       "class": "Semi-solid",
       "sources": "P5/M1",
-      "status": "maitrise",
+      "status": "fragile",
       "evidence": [
         {
           "date": "2026-12-16",
@@ -1319,10 +1319,30 @@
           "response": "B",
           "source": "P5/M1",
           "topic": "cream phases and emulsifier types"
+        },
+        {
+          "type": "predictive_qcu",
+          "id": "P33",
+          "date": "2026-12-17",
+          "result": "incorrect",
+          "response": "D",
+          "correct": "B",
+          "topic": "hydrogel vs oleogel gelling agents",
+          "source": "M1"
         }
       ],
-      "errors": [],
-      "next_review": "Later recall of remaining individual hydrogel and oleogel components and cream emulsifier variants"
+      "errors": [
+        {
+          "id": "P33",
+          "type": "classification_confusion",
+          "topic": "hydrogel vs oleogel gelling agents",
+          "response": "colloidal silica",
+          "expected": "carbomers",
+          "resolved": false,
+          "durable_validation_pending": true
+        }
+      ],
+      "next_review": "predictive recall after Q37"
     },
     {
       "id": "4.7",
@@ -6356,12 +6376,19 @@
       "unit": "2.2",
       "result": "correct",
       "date": "2026-12-17"
+    },
+    {
+      "event": "predictive_assessment",
+      "id": "P33",
+      "unit": "4.6",
+      "result": "incorrect",
+      "date": "2026-12-17"
     }
   ],
   "reference_file": "Pharmacy_coll4_Referentiel_maitre.md",
   "predictive_training": {
     "status": "active",
-    "attempted": 32,
+    "attempted": 33,
     "correct": 25,
     "profile": {
       "version": 1,
@@ -6660,6 +6687,13 @@
         "topic": "botanical material examples for decoctions vs infusions and macerates",
         "due_after_predictive_attempt": 35,
         "status": "pending"
+      },
+      {
+        "origin": "P33",
+        "unit": "4.6",
+        "topic": "hydrogel vs oleogel gelling agents",
+        "due_after_predictive_attempt": 37,
+        "status": "pending"
       }
     ],
     "prior_unseen_score_preserved": true,
@@ -6947,6 +6981,16 @@
         "topic": "very fine powders Latin name and sieve diameter",
         "result": "correct",
         "source": "P1/S1",
+        "date": "2026-12-17"
+      },
+      {
+        "id": "P33",
+        "unit": "4.6",
+        "topic": "hydrogel gelling agents versus oleogel gelling agents",
+        "result": "incorrect",
+        "response": "D",
+        "correct": "B",
+        "source": "M1",
         "date": "2026-12-17"
       }
     ]

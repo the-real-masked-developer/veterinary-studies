@@ -2940,6 +2940,14 @@
           "source": "L6",
           "retest_of": "B09-U02",
           "delayed": true
+        },
+        {
+          "type": "predictive_qcu",
+          "id": "P24",
+          "date": "2026-12-17",
+          "result": "correct",
+          "topic": "hypoosmotic infusion fluid use",
+          "source": "L6"
         }
       ],
       "errors": [
@@ -6200,13 +6208,20 @@
       "result": "incorrect",
       "date": "2026-12-17",
       "retest_of": "P18"
+    },
+    {
+      "event": "predictive_assessment",
+      "id": "P24",
+      "unit": "8.X1",
+      "result": "correct",
+      "date": "2026-12-17"
     }
   ],
   "reference_file": "Pharmacy_coll4_Referentiel_maitre.md",
   "predictive_training": {
     "status": "active",
-    "attempted": 23,
-    "correct": 17,
+    "attempted": 24,
+    "correct": 18,
     "profile": {
       "version": 1,
       "analysis_date": "2026-12-17",
@@ -6703,6 +6718,14 @@
         "source": "M4",
         "date": "2026-12-17",
         "retest_of": "P18"
+      },
+      {
+        "id": "P24",
+        "unit": "8.X1",
+        "topic": "hypoosmotic infusion fluid use",
+        "result": "correct",
+        "source": "L6",
+        "date": "2026-12-17"
       }
     ]
   }

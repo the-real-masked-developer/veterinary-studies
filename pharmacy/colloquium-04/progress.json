@@ -1588,6 +1588,17 @@
           "result": "correct",
           "topic": "glycerol ointment composition",
           "source": "M5"
+        },
+        {
+          "type": "predictive_qcu",
+          "id": "P23",
+          "date": "2026-12-17",
+          "result": "incorrect",
+          "response": "A",
+          "correct": "C",
+          "topic": "cholesterol ointment solid paraffin proportion inverse recall",
+          "source": "M4",
+          "retest_of": "P18"
         }
       ],
       "errors": [
@@ -1609,9 +1620,19 @@
           "expected": "64% (liquid paraffin)",
           "resolved": false,
           "durable_validation_pending": true
+        },
+        {
+          "id": "P23",
+          "type": "recurrent_composition_confusion",
+          "topic": "cholesterol ointment ingredient proportions",
+          "response": "15 parts cholesterol",
+          "expected": "15 parts solid paraffin",
+          "resolved": false,
+          "durable_validation_pending": true,
+          "retest_of": "P18"
         }
       ],
-      "next_review": "predictive recall after Q22"
+      "next_review": "predictive recall after Q27"
     },
     {
       "id": "4.X2",
@@ -6171,12 +6192,20 @@
       "unit": "6.1",
       "result": "correct",
       "date": "2026-12-17"
+    },
+    {
+      "event": "predictive_assessment",
+      "id": "P23",
+      "unit": "4.9",
+      "result": "incorrect",
+      "date": "2026-12-17",
+      "retest_of": "P18"
     }
   ],
   "reference_file": "Pharmacy_coll4_Referentiel_maitre.md",
   "predictive_training": {
     "status": "active",
-    "attempted": 22,
+    "attempted": 23,
     "correct": 17,
     "profile": {
       "version": 1,
@@ -6455,6 +6484,15 @@
         "unit": "4.9",
         "topic": "cholesterol ointment liquid vs solid paraffin proportions",
         "due_after_predictive_attempt": 22,
+        "status": "retest_incorrect",
+        "retest": "P23",
+        "durable_validation_pending": true
+      },
+      {
+        "origin": "P23",
+        "unit": "4.9",
+        "topic": "cholesterol ointment full formula and paraffin distinction",
+        "due_after_predictive_attempt": 27,
         "status": "pending"
       }
     ],
@@ -6654,6 +6692,17 @@
           "7.2"
         ],
         "date": "2026-12-17"
+      },
+      {
+        "id": "P23",
+        "unit": "4.9",
+        "topic": "cholesterol ointment solid paraffin proportion inverse recall",
+        "result": "incorrect",
+        "response": "A",
+        "correct": "C",
+        "source": "M4",
+        "date": "2026-12-17",
+        "retest_of": "P18"
       }
     ]
   }

@@ -954,7 +954,7 @@
       "block": "B03",
       "class": "Solid",
       "sources": "S11–12",
-      "status": "etudie",
+      "status": "fragile",
       "evidence": [
         {
           "date": "2026-12-16",
@@ -978,10 +978,30 @@
           "response": "B",
           "source": "S11",
           "topic": "pouring method"
+        },
+        {
+          "type": "predictive_qcu",
+          "id": "P34",
+          "date": "2026-12-17",
+          "result": "incorrect",
+          "response": "A",
+          "correct": "C",
+          "topic": "suppository extrusion vs pouring preparation",
+          "source": "S11-12"
         }
       ],
-      "errors": [],
-      "next_review": "cumulative: extrusion vs pouring, heating, cooling, both prescriptions and per-dose totals"
+      "errors": [
+        {
+          "id": "P34",
+          "type": "preparation_method_confusion",
+          "topic": "suppository extrusion vs pouring",
+          "response": "pouring molten base into molds",
+          "expected": "ground base and finely divided medicinal substances formed in press",
+          "resolved": false,
+          "durable_validation_pending": true
+        }
+      ],
+      "next_review": "predictive recall after Q38"
     },
     {
       "id": "4.1",
@@ -6383,12 +6403,19 @@
       "unit": "4.6",
       "result": "incorrect",
       "date": "2026-12-17"
+    },
+    {
+      "event": "predictive_assessment",
+      "id": "P34",
+      "unit": "3.X4",
+      "result": "incorrect",
+      "date": "2026-12-17"
     }
   ],
   "reference_file": "Pharmacy_coll4_Referentiel_maitre.md",
   "predictive_training": {
     "status": "active",
-    "attempted": 33,
+    "attempted": 34,
     "correct": 25,
     "profile": {
       "version": 1,
@@ -6694,6 +6721,13 @@
         "topic": "hydrogel vs oleogel gelling agents",
         "due_after_predictive_attempt": 37,
         "status": "pending"
+      },
+      {
+        "origin": "P34",
+        "unit": "3.X4",
+        "topic": "suppository extrusion vs pouring preparation",
+        "due_after_predictive_attempt": 38,
+        "status": "pending"
       }
     ],
     "prior_unseen_score_preserved": true,
@@ -6991,6 +7025,16 @@
         "response": "D",
         "correct": "B",
         "source": "M1",
+        "date": "2026-12-17"
+      },
+      {
+        "id": "P34",
+        "unit": "3.X4",
+        "topic": "suppository extrusion vs pouring preparation",
+        "result": "incorrect",
+        "response": "A",
+        "correct": "C",
+        "source": "S11-12",
         "date": "2026-12-17"
       }
     ]

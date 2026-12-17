@@ -1509,7 +1509,7 @@
       "block": "B05",
       "class": "Semi-solid",
       "sources": "M8",
-      "status": "fragile",
+      "status": "etudie",
       "evidence": [
         {
           "date": "2026-12-16",
@@ -1617,6 +1617,15 @@
           "correct": "B",
           "topic": "Tormentillae base proportions",
           "source": "M8"
+        },
+        {
+          "type": "predictive_qcu",
+          "id": "P08",
+          "date": "2026-12-17",
+          "result": "correct",
+          "topic": "Tormentillae lanolin quantity inverse recall",
+          "source": "M8",
+          "retest_of": "P03"
         }
       ],
       "errors": [
@@ -1650,11 +1659,12 @@
           "topic": "Tormentillae base proportions",
           "response": "20 and 55 g",
           "expected": "8 and 67 g",
-          "resolved": false,
-          "durable_validation_pending": true
+          "resolved": true,
+          "durable_validation_pending": true,
+          "retest": "P08"
         }
       ],
-      "next_review": "predictive recall after Q07"
+      "next_review": "Delayed cross-session review of Tormentillae base proportions; other recipe errors retain historical flags"
     },
     {
       "id": "4.10",
@@ -5911,13 +5921,21 @@
       "result": "correct",
       "date": "2026-12-17",
       "retest_of": "B09-U02"
+    },
+    {
+      "event": "predictive_assessment",
+      "id": "P08",
+      "unit": "4.X2",
+      "result": "correct",
+      "date": "2026-12-17",
+      "retest_of": "P03"
     }
   ],
   "reference_file": "Pharmacy_coll4_Referentiel_maitre.md",
   "predictive_training": {
     "status": "active",
-    "attempted": 7,
-    "correct": 4,
+    "attempted": 8,
+    "correct": 5,
     "profile": {
       "version": 1,
       "analysis_date": "2026-12-17",
@@ -6159,7 +6177,9 @@
         "unit": "4.X2",
         "topic": "Tormentillae base proportions",
         "due_after_predictive_attempt": 7,
-        "status": "pending"
+        "status": "retest_correct",
+        "retest": "P08",
+        "durable_validation_pending": true
       },
       {
         "origin": "P05",
@@ -6241,6 +6261,15 @@
         "date": "2026-12-17",
         "retest_of": "B09-U02",
         "delayed": true
+      },
+      {
+        "id": "P08",
+        "unit": "4.X2",
+        "topic": "Tormentillae lanolin quantity inverse recall",
+        "result": "correct",
+        "source": "M8",
+        "date": "2026-12-17",
+        "retest_of": "P03"
       }
     ]
   }

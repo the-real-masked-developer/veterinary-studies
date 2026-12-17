@@ -2714,6 +2714,14 @@
           "source": "L5",
           "delayed": true,
           "retest_of": "B08-U15"
+        },
+        {
+          "type": "predictive_qcu",
+          "id": "P12",
+          "date": "2026-12-17",
+          "result": "correct",
+          "topic": "aqueous extract preservative total concentration",
+          "source": "L5"
         }
       ],
       "errors": [
@@ -5992,13 +6000,20 @@
       "result": "correct",
       "date": "2026-12-17",
       "retest_of": "P06"
+    },
+    {
+      "event": "predictive_assessment",
+      "id": "P12",
+      "unit": "8.10",
+      "result": "correct",
+      "date": "2026-12-17"
     }
   ],
   "reference_file": "Pharmacy_coll4_Referentiel_maitre.md",
   "predictive_training": {
     "status": "active",
-    "attempted": 11,
-    "correct": 7,
+    "attempted": 12,
+    "correct": 8,
     "profile": {
       "version": 1,
       "analysis_date": "2026-12-17",
@@ -6372,6 +6387,14 @@
         "source": "P6/M4",
         "date": "2026-12-17",
         "retest_of": "P06"
+      },
+      {
+        "id": "P12",
+        "unit": "8.10",
+        "topic": "aqueous extract preservative total concentration",
+        "result": "correct",
+        "source": "L5",
+        "date": "2026-12-17"
       }
     ]
   }

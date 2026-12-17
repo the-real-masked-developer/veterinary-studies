@@ -1764,6 +1764,16 @@
           "topic": "Tormentillae lanolin quantity inverse recall",
           "source": "M8",
           "retest_of": "P03"
+        },
+        {
+          "type": "predictive_qcu",
+          "id": "P26",
+          "date": "2026-12-17",
+          "result": "correct",
+          "topic": "comparative white petrolatum proportions zinc and Lassar pastes",
+          "source": "M8",
+          "retest_of": "B05-R02",
+          "delayed": true
         }
       ],
       "errors": [
@@ -1787,9 +1797,10 @@
           "expected": "48 g",
           "resolved": true,
           "retest": "B05-R03",
-          "durable_validation_pending": true,
+          "durable_validation_pending": false,
           "delayed_retest": "B05-R04",
-          "delayed_retest_result": "correct"
+          "delayed_retest_result": "correct",
+          "additional_delayed_retest": "P26"
         },
         {
           "id": "P03",
@@ -6230,13 +6241,21 @@
       "unit": "3.4",
       "result": "correct",
       "date": "2026-12-17"
+    },
+    {
+      "event": "predictive_assessment",
+      "id": "P26",
+      "unit": "4.X2",
+      "result": "correct",
+      "date": "2026-12-17",
+      "retest_of": "B05-R02"
     }
   ],
   "reference_file": "Pharmacy_coll4_Referentiel_maitre.md",
   "predictive_training": {
     "status": "active",
-    "attempted": 25,
-    "correct": 19,
+    "attempted": 26,
+    "correct": 20,
     "profile": {
       "version": 1,
       "analysis_date": "2026-12-17",
@@ -6749,6 +6768,16 @@
         "result": "correct",
         "source": "P3/S6",
         "date": "2026-12-17"
+      },
+      {
+        "id": "P26",
+        "unit": "4.X2",
+        "topic": "comparative white petrolatum proportions zinc and Lassar pastes",
+        "result": "correct",
+        "source": "M8",
+        "date": "2026-12-17",
+        "retest_of": "B05-R02",
+        "delayed": true
       }
     ]
   }

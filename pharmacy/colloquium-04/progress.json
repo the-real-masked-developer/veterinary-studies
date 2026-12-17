@@ -1432,7 +1432,7 @@
       "block": "B05",
       "class": "Semi-solid",
       "sources": "P5-6/M3-5",
-      "status": "fragile",
+      "status": "etudie",
       "evidence": [
         {
           "date": "2026-12-16",
@@ -1607,6 +1607,15 @@
           "topic": "cholesterol ointment solid paraffin proportion inverse recall",
           "source": "M4",
           "retest_of": "P18"
+        },
+        {
+          "type": "predictive_qcu",
+          "id": "P28",
+          "date": "2026-12-17",
+          "result": "correct",
+          "topic": "cholesterol ointment full formula recall",
+          "source": "M4",
+          "retest_of": "P23"
         }
       ],
       "errors": [
@@ -1626,8 +1635,9 @@
           "topic": "cholesterol ointment liquid vs solid paraffin proportions",
           "response": "15% (solid paraffin)",
           "expected": "64% (liquid paraffin)",
-          "resolved": false,
-          "durable_validation_pending": true
+          "resolved": true,
+          "durable_validation_pending": true,
+          "successful_retest": "P28"
         },
         {
           "id": "P23",
@@ -1635,12 +1645,13 @@
           "topic": "cholesterol ointment ingredient proportions",
           "response": "15 parts cholesterol",
           "expected": "15 parts solid paraffin",
-          "resolved": false,
+          "resolved": true,
           "durable_validation_pending": true,
-          "retest_of": "P18"
+          "retest_of": "P18",
+          "successful_retest": "P28"
         }
       ],
-      "next_review": "predictive recall after Q27"
+      "next_review": "Delayed cross-session review of cholesterol ointment and Eucerin proportions"
     },
     {
       "id": "4.X2",
@@ -6264,13 +6275,21 @@
       "unit": "5.4",
       "result": "correct",
       "date": "2026-12-17"
+    },
+    {
+      "event": "predictive_assessment",
+      "id": "P28",
+      "unit": "4.9",
+      "result": "correct",
+      "date": "2026-12-17",
+      "retest_of": "P23"
     }
   ],
   "reference_file": "Pharmacy_coll4_Referentiel_maitre.md",
   "predictive_training": {
     "status": "active",
-    "attempted": 27,
-    "correct": 21,
+    "attempted": 28,
+    "correct": 22,
     "profile": {
       "version": 1,
       "analysis_date": "2026-12-17",
@@ -6548,16 +6567,19 @@
         "unit": "4.9",
         "topic": "cholesterol ointment liquid vs solid paraffin proportions",
         "due_after_predictive_attempt": 22,
-        "status": "retest_incorrect",
+        "status": "retest_correct",
         "retest": "P23",
-        "durable_validation_pending": true
+        "durable_validation_pending": true,
+        "successful_retest": "P28"
       },
       {
         "origin": "P23",
         "unit": "4.9",
         "topic": "cholesterol ointment full formula and paraffin distinction",
         "due_after_predictive_attempt": 27,
-        "status": "pending"
+        "status": "retest_correct",
+        "successful_retest": "P28",
+        "durable_validation_pending": true
       }
     ],
     "prior_unseen_score_preserved": true,
@@ -6801,6 +6823,16 @@
         "result": "correct",
         "source": "L3",
         "date": "2026-12-17"
+      },
+      {
+        "id": "P28",
+        "unit": "4.9",
+        "topic": "cholesterol ointment full formula recall",
+        "result": "correct",
+        "source": "M4",
+        "date": "2026-12-17",
+        "retest_of": "P23",
+        "related_error": "P18"
       }
     ]
   }

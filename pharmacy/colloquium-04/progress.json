@@ -652,6 +652,14 @@
           "id": 16,
           "result": "correct",
           "response": "B"
+        },
+        {
+          "type": "predictive_qcu",
+          "id": "P40",
+          "date": "2026-12-17",
+          "result": "correct",
+          "topic": "tablet coating function versus excipient roles",
+          "source": "P3/S6"
         }
       ],
       "errors": [],
@@ -6508,13 +6516,20 @@
       "result": "correct",
       "date": "2026-12-17",
       "retest_of": "P34"
+    },
+    {
+      "event": "predictive_assessment",
+      "id": "P40",
+      "unit": "3.3",
+      "result": "correct",
+      "date": "2026-12-17"
     }
   ],
   "reference_file": "Pharmacy_coll4_Referentiel_maitre.md",
   "predictive_training": {
     "status": "active",
-    "attempted": 39,
-    "correct": 29,
+    "attempted": 40,
+    "correct": 30,
     "profile": {
       "version": 1,
       "analysis_date": "2026-12-17",
@@ -7193,6 +7208,14 @@
         "source": "S12",
         "date": "2026-12-17",
         "retest_of": "P34"
+      },
+      {
+        "id": "P40",
+        "unit": "3.3",
+        "topic": "tablet coating function versus excipient roles",
+        "result": "correct",
+        "source": "P3/S6",
+        "date": "2026-12-17"
       }
     ]
   }

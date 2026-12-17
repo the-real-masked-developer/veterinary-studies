@@ -1347,6 +1347,14 @@
           "response": "A",
           "topic": "dissolution water addition and mass deduction",
           "source": "P5/M6"
+        },
+        {
+          "type": "predictive_qcu",
+          "id": "P15",
+          "date": "2026-12-17",
+          "result": "correct",
+          "topic": "maximum liquid addition for ointment grinding",
+          "source": "P5/M6"
         }
       ],
       "errors": [],
@@ -6040,13 +6048,20 @@
       "result": "correct",
       "date": "2026-12-17",
       "retest_of": "P09"
+    },
+    {
+      "event": "predictive_assessment",
+      "id": "P15",
+      "unit": "4.8",
+      "result": "correct",
+      "date": "2026-12-17"
     }
   ],
   "reference_file": "Pharmacy_coll4_Referentiel_maitre.md",
   "predictive_training": {
     "status": "active",
-    "attempted": 14,
-    "correct": 10,
+    "attempted": 15,
+    "correct": 11,
     "profile": {
       "version": 1,
       "analysis_date": "2026-12-17",
@@ -6447,6 +6462,14 @@
         "source": "S3",
         "date": "2026-12-17",
         "retest_of": "P09"
+      },
+      {
+        "id": "P15",
+        "unit": "4.8",
+        "topic": "maximum liquid addition for ointment grinding",
+        "result": "correct",
+        "source": "P5/M6",
+        "date": "2026-12-17"
       }
     ]
   }

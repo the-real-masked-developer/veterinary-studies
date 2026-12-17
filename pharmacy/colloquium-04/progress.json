@@ -511,6 +511,14 @@
           "id": "B01-U04",
           "result": "correct",
           "topic": "minimum divided powder mass and preparation requirements"
+        },
+        {
+          "type": "predictive_qcu",
+          "id": "P20",
+          "date": "2026-12-17",
+          "result": "correct",
+          "topic": "prescriptio divisa total ingredient quantity",
+          "source": "P2/S3-4"
         }
       ],
       "errors": [],
@@ -6126,13 +6134,20 @@
       "unit": "8.X3",
       "result": "correct",
       "date": "2026-12-17"
+    },
+    {
+      "event": "predictive_assessment",
+      "id": "P20",
+      "unit": "2.5",
+      "result": "correct",
+      "date": "2026-12-17"
     }
   ],
   "reference_file": "Pharmacy_coll4_Referentiel_maitre.md",
   "predictive_training": {
     "status": "active",
-    "attempted": 19,
-    "correct": 14,
+    "attempted": 20,
+    "correct": 15,
     "profile": {
       "version": 1,
       "analysis_date": "2026-12-17",
@@ -6581,6 +6596,14 @@
         "topic": "Dakin solution use in dirty infected wounds",
         "result": "correct",
         "source": "L7",
+        "date": "2026-12-17"
+      },
+      {
+        "id": "P20",
+        "unit": "2.5",
+        "topic": "prescriptio divisa total ingredient quantity",
+        "result": "correct",
+        "source": "P2/S3-4",
         "date": "2026-12-17"
       }
     ]

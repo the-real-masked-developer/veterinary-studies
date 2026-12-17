@@ -353,7 +353,7 @@
       "block": "B01",
       "class": "Solid",
       "sources": "P2/S2-3",
-      "status": "etudie",
+      "status": "fragile",
       "evidence": [
         {
           "date": "2026-12-15",
@@ -380,10 +380,30 @@
           "id": "B01-U06",
           "result": "correct",
           "topic": "trituration 1:100 ratio"
+        },
+        {
+          "type": "predictive_qcu",
+          "id": "P09",
+          "date": "2026-12-17",
+          "result": "incorrect",
+          "response": "D",
+          "correct": "C",
+          "topic": "oleosaccharum essential oil to sucrose quantity",
+          "source": "S3/P2"
         }
       ],
-      "errors": [],
-      "next_review": "later block / cumulative recall"
+      "errors": [
+        {
+          "id": "P09",
+          "type": "numerical_confusion",
+          "topic": "oleosaccharum essential oil to sucrose quantity",
+          "response": "1 g sucrose per drop",
+          "expected": "2 g sucrose per drop",
+          "resolved": false,
+          "durable_validation_pending": true
+        }
+      ],
+      "next_review": "predictive recall after Q13"
     },
     {
       "id": "2.X",
@@ -5929,12 +5949,19 @@
       "result": "correct",
       "date": "2026-12-17",
       "retest_of": "P03"
+    },
+    {
+      "event": "predictive_assessment",
+      "id": "P09",
+      "unit": "2.4",
+      "result": "incorrect",
+      "date": "2026-12-17"
     }
   ],
   "reference_file": "Pharmacy_coll4_Referentiel_maitre.md",
   "predictive_training": {
     "status": "active",
-    "attempted": 8,
+    "attempted": 9,
     "correct": 5,
     "profile": {
       "version": 1,
@@ -6194,6 +6221,13 @@
         "topic": "Eucerin I vs II alcohol components",
         "due_after_predictive_attempt": 10,
         "status": "pending"
+      },
+      {
+        "origin": "P09",
+        "unit": "2.4",
+        "topic": "oleosaccharum essential oil to sucrose quantity",
+        "due_after_predictive_attempt": 13,
+        "status": "pending"
       }
     ],
     "prior_unseen_score_preserved": true,
@@ -6270,6 +6304,16 @@
         "source": "M8",
         "date": "2026-12-17",
         "retest_of": "P03"
+      },
+      {
+        "id": "P09",
+        "unit": "2.4",
+        "topic": "oleosaccharum essential oil to sucrose quantity",
+        "result": "incorrect",
+        "response": "D",
+        "correct": "C",
+        "source": "S3/P2",
+        "date": "2026-12-17"
       }
     ]
   }

@@ -3075,6 +3075,14 @@
           "result": "correct",
           "topic": "lime liniment linseed oil",
           "source": "L7/M7"
+        },
+        {
+          "type": "predictive_qcu",
+          "id": "P19",
+          "date": "2026-12-17",
+          "result": "correct",
+          "topic": "Dakin solution use in dirty infected wounds",
+          "source": "L7"
         }
       ],
       "errors": [],
@@ -6111,13 +6119,20 @@
       "unit": "4.9",
       "result": "incorrect",
       "date": "2026-12-17"
+    },
+    {
+      "event": "predictive_assessment",
+      "id": "P19",
+      "unit": "8.X3",
+      "result": "correct",
+      "date": "2026-12-17"
     }
   ],
   "reference_file": "Pharmacy_coll4_Referentiel_maitre.md",
   "predictive_training": {
     "status": "active",
-    "attempted": 18,
-    "correct": 13,
+    "attempted": 19,
+    "correct": 14,
     "profile": {
       "version": 1,
       "analysis_date": "2026-12-17",
@@ -6558,6 +6573,14 @@
         "response": "B",
         "correct": "D",
         "source": "M4",
+        "date": "2026-12-17"
+      },
+      {
+        "id": "P19",
+        "unit": "8.X3",
+        "topic": "Dakin solution use in dirty infected wounds",
+        "result": "correct",
+        "source": "L7",
         "date": "2026-12-17"
       }
     ]

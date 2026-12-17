@@ -916,6 +916,14 @@
           "topic": "no reduction in volume during solidification",
           "retest_of": "B03-U03",
           "delayed": true
+        },
+        {
+          "type": "predictive_qcu",
+          "id": "P29",
+          "date": "2026-12-17",
+          "result": "correct",
+          "topic": "semi-synthetic lipophilic suppository base classification",
+          "source": "S10"
         }
       ],
       "errors": [
@@ -6283,13 +6291,20 @@
       "result": "correct",
       "date": "2026-12-17",
       "retest_of": "P23"
+    },
+    {
+      "event": "predictive_assessment",
+      "id": "P29",
+      "unit": "3.X3",
+      "result": "correct",
+      "date": "2026-12-17"
     }
   ],
   "reference_file": "Pharmacy_coll4_Referentiel_maitre.md",
   "predictive_training": {
     "status": "active",
-    "attempted": 28,
-    "correct": 22,
+    "attempted": 29,
+    "correct": 23,
     "profile": {
       "version": 1,
       "analysis_date": "2026-12-17",
@@ -6833,6 +6848,14 @@
         "date": "2026-12-17",
         "retest_of": "P23",
         "related_error": "P18"
+      },
+      {
+        "id": "P29",
+        "unit": "3.X3",
+        "topic": "semi-synthetic lipophilic suppository base classification",
+        "result": "correct",
+        "source": "S10",
+        "date": "2026-12-17"
       }
     ]
   }

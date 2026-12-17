@@ -1580,6 +1580,14 @@
           "correct": "D",
           "topic": "cholesterol ointment liquid vs solid paraffin proportions",
           "source": "M4"
+        },
+        {
+          "type": "predictive_qcu",
+          "id": "P21",
+          "date": "2026-12-17",
+          "result": "correct",
+          "topic": "glycerol ointment composition",
+          "source": "M5"
         }
       ],
       "errors": [
@@ -6141,13 +6149,20 @@
       "unit": "2.5",
       "result": "correct",
       "date": "2026-12-17"
+    },
+    {
+      "event": "predictive_assessment",
+      "id": "P21",
+      "unit": "4.9",
+      "result": "correct",
+      "date": "2026-12-17"
     }
   ],
   "reference_file": "Pharmacy_coll4_Referentiel_maitre.md",
   "predictive_training": {
     "status": "active",
-    "attempted": 20,
-    "correct": 15,
+    "attempted": 21,
+    "correct": 16,
     "profile": {
       "version": 1,
       "analysis_date": "2026-12-17",
@@ -6604,6 +6619,14 @@
         "topic": "prescriptio divisa total ingredient quantity",
         "result": "correct",
         "source": "P2/S3-4",
+        "date": "2026-12-17"
+      },
+      {
+        "id": "P21",
+        "unit": "4.9",
+        "topic": "glycerol ointment composition",
+        "result": "correct",
+        "source": "M5",
         "date": "2026-12-17"
       }
     ]

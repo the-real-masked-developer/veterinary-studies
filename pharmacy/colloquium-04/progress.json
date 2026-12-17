@@ -2073,6 +2073,14 @@
           "result": "correct",
           "source": "P6/L1",
           "topic": "oral liquid preparations"
+        },
+        {
+          "type": "predictive_qcu",
+          "id": "P41",
+          "date": "2026-12-17",
+          "result": "correct",
+          "topic": "cutaneous liquid preparation administration purposes",
+          "source": "L1"
         }
       ],
       "errors": [],
@@ -6935,13 +6943,20 @@
         "correct": 2
       },
       "note": "Immediate correction; original replay score 45/47 unchanged; deferred retrieval needed for durable mastery."
+    },
+    {
+      "event": "predictive_assessment",
+      "id": "P41",
+      "unit": "5.1",
+      "result": "correct",
+      "date": "2026-12-17"
     }
   ],
   "reference_file": "Pharmacy_coll4_Referentiel_maitre.md",
   "predictive_training": {
     "status": "active",
-    "attempted": 40,
-    "correct": 30,
+    "attempted": 41,
+    "correct": 31,
     "profile": {
       "version": 1,
       "analysis_date": "2026-12-17",
@@ -7627,6 +7642,14 @@
         "topic": "tablet coating function versus excipient roles",
         "result": "correct",
         "source": "P3/S6",
+        "date": "2026-12-17"
+      },
+      {
+        "id": "P41",
+        "unit": "5.1",
+        "topic": "cutaneous liquid preparation administration purposes",
+        "result": "correct",
+        "source": "L1",
         "date": "2026-12-17"
       }
     ]

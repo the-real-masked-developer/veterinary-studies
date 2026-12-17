@@ -399,6 +399,14 @@
           "topic": "oleosaccharum quantity transfer recall",
           "source": "S3",
           "retest_of": "P09"
+        },
+        {
+          "type": "predictive_qcu",
+          "id": "P17",
+          "date": "2026-12-17",
+          "result": "correct",
+          "topic": "belladonna dry extract trituration ratio",
+          "source": "S2"
         }
       ],
       "errors": [
@@ -6070,13 +6078,20 @@
       "unit": "7.2",
       "result": "correct",
       "date": "2026-12-17"
+    },
+    {
+      "event": "predictive_assessment",
+      "id": "P17",
+      "unit": "2.4",
+      "result": "correct",
+      "date": "2026-12-17"
     }
   ],
   "reference_file": "Pharmacy_coll4_Referentiel_maitre.md",
   "predictive_training": {
     "status": "active",
-    "attempted": 16,
-    "correct": 12,
+    "attempted": 17,
+    "correct": 13,
     "profile": {
       "version": 1,
       "analysis_date": "2026-12-17",
@@ -6492,6 +6507,14 @@
         "topic": "digestive tract mixture solvents",
         "result": "correct",
         "source": "L4",
+        "date": "2026-12-17"
+      },
+      {
+        "id": "P17",
+        "unit": "2.4",
+        "topic": "belladonna dry extract trituration ratio",
+        "result": "correct",
+        "source": "S2",
         "date": "2026-12-17"
       }
     ]

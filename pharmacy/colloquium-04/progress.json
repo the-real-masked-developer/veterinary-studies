@@ -6523,6 +6523,71 @@
       "unit": "3.3",
       "result": "correct",
       "date": "2026-12-17"
+    },
+    {
+      "event": "annales_replay_checkpoint",
+      "date": "2026-12-17",
+      "session": "annales-replay-2026-12-17",
+      "from": 1,
+      "to": 10,
+      "attempts": [
+        {
+          "id": 1,
+          "response": "C",
+          "result": "correct"
+        },
+        {
+          "id": 2,
+          "response": "B",
+          "result": "correct"
+        },
+        {
+          "id": 3,
+          "response": "B",
+          "result": "correct"
+        },
+        {
+          "id": 4,
+          "response": "B",
+          "result": "correct"
+        },
+        {
+          "id": 5,
+          "response": "C",
+          "result": "correct"
+        },
+        {
+          "id": 6,
+          "response": "C",
+          "result": "correct",
+          "documentary_flag": true
+        },
+        {
+          "id": 7,
+          "response": "B",
+          "result": "correct"
+        },
+        {
+          "id": 8,
+          "response": "B",
+          "result": "correct"
+        },
+        {
+          "id": 9,
+          "response": "B",
+          "result": "correct"
+        },
+        {
+          "id": 10,
+          "response": "B",
+          "result": "correct"
+        }
+      ],
+      "session_score": {
+        "attempted": 10,
+        "correct": 10
+      },
+      "note": "Repeat attempt; original annales, predictive and unseen scores unchanged."
     }
   ],
   "reference_file": "Pharmacy_coll4_Referentiel_maitre.md",
